@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-11-29T15:38:41.986663+00:00",
+  "updated_at": "2026-11-29T16:09:34.713012+00:00",
   "alerts": [
+    {
+      "id": "2026-11-29T16:09:00+00:00",
+      "timestamp": "2026-11-29T16:09:00+00:00",
+      "subject": "NCS roster: 0 removed, 1 added",
+      "removed": 0,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "New Era 14U",
+          "city": "Seguin",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Kodi Pilaczynski"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-11-29 16:09 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## New Era 14U - Seguin, TX\n- added: Kodi Pilaczynski",
+      "source_report": "changes-20261129-160933.md"
+    },
     {
       "id": "2026-11-29T05:09:00+00:00",
       "timestamp": "2026-11-29T05:09:00+00:00",
@@ -4195,29 +4218,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-04 18:10 UTC\n\n**0 removed - 2 added** across 1 team(s).\n\n## TXplosion Fastpitch- Smith - Copperas Cove, TX\n- added: Aiyana McMillian\n- added: Ella Reza",
       "source_report": "changes-20261104-181053.md"
-    },
-    {
-      "id": "2026-11-04T17:39:00+00:00",
-      "timestamp": "2026-11-04T17:39:00+00:00",
-      "subject": "NCS roster: 0 removed, 1 added",
-      "removed": 0,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Texas Prospects PMIC",
-          "city": "Temple",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Reagan Rodriquez #9"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-04 17:39 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Texas Prospects PMIC - Temple, TX\n- added: Reagan Rodriquez #9",
-      "source_report": "changes-20261104-173917.md"
     }
   ]
 }
