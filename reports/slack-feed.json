@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-11-29T18:39:13.336280+00:00",
+  "updated_at": "2026-11-29T19:09:13.779585+00:00",
   "alerts": [
+    {
+      "id": "2026-11-29T19:09:00+00:00",
+      "timestamp": "2026-11-29T19:09:00+00:00",
+      "subject": "NCS roster: 0 removed, 1 added",
+      "removed": 0,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Woods Powerhouse 14U",
+          "city": "Liberty Hill",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Maisie Finkelstein"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-11-29 19:09 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Woods Powerhouse 14U - Liberty Hill, TX\n- added: Maisie Finkelstein",
+      "source_report": "changes-20261129-190912.md"
+    },
     {
       "id": "2026-11-29T16:39:00+00:00",
       "timestamp": "2026-11-29T16:39:00+00:00",
@@ -4194,29 +4217,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-04 22:40 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## CTX Bombers-Meza - Georgetown, TX\n- added: Aubrey Balcom",
       "source_report": "changes-20261104-224029.md"
-    },
-    {
-      "id": "2026-11-04T20:10:00+00:00",
-      "timestamp": "2026-11-04T20:10:00+00:00",
-      "subject": "NCS roster: 0 removed, 1 added",
-      "removed": 0,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "12U BAMBINAS",
-          "city": "Killeen",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Isabelle Schmidt"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-04 20:10 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## 12U BAMBINAS - Killeen, TX\n- added: Isabelle Schmidt",
-      "source_report": "changes-20261104-201036.md"
     }
   ]
 }
