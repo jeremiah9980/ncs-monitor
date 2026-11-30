@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-11-30T03:10:48.369916+00:00",
+  "updated_at": "2026-11-30T03:47:11.064436+00:00",
   "alerts": [
+    {
+      "id": "2026-11-30T03:47:00+00:00",
+      "timestamp": "2026-11-30T03:47:00+00:00",
+      "subject": "NCS roster: 0 removed, 12 added",
+      "removed": 0,
+      "added": 12,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Hays Wildcatz Blue",
+          "city": "Buda",
+          "region": "TX",
+          "new_team": true,
+          "removed": [],
+          "added": [
+            "Emma Kirtland #00",
+            "Sofia Vargas Hernandez #1",
+            "Isabella Coronado #2",
+            "Mackenzie Andrade #5",
+            "Carolina Olivas #6",
+            "Gillian Yanity #7",
+            "Corinne Cordova #17",
+            "Hattie Davis #22",
+            "Paisley Miles #26",
+            "Ariella Rodriguez #28",
+            "Savannah Perez #50",
+            "Karoline Eicher #72"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-11-30 03:47 UTC\n\n**0 removed - 12 added** across 1 team(s). 1 new team(s) tracked.\n\n## Hays Wildcatz Blue - Buda, TX\n- New team now tracked (12 player(s) on roster).\n- added: Emma Kirtland #00\n- added: Sofia Vargas Hernandez #1\n- added: Isabella Coronado #2\n- added: Mackenzie Andrade #5\n- added: Carolina Olivas #6\n- added: Gillian Yanity #7\n- added: Corinne Cordova #17\n- added: Hattie Davis #22\n- added: Paisley Miles #26\n- added: Ariella Rodriguez #28\n- added: Savannah Perez #50\n- added: Karoline Eicher #72",
+      "source_report": "changes-20261130-034709.md"
+    },
     {
       "id": "2026-11-30T03:10:00+00:00",
       "timestamp": "2026-11-30T03:10:00+00:00",
@@ -4192,31 +4226,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-05 00:52 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Bad & Boujee* - GEORGETOWN, TX\n- added: Ariella Lund #8",
       "source_report": "changes-20261105-005202.md"
-    },
-    {
-      "id": "2026-11-05T00:12:00+00:00",
-      "timestamp": "2026-11-05T00:12:00+00:00",
-      "subject": "NCS roster: 1 removed, 1 added",
-      "removed": 1,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Ignite 10",
-          "city": "Troy",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Carley London #12"
-          ],
-          "added": [
-            "Melanie Salazar"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-05 00:12 UTC\n\n**1 removed - 1 added** across 1 team(s).\n\n## Ignite 10 - Troy, TX\n- REMOVED: Carley London #12\n- added: Melanie Salazar",
-      "source_report": "changes-20261105-001251.md"
     }
   ]
 }
