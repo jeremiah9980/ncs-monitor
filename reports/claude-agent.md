@@ -1,15 +1,15 @@
 # Claude Roster Agent Report
 
-Generated: **2026-11-30T03:11:03+00:00**
-Snapshot saved: **2026-11-30T03:10:48.200526+00:00**
+Generated: **2026-11-30T03:47:26+00:00**
+Snapshot saved: **2026-11-30T03:47:10.886601+00:00**
 
 > Claude API was not used for this run, so this is a deterministic fallback report.
 > Reason: HTTP Error 404: Not Found
 
 ## Team-level summary
 
-- Teams currently tracked: **230**
-- Recent changes in changelog sample: **80** total — **58** removed, **22** added
+- Teams currently tracked: **231**
+- Recent changes in changelog sample: **80** total — **54** removed, **26** added
 - Active age filters: **10U, 12U, 14U**
 - City coverage count: **38**
 
@@ -45,7 +45,7 @@ Snapshot saved: **2026-11-30T03:10:48.200526+00:00**
 - **CTX Bombers Meza** — 10U C — Georgetown, TX — 11 rostered players
 - **GTX Crush** — 10U C — Georgetown, TX — 12 rostered players
 - **Primetime 10u** — 10U C — Georgetown, TX — 13 rostered players
-- ...and 200 more tracked teams.
+- ...and 201 more tracked teams.
 
 ## Next best checks
 
