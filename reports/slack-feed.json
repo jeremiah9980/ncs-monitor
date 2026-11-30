@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-11-30T02:41:46.225026+00:00",
+  "updated_at": "2026-11-30T03:10:48.369916+00:00",
   "alerts": [
+    {
+      "id": "2026-11-30T03:10:00+00:00",
+      "timestamp": "2026-11-30T03:10:00+00:00",
+      "subject": "NCS roster: 1 removed, 0 added",
+      "removed": 1,
+      "added": 0,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "HC Reign",
+          "city": "Burnet",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Natalie Roberson #7"
+          ],
+          "added": [],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-11-30 03:10 UTC\n\n**1 removed - 0 added** across 1 team(s).\n\n## HC Reign - Burnet, TX\n- REMOVED: Natalie Roberson #7",
+      "source_report": "changes-20261130-031047.md"
+    },
     {
       "id": "2026-11-29T19:09:00+00:00",
       "timestamp": "2026-11-29T19:09:00+00:00",
@@ -4194,29 +4217,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-05 00:12 UTC\n\n**1 removed - 1 added** across 1 team(s).\n\n## Ignite 10 - Troy, TX\n- REMOVED: Carley London #12\n- added: Melanie Salazar",
       "source_report": "changes-20261105-001251.md"
-    },
-    {
-      "id": "2026-11-04T22:40:00+00:00",
-      "timestamp": "2026-11-04T22:40:00+00:00",
-      "subject": "NCS roster: 0 removed, 1 added",
-      "removed": 0,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "CTX Bombers-Meza",
-          "city": "Georgetown",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Aubrey Balcom"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-04 22:40 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## CTX Bombers-Meza - Georgetown, TX\n- added: Aubrey Balcom",
-      "source_report": "changes-20261104-224029.md"
     }
   ]
 }
