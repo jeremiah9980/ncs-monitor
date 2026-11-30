@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-11-30T23:10:23.549679+00:00",
+  "updated_at": "2026-11-30T23:39:53.538457+00:00",
   "alerts": [
+    {
+      "id": "2026-11-30T23:39:00+00:00",
+      "timestamp": "2026-11-30T23:39:00+00:00",
+      "subject": "NCS roster: 1 removed, 1 added",
+      "removed": 1,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Lightning Fastpitch 14U Waco",
+          "city": "Waco",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Kaydin Bradley #72"
+          ],
+          "added": [
+            "Kaylee Kent #18"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-11-30 23:39 UTC\n\n**1 removed - 1 added** across 1 team(s).\n\n## Lightning Fastpitch 14U Waco - Waco, TX\n- REMOVED: Kaydin Bradley #72\n- added: Kaylee Kent #18",
+      "source_report": "changes-20261130-233952.md"
+    },
     {
       "id": "2026-11-30T22:38:00+00:00",
       "timestamp": "2026-11-30T22:38:00+00:00",
@@ -4176,29 +4201,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-05 17:39 UTC\n\n**1 removed - 2 added** across 2 team(s).\n\n## Hustle Premier 2034 Aviles* - Troy, TX\n- REMOVED: Mya Noriega #77\n\n## CoreSpeed Fastpitch - Liberty Hill, TX\n- added: Sawyer Van Winkle\n- added: McKinley Waeltz",
       "source_report": "changes-20261105-173920.md"
-    },
-    {
-      "id": "2026-11-05T16:41:00+00:00",
-      "timestamp": "2026-11-05T16:41:00+00:00",
-      "subject": "NCS roster: 0 removed, 1 added",
-      "removed": 0,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Woods Powerhouse 14U",
-          "city": "Liberty Hill",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Olivia Smith"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-05 16:41 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Woods Powerhouse 14U - Liberty Hill, TX\n- added: Olivia Smith",
-      "source_report": "changes-20261105-164128.md"
     }
   ]
 }
