@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-11-30T21:39:46.521036+00:00",
+  "updated_at": "2026-11-30T22:09:36.959956+00:00",
   "alerts": [
+    {
+      "id": "2026-11-30T22:09:00+00:00",
+      "timestamp": "2026-11-30T22:09:00+00:00",
+      "subject": "NCS roster: 3 removed, 0 added",
+      "removed": 3,
+      "added": 0,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Tritons 14u Matias/Zapata",
+          "city": "Hutto",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Maya Macias #7",
+            "Sophia Mena #18",
+            "Elisa Overy"
+          ],
+          "added": [],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-11-30 22:09 UTC\n\n**3 removed - 0 added** across 1 team(s).\n\n## Tritons 14u Matias/Zapata - Hutto, TX\n- REMOVED: Maya Macias #7\n- REMOVED: Sophia Mena #18\n- REMOVED: Elisa Overy",
+      "source_report": "changes-20261130-220935.md"
+    },
     {
       "id": "2026-11-30T20:39:00+00:00",
       "timestamp": "2026-11-30T20:39:00+00:00",
@@ -4174,29 +4199,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-05 16:10 UTC\n\n**1 removed - 0 added** across 1 team(s).\n\n## Magic Fastpitch 10U Davis - Waco, TX\n- REMOVED: Melanie Salazar #8",
       "source_report": "changes-20261105-161000.md"
-    },
-    {
-      "id": "2026-11-05T13:09:00+00:00",
-      "timestamp": "2026-11-05T13:09:00+00:00",
-      "subject": "NCS roster: 1 removed, 0 added",
-      "removed": 1,
-      "added": 0,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "TXPlosion Fastpitch-12u",
-          "city": "Killeen",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Aiyana McMillian #12"
-          ],
-          "added": [],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-05 13:09 UTC\n\n**1 removed - 0 added** across 1 team(s).\n\n## TXPlosion Fastpitch-12u - Killeen, TX\n- REMOVED: Aiyana McMillian #12",
-      "source_report": "changes-20261105-130918.md"
     }
   ]
 }
