@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-11-30T16:39:40.579219+00:00",
+  "updated_at": "2026-11-30T17:10:14.295791+00:00",
   "alerts": [
+    {
+      "id": "2026-11-30T17:10:00+00:00",
+      "timestamp": "2026-11-30T17:10:00+00:00",
+      "subject": "NCS roster: 0 removed, 1 added",
+      "removed": 0,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Magic Fastpitch 10U Davis",
+          "city": "Waco",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Olivia Chase"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-11-30 17:10 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Magic Fastpitch 10U Davis - Waco, TX\n- added: Olivia Chase",
+      "source_report": "changes-20261130-171013.md"
+    },
     {
       "id": "2026-11-30T15:09:00+00:00",
       "timestamp": "2026-11-30T15:09:00+00:00",
@@ -4193,40 +4216,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-05 12:43 UTC\n\n**1 removed - 11 added** across 2 team(s). 1 new team(s) tracked.\n\n## TXPlosion Fastpitch-12u - Killeen, TX\n- REMOVED: Alyssa Reyes\n\n## Texas Blaze Waco - Crawford, TX\n- New team now tracked (11 player(s) on roster).\n- added: Kelsie Bragg #1\n- added: Allison Elliott #4\n- added: Kylie Hamilton\n- added: Ava Hayslip\n- added: Sadie Hayslip\n- added: Kinley Huey\n- added: Madison Smith #7\n- added: Sydney Sutton #9\n- added: Olivia Sanchez #11\n- added: Ashlee Runyan #27\n- added: Loralie Martinez #55",
       "source_report": "changes-20261105-124332.md"
-    },
-    {
-      "id": "2026-11-05T04:08:00+00:00",
-      "timestamp": "2026-11-05T04:08:00+00:00",
-      "subject": "NCS roster: 1 removed, 1 added",
-      "removed": 1,
-      "added": 1,
-      "team_count": 2,
-      "teams": [
-        {
-          "name": "TXplosion Fastpitch- Smith",
-          "city": "Copperas Cove",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Ella Reza"
-          ],
-          "added": [],
-          "roster": []
-        },
-        {
-          "name": "Powerhouse 12u Cavazos",
-          "city": "Bertram",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Marron Johnson"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-05 04:08 UTC\n\n**1 removed - 1 added** across 2 team(s).\n\n## TXplosion Fastpitch- Smith - Copperas Cove, TX\n- REMOVED: Ella Reza\n\n## Powerhouse 12u Cavazos - Bertram, TX\n- added: Marron Johnson",
-      "source_report": "changes-20261105-040829.md"
     }
   ]
 }
