@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-11-30T22:09:36.959956+00:00",
+  "updated_at": "2026-11-30T22:38:50.073064+00:00",
   "alerts": [
+    {
+      "id": "2026-11-30T22:38:00+00:00",
+      "timestamp": "2026-11-30T22:38:00+00:00",
+      "subject": "NCS roster: 1 removed, 0 added",
+      "removed": 1,
+      "added": 0,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Austin Outlawz",
+          "city": "Austin",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Nevaeh Perez #16"
+          ],
+          "added": [],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-11-30 22:38 UTC\n\n**1 removed - 0 added** across 1 team(s).\n\n## Austin Outlawz - Austin, TX\n- REMOVED: Nevaeh Perez #16",
+      "source_report": "changes-20261130-223849.md"
+    },
     {
       "id": "2026-11-30T22:09:00+00:00",
       "timestamp": "2026-11-30T22:09:00+00:00",
@@ -4176,29 +4199,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-05 16:41 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Woods Powerhouse 14U - Liberty Hill, TX\n- added: Olivia Smith",
       "source_report": "changes-20261105-164128.md"
-    },
-    {
-      "id": "2026-11-05T16:10:00+00:00",
-      "timestamp": "2026-11-05T16:10:00+00:00",
-      "subject": "NCS roster: 1 removed, 0 added",
-      "removed": 1,
-      "added": 0,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Magic Fastpitch 10U Davis",
-          "city": "Waco",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Melanie Salazar #8"
-          ],
-          "added": [],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-05 16:10 UTC\n\n**1 removed - 0 added** across 1 team(s).\n\n## Magic Fastpitch 10U Davis - Waco, TX\n- REMOVED: Melanie Salazar #8",
-      "source_report": "changes-20261105-161000.md"
     }
   ]
 }
