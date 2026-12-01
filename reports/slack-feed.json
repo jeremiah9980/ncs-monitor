@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-01T00:10:10.179585+00:00",
+  "updated_at": "2026-12-01T01:12:01.228400+00:00",
   "alerts": [
+    {
+      "id": "2026-12-01T01:12:00+00:00",
+      "timestamp": "2026-12-01T01:12:00+00:00",
+      "subject": "NCS roster: 1 removed, 0 added",
+      "removed": 1,
+      "added": 0,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Magic Fastpitch 10U Davis",
+          "city": "Waco",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Jakayla Sterling #5"
+          ],
+          "added": [],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-01 01:12 UTC\n\n**1 removed - 0 added** across 1 team(s).\n\n## Magic Fastpitch 10U Davis - Waco, TX\n- REMOVED: Jakayla Sterling #5",
+      "source_report": "changes-20261201-011200.md"
+    },
     {
       "id": "2026-11-30T23:39:00+00:00",
       "timestamp": "2026-11-30T23:39:00+00:00",
@@ -4166,41 +4189,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-05 18:40 UTC\n\n**0 removed - 11 added** across 1 team(s).\n\n## TXPlosion Fastpitch-10u - Killeen, TX\n- added: Xaela Denley #7\n- added: Adalind Barba #9\n- added: Lillian Johnson #10\n- added: Scarlet Dillard #11\n- added: Amelia Mattull #15\n- added: Danielis Ortiz #18\n- added: Aria Shirley #21\n- added: Yacqueline Santillano #22\n- added: Karina Lima-Lotfi #24\n- added: Madison Houston #44\n- added: Sophia Longoria",
       "source_report": "changes-20261105-184030.md"
-    },
-    {
-      "id": "2026-11-05T17:39:00+00:00",
-      "timestamp": "2026-11-05T17:39:00+00:00",
-      "subject": "NCS roster: 1 removed, 2 added",
-      "removed": 1,
-      "added": 2,
-      "team_count": 2,
-      "teams": [
-        {
-          "name": "Hustle Premier 2034 Aviles*",
-          "city": "Troy",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Mya Noriega #77"
-          ],
-          "added": [],
-          "roster": []
-        },
-        {
-          "name": "CoreSpeed Fastpitch",
-          "city": "Liberty Hill",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Sawyer Van Winkle",
-            "McKinley Waeltz"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-05 17:39 UTC\n\n**1 removed - 2 added** across 2 team(s).\n\n## Hustle Premier 2034 Aviles* - Troy, TX\n- REMOVED: Mya Noriega #77\n\n## CoreSpeed Fastpitch - Liberty Hill, TX\n- added: Sawyer Van Winkle\n- added: McKinley Waeltz",
-      "source_report": "changes-20261105-173920.md"
     }
   ]
 }
