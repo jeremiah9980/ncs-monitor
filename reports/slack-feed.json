@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-01T07:48:27.671304+00:00",
+  "updated_at": "2026-12-01T08:09:26.614921+00:00",
   "alerts": [
+    {
+      "id": "2026-12-01T08:09:00+00:00",
+      "timestamp": "2026-12-01T08:09:00+00:00",
+      "subject": "NCS roster: 3 removed, 0 added",
+      "removed": 3,
+      "added": 0,
+      "team_count": 2,
+      "teams": [
+        {
+          "name": "Austin Outlawz",
+          "city": "Austin",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Mylinda Castillo"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "Gamers",
+          "city": "Austin",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Zoe Handy #8",
+            "Evelyn Love #12"
+          ],
+          "added": [],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-01 08:09 UTC\n\n**3 removed - 0 added** across 2 team(s).\n\n## Austin Outlawz - Austin, TX\n- REMOVED: Mylinda Castillo\n\n## Gamers - Austin, TX\n- REMOVED: Zoe Handy #8\n- REMOVED: Evelyn Love #12",
+      "source_report": "changes-20261201-080925.md"
+    },
     {
       "id": "2026-12-01T01:12:00+00:00",
       "timestamp": "2026-12-01T01:12:00+00:00",
@@ -4156,39 +4191,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-05 19:15 UTC\n\n**0 removed - 3 added** across 1 team(s).\n\n## TXPlosion Fastpitch-10u - Killeen, TX\n- added: Michelle De La Rose #1\n- added: Madilyn Simmons #13\n- added: Santia Dominguez #23",
       "source_report": "changes-20261105-191539.md"
-    },
-    {
-      "id": "2026-11-05T18:40:00+00:00",
-      "timestamp": "2026-11-05T18:40:00+00:00",
-      "subject": "NCS roster: 0 removed, 11 added",
-      "removed": 0,
-      "added": 11,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "TXPlosion Fastpitch-10u",
-          "city": "Killeen",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Xaela Denley #7",
-            "Adalind Barba #9",
-            "Lillian Johnson #10",
-            "Scarlet Dillard #11",
-            "Amelia Mattull #15",
-            "Danielis Ortiz #18",
-            "Aria Shirley #21",
-            "Yacqueline Santillano #22",
-            "Karina Lima-Lotfi #24",
-            "Madison Houston #44",
-            "Sophia Longoria"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-05 18:40 UTC\n\n**0 removed - 11 added** across 1 team(s).\n\n## TXPlosion Fastpitch-10u - Killeen, TX\n- added: Xaela Denley #7\n- added: Adalind Barba #9\n- added: Lillian Johnson #10\n- added: Scarlet Dillard #11\n- added: Amelia Mattull #15\n- added: Danielis Ortiz #18\n- added: Aria Shirley #21\n- added: Yacqueline Santillano #22\n- added: Karina Lima-Lotfi #24\n- added: Madison Houston #44\n- added: Sophia Longoria",
-      "source_report": "changes-20261105-184030.md"
     }
   ]
 }
