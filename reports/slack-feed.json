@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-01T20:46:48.812313+00:00",
+  "updated_at": "2026-12-01T21:09:22.459461+00:00",
   "alerts": [
+    {
+      "id": "2026-12-01T21:09:00+00:00",
+      "timestamp": "2026-12-01T21:09:00+00:00",
+      "subject": "NCS roster: 0 removed, 1 added",
+      "removed": 0,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Illusions Gold CTX 12U",
+          "city": "Georgetown",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Oluwafunmilola Kobiti #77"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-01 21:09 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Illusions Gold CTX 12U - Georgetown, TX\n- added: Oluwafunmilola Kobiti #77",
+      "source_report": "changes-20261201-210921.md"
+    },
     {
       "id": "2026-12-01T18:48:00+00:00",
       "timestamp": "2026-12-01T18:48:00+00:00",
@@ -4165,30 +4188,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-05 21:39 UTC\n\n**3 removed - 4 added** across 1 team(s).\n\n## Cen-Tex Misfits - Waco, TX\n- REMOVED: Janessa Rivera #6\n- REMOVED: Kaydee Castillo #25\n- REMOVED: Khortney Castillo #67\n- added: Audrey Depoy #9\n- added: Khole Marez #11\n- added: Letti Hicks #12\n- added: Chloe Hooper",
       "source_report": "changes-20261105-213944.md"
-    },
-    {
-      "id": "2026-11-05T20:39:00+00:00",
-      "timestamp": "2026-11-05T20:39:00+00:00",
-      "subject": "NCS roster: 2 removed, 0 added",
-      "removed": 2,
-      "added": 0,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Buzz Premier 2035",
-          "city": "Killeen",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Brynlee Warren #3",
-            "Landrie Martinez #10"
-          ],
-          "added": [],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-05 20:39 UTC\n\n**2 removed - 0 added** across 1 team(s).\n\n## Buzz Premier 2035 - Killeen, TX\n- REMOVED: Brynlee Warren #3\n- REMOVED: Landrie Martinez #10",
-      "source_report": "changes-20261105-203920.md"
     }
   ]
 }
