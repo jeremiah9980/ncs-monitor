@@ -944,6 +944,7 @@ id:89771,CLUTCH 2033,12U,12U B,Salado,TX,11,236005,Olivia Floriano,27,11y 11m
 id:89771,CLUTCH 2033,12U,12U B,Salado,TX,11,244530,Brynnli Black,34,11y 7m
 id:89771,CLUTCH 2033,12U,12U B,Salado,TX,11,349396,Lola Valdez,77,11y 7m
 id:89771,CLUTCH 2033,12U,12U B,Salado,TX,11,271042,Sawyer Jones,98,11y 6m
+id:62290,Corespeed,12U,12U C,Liberty Hill,TX,10,386357,Camila De La Hoya,,13y 11m
 id:62290,Corespeed,12U,12U C,Liberty Hill,TX,10,227002,Harper Hammock,1,12y 2m
 id:62290,Corespeed,12U,12U C,Liberty Hill,TX,10,156833,Jordyn Albrecht,4,14y 2m
 id:62290,Corespeed,12U,12U C,Liberty Hill,TX,10,368598,Lyla Garcia,6,14y 3m
@@ -951,7 +952,6 @@ id:62290,Corespeed,12U,12U C,Liberty Hill,TX,10,229132,Leigha Mathis,8,13y 11m
 id:62290,Corespeed,12U,12U C,Liberty Hill,TX,10,374032,Brooklyn Badgerow,13,
 id:62290,Corespeed,12U,12U C,Liberty Hill,TX,10,207430,Josie Brasher,19,12y 11m
 id:62290,Corespeed,12U,12U C,Liberty Hill,TX,10,228742,Grace Cornelius,44,
-id:62290,Corespeed,12U,12U C,Liberty Hill,TX,10,386357,Camila De La Hoya,,13y 11m
 id:62290,Corespeed,12U,12U C,Liberty Hill,TX,10,289383,Mila Morgan,,14y 6m
 id:62290,Corespeed,12U,12U C,Liberty Hill,TX,10,377647,Harper Zabaneh,53,12y 9m
 id:91854,CoreSpeed Fastpitch,12U,12U C,Liberty Hill,TX,11,438718,Chloe Brandon,,9y 5m
@@ -980,6 +980,7 @@ id:88350,CTX Bombers-Meza,12U,12U C,Georgetown,TX,12,346557,Lexi Heinrichs,1,10y
 id:88350,CTX Bombers-Meza,12U,12U C,Georgetown,TX,12,346560,Emery Krumlauf,2,10y 10m
 id:88350,CTX Bombers-Meza,12U,12U C,Georgetown,TX,12,325335,Baylee Sambrano,7,11y 10m
 id:88350,CTX Bombers-Meza,12U,12U C,Georgetown,TX,12,207123,Skylar James,8,
+id:88350,CTX Bombers-Meza,12U,12U C,Georgetown,TX,12,276653,Sawyer Van Winkle,,12y 5m
 id:88350,CTX Bombers-Meza,12U,12U C,Georgetown,TX,12,397843,Amelia Villarreal,9,11y 2m
 id:88350,CTX Bombers-Meza,12U,12U C,Georgetown,TX,12,345686,McKenna Lehmann,13,11y 1m
 id:88350,CTX Bombers-Meza,12U,12U C,Georgetown,TX,12,297075,Birdi Meza,16,9y 8m
@@ -987,7 +988,6 @@ id:88350,CTX Bombers-Meza,12U,12U C,Georgetown,TX,12,379457,Abigail Joy Presswoo
 id:88350,CTX Bombers-Meza,12U,12U C,Georgetown,TX,12,384940,Karter Kellogg,22,10y 10m
 id:88350,CTX Bombers-Meza,12U,12U C,Georgetown,TX,12,460122,Katie Brown,27,11y 4m
 id:88350,CTX Bombers-Meza,12U,12U C,Georgetown,TX,12,302267,Shaeleigh Fox,45,
-id:88350,CTX Bombers-Meza,12U,12U C,Georgetown,TX,12,276653,Sawyer Van Winkle,,12y 5m
 id:72667,CTX Royalty 2k13,12U,12U B,Waco,TX,10,233464,Piper Rogers,1,13y 3m
 id:72667,CTX Royalty 2k13,12U,12U B,Waco,TX,10,350651,Emery Harris,2,13y 8m
 id:72667,CTX Royalty 2k13,12U,12U B,Waco,TX,10,107812,Lauren Speer,5,13y 2m
@@ -1352,15 +1352,14 @@ id:76883,Team Rollin,12U,12U C,Austin,TX,8,431571,Faye Wilcox,54,11y 3m
 id:76883,Team Rollin,12U,12U C,Austin,TX,8,373640,Summer Willemin,67,11y 11m
 id:76883,Team Rollin,12U,12U C,Austin,TX,8,301745,Laila DeJohn,77,11y 6m
 id:76883,Team Rollin,12U,12U C,Austin,TX,8,506418,Milan Hummel,87,12y 2m
-id:89040,Team Rollin,12U,12U C,Austin,TX,9,464529,Shree Patel,3,11y 3m
-id:89040,Team Rollin,12U,12U C,Austin,TX,9,362583,Alessandra Lopez,13,12y 1m
-id:89040,Team Rollin,12U,12U C,Austin,TX,9,375048,Celia Lang,17,12y 4m
-id:89040,Team Rollin,12U,12U C,Austin,TX,9,346424,Chandler Lack,19,11y 9m
-id:89040,Team Rollin,12U,12U C,Austin,TX,9,373640,Summer Willemin,67,11y 11m
-id:89040,Team Rollin,12U,12U C,Austin,TX,9,301745,Laila DeJohn,77,11y 6m
-id:89040,Team Rollin,12U,12U C,Austin,TX,9,506418,Milan Hummel,87,12y 2m
-id:89040,Team Rollin,12U,12U C,Austin,TX,9,516660,Oluwafunmilola Kobiti,,11y 6m
-id:89040,Team Rollin,12U,12U C,Austin,TX,9,441148,Olivia Venegas,,10y 5m
+id:89040,Team Rollin,12U,12U C,Austin,TX,8,464529,Shree Patel,3,11y 3m
+id:89040,Team Rollin,12U,12U C,Austin,TX,8,362583,Alessandra Lopez,13,12y 1m
+id:89040,Team Rollin,12U,12U C,Austin,TX,8,375048,Celia Lang,17,12y 4m
+id:89040,Team Rollin,12U,12U C,Austin,TX,8,346424,Chandler Lack,19,11y 9m
+id:89040,Team Rollin,12U,12U C,Austin,TX,8,373640,Summer Willemin,67,11y 11m
+id:89040,Team Rollin,12U,12U C,Austin,TX,8,301745,Laila DeJohn,77,11y 6m
+id:89040,Team Rollin,12U,12U C,Austin,TX,8,506418,Milan Hummel,87,12y 2m
+id:89040,Team Rollin,12U,12U C,Austin,TX,8,441148,Olivia Venegas,,10y 5m
 id:88184,Texas Blaze Alcozer,12U,12U C,Temple,TX,11,235369,Sophia Alcozer,1,10y 8m
 id:88184,Texas Blaze Alcozer,12U,12U C,Temple,TX,11,232654,Piper Mercer,2,10y 7m
 id:88184,Texas Blaze Alcozer,12U,12U C,Temple,TX,11,227180,Hazel Watts,5,11y 5m
@@ -1594,11 +1593,11 @@ id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,13,452219,Yareli Santillan
 id:71760,Unity Fastpitch CTX 12U,12U,12U B,Salado,TX,0,,,,
 id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,228565,Cali-Anne Clark,,14y 4m
 id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,228566,Sara-Lynn Clark,,13y 2m
+id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,226317,Lydia Crosby,7,14y 2m
+id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,128727,Emma Henry,9,14y 1m
 id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,358039,Christine Hoff,,14y 5m
 id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,226854,Kymber Jenkins,,12y 10m
 id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,165818,Sarah Williams,1,13y 9m
-id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,226317,Lydia Crosby,7,14y 2m
-id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,128727,Emma Henry,9,14y 1m
 id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,165820,Rani Patel,13,13y 11m
 id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,226319,Jasey Pickle,,12y 7m
 id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,110104,Aubrey Wilson,33,14y 5m
@@ -2020,6 +2019,8 @@ id:72348,Mud Ducks CTX - Cremente,14U,14U C,Jarrell,TX,13,390996,Averi Martinez,
 id:72348,Mud Ducks CTX - Cremente,14U,14U C,Jarrell,TX,13,358828,Elizabeth Vanderburg,,13y 10m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,13,228345,Berkley Bolten,00,13y 3m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,13,522588,Layla Conover,,13y 7m
+id:96753,New Era 14U,14U,14U B,Seguin,TX,13,279439,Mireya Jimenez,,14y 2m
+id:96753,New Era 14U,14U,14U B,Seguin,TX,13,293073,Madison Moreno,,14y 2m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,13,297246,Emmalee Peterson,3,13y 5m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,13,400942,Gabrielle Medrano,8,13y 2m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,13,279437,Telise Gordon,10,
@@ -2027,8 +2028,6 @@ id:96753,New Era 14U,14U,14U B,Seguin,TX,13,154468,Emma Gallegos,11,12y 9m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,13,308012,Arabella Garza,17,13y 6m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,13,305670,Mila Gonzales,21,14y 1m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,13,199791,Olivia Gillen,98,14y 2m
-id:96753,New Era 14U,14U,14U B,Seguin,TX,13,279439,Mireya Jimenez,,14y 2m
-id:96753,New Era 14U,14U,14U B,Seguin,TX,13,293073,Madison Moreno,,14y 2m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,13,222076,Kodi Pilaczynski,,13y 8m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,13,436726,Marleigh Talerico,27,14y 4m
 id:89693,NexGen 14u - LB,14U,14U C,Kyle,TX,13,268649,Ava Banegas,,14y 2m
@@ -2147,10 +2146,10 @@ id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,484300,Ellyette Hummel,4,14y 1m
 id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,362808,Zoe Handy,5,13y 7m
 id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,272739,Kennedy Coleman,7,12y 10m
 id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,506449,Parish Golden,12,13y 4m
-id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,316784,Alofa Hisatake,,13y 8m
-id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,235352,Molly Pieffer,14,13y 9m
 id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,216314,Maisy Heath,17,13y 6m
 id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,445484,Lucy Bravo,20,12y 8m
+id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,316784,Alofa Hisatake,,13y 8m
+id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,235352,Molly Pieffer,14,13y 9m
 id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,207628,Addy Johnson,22,14y 6m
 id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,272742,Anaiah Walker,23,13y 4m
 id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,362733,Evelyn Love,24,14y 3m
@@ -2181,21 +2180,22 @@ id:74450,Texas Blaze CTX - Villa,14U,14U B,Round Rock,TX,13,357557,Sophea Tinaje
 id:74450,Texas Blaze CTX - Villa,14U,14U B,Round Rock,TX,13,163571,Madison Psencik,26,14y 3m
 id:74450,Texas Blaze CTX - Villa,14U,14U B,Round Rock,TX,13,75491,Joey Rogers,27,14y 11m
 id:74450,Texas Blaze CTX - Villa,14U,14U B,Round Rock,TX,13,297447,Susanna Villa,44,15y 3m
+id:91796,Texas Blaze Gold Futures-Gabriel,14U,14U B,Kyle,TX,12,270816,Greanley Aguero,15,14y 11m
 id:91796,Texas Blaze Gold Futures-Gabriel,14U,14U B,Kyle,TX,12,179596,Kynsli Albright,,14y 4m
 id:91796,Texas Blaze Gold Futures-Gabriel,14U,14U B,Kyle,TX,12,316213,Foley Badilla,,14y 7m
 id:91796,Texas Blaze Gold Futures-Gabriel,14U,14U B,Kyle,TX,12,68475,Livia Badilla,,14y 7m
 id:91796,Texas Blaze Gold Futures-Gabriel,14U,14U B,Kyle,TX,12,166224,Amariana Herrera,12,14y 10m
-id:91796,Texas Blaze Gold Futures-Gabriel,14U,14U B,Kyle,TX,12,270816,Greanley Aguero,15,14y 11m
 id:91796,Texas Blaze Gold Futures-Gabriel,14U,14U B,Kyle,TX,12,348681,Ensley Grace Johnson,,14y 5m
 id:91796,Texas Blaze Gold Futures-Gabriel,14U,14U B,Kyle,TX,12,235499,Kooper Pevoto,,14y 8m
 id:91796,Texas Blaze Gold Futures-Gabriel,14U,14U B,Kyle,TX,12,222359,Madison Reed,,14y 4m
+id:91796,Texas Blaze Gold Futures-Gabriel,14U,14U B,Kyle,TX,12,68520,Allie Work,7,14y 7m
 id:91796,Texas Blaze Gold Futures-Gabriel,14U,14U B,Kyle,TX,12,442429,Jazlynn Rodriguez,19,14y 1m
 id:91796,Texas Blaze Gold Futures-Gabriel,14U,14U B,Kyle,TX,12,233957,Audrina Salazar,,
-id:91796,Texas Blaze Gold Futures-Gabriel,14U,14U B,Kyle,TX,12,68520,Allie Work,7,14y 7m
 id:91796,Texas Blaze Gold Futures-Gabriel,14U,14U B,Kyle,TX,12,443459,Sienna Trujillo,71,13y 9m
 id:96322,Texas Blaze Waco,14U,14U B,Crawford,TX,13,106407,Blakely Boyd,,13y 6m
 id:96322,Texas Blaze Waco,14U,14U B,Crawford,TX,13,93225,Kelsie Bragg,1,13y 1m
 id:96322,Texas Blaze Waco,14U,14U B,Crawford,TX,13,347372,Allison Elliott,4,12y 11m
+id:96322,Texas Blaze Waco,14U,14U B,Crawford,TX,13,228566,Sara-Lynn Clark,16,13y 2m
 id:96322,Texas Blaze Waco,14U,14U B,Crawford,TX,13,236640,Kylie Hamilton,,13y 4m
 id:96322,Texas Blaze Waco,14U,14U B,Crawford,TX,13,179415,Ava Hayslip,,12y 4m
 id:96322,Texas Blaze Waco,14U,14U B,Crawford,TX,13,236639,Sadie Hayslip,,13y 5m
@@ -2203,7 +2203,6 @@ id:96322,Texas Blaze Waco,14U,14U B,Crawford,TX,13,236661,Kinley Huey,,12y 10m
 id:96322,Texas Blaze Waco,14U,14U B,Crawford,TX,13,312579,Madison Smith,7,12y 4m
 id:96322,Texas Blaze Waco,14U,14U B,Crawford,TX,13,278425,Sydney Sutton,9,13y 2m
 id:96322,Texas Blaze Waco,14U,14U B,Crawford,TX,13,471549,Olivia Sanchez,11,13y 9m
-id:96322,Texas Blaze Waco,14U,14U B,Crawford,TX,13,228566,Sara-Lynn Clark,16,13y 2m
 id:96322,Texas Blaze Waco,14U,14U B,Crawford,TX,13,205036,Ashlee Runyan,27,12y 8m
 id:96322,Texas Blaze Waco,14U,14U B,Crawford,TX,13,122397,Loralie Martinez,55,13y 5m
 id:73540,Texas Bombers 14u-Palomares,14U,14U C,San Marcos,TX,13,381438,Emma-Lee De La Zerda,,14y 2m

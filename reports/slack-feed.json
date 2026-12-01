@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-01T15:10:14.755595+00:00",
+  "updated_at": "2026-12-01T15:43:27.213942+00:00",
   "alerts": [
+    {
+      "id": "2026-12-01T15:43:00+00:00",
+      "timestamp": "2026-12-01T15:43:00+00:00",
+      "subject": "NCS roster: 1 removed, 0 added",
+      "removed": 1,
+      "added": 0,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Team Rollin",
+          "city": "Austin",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Oluwafunmilola Kobiti"
+          ],
+          "added": [],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-01 15:43 UTC\n\n**1 removed - 0 added** across 1 team(s).\n\n## Team Rollin - Austin, TX\n- REMOVED: Oluwafunmilola Kobiti",
+      "source_report": "changes-20261201-154326.md"
+    },
     {
       "id": "2026-12-01T08:09:00+00:00",
       "timestamp": "2026-12-01T08:09:00+00:00",
@@ -4166,31 +4189,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-05 19:39 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## HC Reign - Burnet, TX\n- added: Aaleyah Camacho #3",
       "source_report": "changes-20261105-193909.md"
-    },
-    {
-      "id": "2026-11-05T19:15:00+00:00",
-      "timestamp": "2026-11-05T19:15:00+00:00",
-      "subject": "NCS roster: 0 removed, 3 added",
-      "removed": 0,
-      "added": 3,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "TXPlosion Fastpitch-10u",
-          "city": "Killeen",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Michelle De La Rose #1",
-            "Madilyn Simmons #13",
-            "Santia Dominguez #23"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-05 19:15 UTC\n\n**0 removed - 3 added** across 1 team(s).\n\n## TXPlosion Fastpitch-10u - Killeen, TX\n- added: Michelle De La Rose #1\n- added: Madilyn Simmons #13\n- added: Santia Dominguez #23",
-      "source_report": "changes-20261105-191539.md"
     }
   ]
 }
