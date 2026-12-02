@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-01T23:39:39.189252+00:00",
+  "updated_at": "2026-12-02T00:10:23.224377+00:00",
   "alerts": [
+    {
+      "id": "2026-12-02T00:10:00+00:00",
+      "timestamp": "2026-12-02T00:10:00+00:00",
+      "subject": "NCS roster: 0 removed, 1 added",
+      "removed": 0,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Lightning Fastpitch 14U Waco",
+          "city": "Waco",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Madison Power #38"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-02 00:10 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Lightning Fastpitch 14U Waco - Waco, TX\n- added: Madison Power #38",
+      "source_report": "changes-20261202-001021.md"
+    },
     {
       "id": "2026-12-01T21:09:00+00:00",
       "timestamp": "2026-12-01T21:09:00+00:00",
@@ -4158,36 +4181,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-05 22:38 UTC\n\n**2 removed - 1 added** across 1 team(s).\n\n## Texas Premier 14u - Austin, TX\n- REMOVED: Avery Medavarapu #13\n- REMOVED: Sophia Medavarapu #14\n- added: Audrina Canfield #22",
       "source_report": "changes-20261105-223853.md"
-    },
-    {
-      "id": "2026-11-05T21:39:00+00:00",
-      "timestamp": "2026-11-05T21:39:00+00:00",
-      "subject": "NCS roster: 3 removed, 4 added",
-      "removed": 3,
-      "added": 4,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Cen-Tex Misfits",
-          "city": "Waco",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Janessa Rivera #6",
-            "Kaydee Castillo #25",
-            "Khortney Castillo #67"
-          ],
-          "added": [
-            "Audrey Depoy #9",
-            "Khole Marez #11",
-            "Letti Hicks #12",
-            "Chloe Hooper"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-05 21:39 UTC\n\n**3 removed - 4 added** across 1 team(s).\n\n## Cen-Tex Misfits - Waco, TX\n- REMOVED: Janessa Rivera #6\n- REMOVED: Kaydee Castillo #25\n- REMOVED: Khortney Castillo #67\n- added: Audrey Depoy #9\n- added: Khole Marez #11\n- added: Letti Hicks #12\n- added: Chloe Hooper",
-      "source_report": "changes-20261105-213944.md"
     }
   ]
 }
