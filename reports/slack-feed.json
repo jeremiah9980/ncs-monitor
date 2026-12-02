@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-02T13:10:19.986791+00:00",
+  "updated_at": "2026-12-02T13:43:59.249126+00:00",
   "alerts": [
+    {
+      "id": "2026-12-02T13:43:00+00:00",
+      "timestamp": "2026-12-02T13:43:00+00:00",
+      "subject": "NCS roster: 0 removed, 1 added",
+      "removed": 0,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Texas Bombers CTX*",
+          "city": "Austin",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Madeline McDonald"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-02 13:43 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Texas Bombers CTX* - Austin, TX\n- added: Madeline McDonald",
+      "source_report": "changes-20261202-134358.md"
+    },
     {
       "id": "2026-12-02T01:49:00+00:00",
       "timestamp": "2026-12-02T01:49:00+00:00",
@@ -4155,29 +4178,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-06 05:10 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Bar-None 14U Mayfield - Seguin, TX\n- added: Brileigh Verderber",
       "source_report": "changes-20261106-051025.md"
-    },
-    {
-      "id": "2026-11-06T01:38:00+00:00",
-      "timestamp": "2026-11-06T01:38:00+00:00",
-      "subject": "NCS roster: 0 removed, 1 added",
-      "removed": 0,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Illusions Gold Atx-14U",
-          "city": "Pflugerville",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Layla Martinez"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-06 01:38 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Illusions Gold Atx-14U - Pflugerville, TX\n- added: Layla Martinez",
-      "source_report": "changes-20261106-013842.md"
     }
   ]
 }
