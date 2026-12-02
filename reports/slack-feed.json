@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-02T16:46:28.293156+00:00",
+  "updated_at": "2026-12-02T17:10:33.207606+00:00",
   "alerts": [
+    {
+      "id": "2026-12-02T17:10:00+00:00",
+      "timestamp": "2026-12-02T17:10:00+00:00",
+      "subject": "NCS roster: 0 removed, 1 added",
+      "removed": 0,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "TX 12 RAGE",
+          "city": "SAN MARCOS",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Emma Gallegos"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-02 17:10 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## TX 12 RAGE - SAN MARCOS, TX\n- added: Emma Gallegos",
+      "source_report": "changes-20261202-171031.md"
+    },
     {
       "id": "2026-12-02T14:46:00+00:00",
       "timestamp": "2026-12-02T14:46:00+00:00",
@@ -4166,29 +4189,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-06 16:09 UTC\n\n**1 removed - 0 added** across 1 team(s).\n\n## Texas Blaze Alcozer - Temple, TX\n- REMOVED: Danielle Bickley #17",
       "source_report": "changes-20261106-160906.md"
-    },
-    {
-      "id": "2026-11-06T14:40:00+00:00",
-      "timestamp": "2026-11-06T14:40:00+00:00",
-      "subject": "NCS roster: 0 removed, 1 added",
-      "removed": 0,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "CTX Blaze-Gerdes",
-          "city": "Leander",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Hailey DeBonis"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-06 14:40 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## CTX Blaze-Gerdes - Leander, TX\n- added: Hailey DeBonis",
-      "source_report": "changes-20261106-144036.md"
     }
   ]
 }
