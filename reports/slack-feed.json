@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-03T16:46:44.858697+00:00",
+  "updated_at": "2026-12-03T17:09:55.805009+00:00",
   "alerts": [
+    {
+      "id": "2026-12-03T17:09:00+00:00",
+      "timestamp": "2026-12-03T17:09:00+00:00",
+      "subject": "NCS roster: 1 removed, 1 added",
+      "removed": 1,
+      "added": 1,
+      "team_count": 2,
+      "teams": [
+        {
+          "name": "Primetime 10U Graves",
+          "city": "Round Rock",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Presley Graves"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "Powerhouse Palomo",
+          "city": "Liberty Hill",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Presley Graves #21"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-03 17:09 UTC\n\n**1 removed - 1 added** across 2 team(s).\n\n## Primetime 10U Graves - Round Rock, TX\n- REMOVED: Presley Graves\n\n## Powerhouse Palomo - Liberty Hill, TX\n- added: Presley Graves #21",
+      "source_report": "changes-20261203-170954.md"
+    },
     {
       "id": "2026-12-03T16:46:00+00:00",
       "timestamp": "2026-12-03T16:46:00+00:00",
@@ -4200,29 +4234,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-07 02:10 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Primetime Gold - Georgetown, TX\n- added: Juliana Hernandez",
       "source_report": "changes-20261107-021046.md"
-    },
-    {
-      "id": "2026-11-07T00:49:00+00:00",
-      "timestamp": "2026-11-07T00:49:00+00:00",
-      "subject": "NCS roster: 0 removed, 1 added",
-      "removed": 0,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Texas Twelve Capital City 14u Maroon",
-          "city": "Liberty Hill",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Kinley Patton"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-07 00:49 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Texas Twelve Capital City 14u Maroon - Liberty Hill, TX\n- added: Kinley Patton",
-      "source_report": "changes-20261107-004959.md"
     }
   ]
 }
