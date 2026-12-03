@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-03T15:45:18.472320+00:00",
+  "updated_at": "2026-12-03T16:10:10.503685+00:00",
   "alerts": [
+    {
+      "id": "2026-12-03T16:10:00+00:00",
+      "timestamp": "2026-12-03T16:10:00+00:00",
+      "subject": "NCS roster: 1 removed, 1 added",
+      "removed": 1,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Powerhouse Palomo",
+          "city": "Liberty Hill",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Zayda Szetela #14"
+          ],
+          "added": [
+            "Ashtyn Villanueva"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-03 16:10 UTC\n\n**1 removed - 1 added** across 1 team(s).\n\n## Powerhouse Palomo - Liberty Hill, TX\n- REMOVED: Zayda Szetela #14\n- added: Ashtyn Villanueva",
+      "source_report": "changes-20261203-161009.md"
+    },
     {
       "id": "2026-12-03T15:45:00+00:00",
       "timestamp": "2026-12-03T15:45:00+00:00",
@@ -4170,29 +4195,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-07 00:10 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Woods Powerhouse 14U - Liberty Hill, TX\n- added: Ellianna Esquivel",
       "source_report": "changes-20261107-001009.md"
-    },
-    {
-      "id": "2026-11-06T20:39:00+00:00",
-      "timestamp": "2026-11-06T20:39:00+00:00",
-      "subject": "NCS roster: 0 removed, 1 added",
-      "removed": 0,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "12U BAMBINAS",
-          "city": "Killeen",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Ivette Gregory"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-06 20:39 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## 12U BAMBINAS - Killeen, TX\n- added: Ivette Gregory",
-      "source_report": "changes-20261106-203908.md"
     }
   ]
 }
