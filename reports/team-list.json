@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T14:45:30.579265+00:00",
+  "generated_at": "2026-12-03T15:45:18.542261+00:00",
   "team_count": 231,
-  "player_count": 2471,
+  "player_count": 2472,
   "teams": [
     {
       "team_id": "id:75786",
@@ -738,14 +738,6 @@
           "team_history_count": 1
         },
         {
-          "player_id": "437861",
-          "name": "Emma Singletary",
-          "number": "5",
-          "age": "9y 4m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/437861/",
-          "team_history_count": 1
-        },
-        {
           "player_id": "437885",
           "name": "Skylar Joyce",
           "number": "10",
@@ -760,6 +752,14 @@
           "age": "",
           "url": "https://www.playncs.com/fastpitch/Players/Details/458767/",
           "team_history_count": 2
+        },
+        {
+          "player_id": "437861",
+          "name": "Emma Singletary",
+          "number": "5",
+          "age": "9y 4m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/437861/",
+          "team_history_count": 1
         },
         {
           "player_id": "437871",
@@ -3234,6 +3234,30 @@
           "team_history_count": 1
         },
         {
+          "player_id": "273702",
+          "name": "Kora Cuellar",
+          "number": "2",
+          "age": "",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/273702/",
+          "team_history_count": 3
+        },
+        {
+          "player_id": "475158",
+          "name": "Juliana Faulkner",
+          "number": "23",
+          "age": "10y 5m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/475158/",
+          "team_history_count": 2
+        },
+        {
+          "player_id": "475153",
+          "name": "Aleeyah Hooks",
+          "number": "24",
+          "age": "10y 11m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/475153/",
+          "team_history_count": 2
+        },
+        {
           "player_id": "436990",
           "name": "Nova Barker",
           "number": "25",
@@ -3266,36 +3290,12 @@
           "team_history_count": 5
         },
         {
-          "player_id": "273702",
-          "name": "Kora Cuellar",
-          "number": "2",
-          "age": "",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/273702/",
-          "team_history_count": 3
-        },
-        {
           "player_id": "426102",
           "name": "Aniston Deike",
           "number": "",
           "age": "9y 9m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/426102/",
           "team_history_count": 3
-        },
-        {
-          "player_id": "475158",
-          "name": "Juliana Faulkner",
-          "number": "23",
-          "age": "10y 5m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/475158/",
-          "team_history_count": 2
-        },
-        {
-          "player_id": "475153",
-          "name": "Aleeyah Hooks",
-          "number": "24",
-          "age": "10y 11m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/475153/",
-          "team_history_count": 2
         },
         {
           "player_id": "515760",
@@ -4245,6 +4245,14 @@
           "team_history_count": 3
         },
         {
+          "player_id": "469077",
+          "name": "Kennedy Malmin",
+          "number": "11",
+          "age": "9y 9m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/469077/",
+          "team_history_count": 3
+        },
+        {
           "player_id": "466832",
           "name": "Blake Hodges",
           "number": "12",
@@ -4275,14 +4283,6 @@
           "age": "",
           "url": "https://www.playncs.com/fastpitch/Players/Details/279514/",
           "team_history_count": 11
-        },
-        {
-          "player_id": "469077",
-          "name": "Kennedy Malmin",
-          "number": "11",
-          "age": "9y 9m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/469077/",
-          "team_history_count": 3
         },
         {
           "player_id": "506633",
@@ -7421,22 +7421,6 @@
           "team_history_count": 11
         },
         {
-          "player_id": "173777",
-          "name": "Ryleejo Stevens",
-          "number": "3",
-          "age": "11y 4m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/173777/",
-          "team_history_count": 9
-        },
-        {
-          "player_id": "206012",
-          "name": "Brynlee Willis",
-          "number": "6",
-          "age": "11y 8m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/206012/",
-          "team_history_count": 15
-        },
-        {
           "player_id": "441577",
           "name": "Kynlie Newmons",
           "number": "11",
@@ -7475,6 +7459,22 @@
           "age": "12y 9m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/247649/",
           "team_history_count": 2
+        },
+        {
+          "player_id": "173777",
+          "name": "Ryleejo Stevens",
+          "number": "3",
+          "age": "11y 4m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/173777/",
+          "team_history_count": 9
+        },
+        {
+          "player_id": "206012",
+          "name": "Brynlee Willis",
+          "number": "6",
+          "age": "11y 8m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/206012/",
+          "team_history_count": 15
         },
         {
           "player_id": "272833",
@@ -8657,28 +8657,20 @@
       "roster_count": 10,
       "players": [
         {
-          "player_id": "156833",
-          "name": "Jordyn Albrecht",
-          "number": "4",
-          "age": "14y 2m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/156833/",
-          "team_history_count": 11
-        },
-        {
-          "player_id": "386357",
-          "name": "Camila De La Hoya",
-          "number": "",
-          "age": "13y 11m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/386357/",
-          "team_history_count": 3
-        },
-        {
           "player_id": "227002",
           "name": "Harper Hammock",
           "number": "1",
           "age": "12y 2m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/227002/",
           "team_history_count": 6
+        },
+        {
+          "player_id": "156833",
+          "name": "Jordyn Albrecht",
+          "number": "4",
+          "age": "14y 2m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/156833/",
+          "team_history_count": 11
         },
         {
           "player_id": "368598",
@@ -8719,6 +8711,14 @@
           "age": "",
           "url": "https://www.playncs.com/fastpitch/Players/Details/228742/",
           "team_history_count": 7
+        },
+        {
+          "player_id": "386357",
+          "name": "Camila De La Hoya",
+          "number": "",
+          "age": "13y 11m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/386357/",
+          "team_history_count": 3
         },
         {
           "player_id": "289383",
@@ -9649,6 +9649,22 @@
       "roster_count": 13,
       "players": [
         {
+          "player_id": "352875",
+          "name": "Addison Caldwell",
+          "number": "5",
+          "age": "10y 8m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/352875/",
+          "team_history_count": 4
+        },
+        {
+          "player_id": "431009",
+          "name": "Kylah Anderson",
+          "number": "7",
+          "age": "9y 8m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/431009/",
+          "team_history_count": 2
+        },
+        {
           "player_id": "361700",
           "name": "Hannah Church",
           "number": "",
@@ -9671,22 +9687,6 @@
           "age": "10y 2m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/525538/",
           "team_history_count": 1
-        },
-        {
-          "player_id": "352875",
-          "name": "Addison Caldwell",
-          "number": "5",
-          "age": "10y 8m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/352875/",
-          "team_history_count": 4
-        },
-        {
-          "player_id": "431009",
-          "name": "Kylah Anderson",
-          "number": "7",
-          "age": "9y 8m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/431009/",
-          "team_history_count": 2
         },
         {
           "player_id": "431014",
@@ -9721,6 +9721,14 @@
           "team_history_count": 5
         },
         {
+          "player_id": "457167",
+          "name": "Stormi Urban",
+          "number": "",
+          "age": "11y 1m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/457167/",
+          "team_history_count": 3
+        },
+        {
           "player_id": "387775",
           "name": "Ciraya-Lei Wessling",
           "number": "33",
@@ -9743,14 +9751,6 @@
           "age": "10y 4m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/431008/",
           "team_history_count": 1
-        },
-        {
-          "player_id": "457167",
-          "name": "Stormi Urban",
-          "number": "",
-          "age": "11y 1m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/457167/",
-          "team_history_count": 3
         }
       ]
     },
@@ -11340,6 +11340,14 @@
           "team_history_count": 3
         },
         {
+          "player_id": "507107",
+          "name": "Eliana Alvarez",
+          "number": "4",
+          "age": "11y 1m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/507107/",
+          "team_history_count": 1
+        },
+        {
           "player_id": "504443",
           "name": "Danielle Arredondo",
           "number": "",
@@ -11356,22 +11364,6 @@
           "team_history_count": 1
         },
         {
-          "player_id": "301879",
-          "name": "Ella Ruiz",
-          "number": "",
-          "age": "11y 11m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/301879/",
-          "team_history_count": 3
-        },
-        {
-          "player_id": "429089",
-          "name": "Auburn Venegas",
-          "number": "",
-          "age": "",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/429089/",
-          "team_history_count": 3
-        },
-        {
           "player_id": "262390",
           "name": "Preslie Wilson",
           "number": "2",
@@ -11380,20 +11372,20 @@
           "team_history_count": 2
         },
         {
-          "player_id": "507107",
-          "name": "Eliana Alvarez",
-          "number": "4",
-          "age": "11y 1m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/507107/",
-          "team_history_count": 1
-        },
-        {
           "player_id": "507089",
           "name": "Charlotte Olmeida",
           "number": "9",
           "age": "12y 4m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/507089/",
           "team_history_count": 1
+        },
+        {
+          "player_id": "301879",
+          "name": "Ella Ruiz",
+          "number": "",
+          "age": "11y 11m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/301879/",
+          "team_history_count": 3
         },
         {
           "player_id": "507092",
@@ -11417,6 +11409,14 @@
           "number": "77",
           "age": "11y 7m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/432034/",
+          "team_history_count": 3
+        },
+        {
+          "player_id": "429089",
+          "name": "Auburn Venegas",
+          "number": "",
+          "age": "",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/429089/",
           "team_history_count": 3
         }
       ]
@@ -13010,20 +13010,20 @@
       "roster_count": 12,
       "players": [
         {
-          "player_id": "387013",
-          "name": "Cable Alvarez",
-          "number": "7",
-          "age": "12y 7m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/387013/",
-          "team_history_count": 5
-        },
-        {
           "player_id": "428928",
           "name": "Leah Booher",
           "number": "",
           "age": "12y 10m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/428928/",
           "team_history_count": 4
+        },
+        {
+          "player_id": "428880",
+          "name": "Eva Hanson",
+          "number": "",
+          "age": "12y 9m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/428880/",
+          "team_history_count": 3
         },
         {
           "player_id": "368244",
@@ -13050,6 +13050,14 @@
           "team_history_count": 2
         },
         {
+          "player_id": "387013",
+          "name": "Cable Alvarez",
+          "number": "7",
+          "age": "12y 7m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/387013/",
+          "team_history_count": 5
+        },
+        {
           "player_id": "357865",
           "name": "Olivia Curtis",
           "number": "9",
@@ -13064,14 +13072,6 @@
           "age": "13y 3m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/310243/",
           "team_history_count": 5
-        },
-        {
-          "player_id": "428880",
-          "name": "Eva Hanson",
-          "number": "",
-          "age": "12y 9m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/428880/",
-          "team_history_count": 3
         },
         {
           "player_id": "387019",
@@ -14406,6 +14406,14 @@
           "team_history_count": 8
         },
         {
+          "player_id": "197616",
+          "name": "Bailey Olson",
+          "number": "",
+          "age": "14y 4m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/197616/",
+          "team_history_count": 8
+        },
+        {
           "player_id": "358087",
           "name": "Emily Raker",
           "number": "22",
@@ -14436,14 +14444,6 @@
           "age": "13y 8m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/316935/",
           "team_history_count": 7
-        },
-        {
-          "player_id": "197616",
-          "name": "Bailey Olson",
-          "number": "",
-          "age": "14y 4m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/197616/",
-          "team_history_count": 8
         }
       ]
     },
@@ -16505,6 +16505,14 @@
           "team_history_count": 2
         },
         {
+          "player_id": "433666",
+          "name": "Maddison Simpson",
+          "number": "14",
+          "age": "13y 11m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/433666/",
+          "team_history_count": 3
+        },
+        {
           "player_id": "464641",
           "name": "Audrina Canfield",
           "number": "22",
@@ -16527,14 +16535,6 @@
           "age": "13y 10m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/512338/",
           "team_history_count": 1
-        },
-        {
-          "player_id": "433666",
-          "name": "Maddison Simpson",
-          "number": "14",
-          "age": "13y 11m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/433666/",
-          "team_history_count": 3
         },
         {
           "player_id": "324483",
@@ -19159,6 +19159,14 @@
           "team_history_count": 3
         },
         {
+          "player_id": "502866",
+          "name": "Abby Elenniss",
+          "number": "30",
+          "age": "12y 11m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/502866/",
+          "team_history_count": 1
+        },
+        {
           "player_id": "463129",
           "name": "Lillian Heath",
           "number": "",
@@ -19172,14 +19180,6 @@
           "number": "9",
           "age": "",
           "url": "https://www.playncs.com/fastpitch/Players/Details/501085/",
-          "team_history_count": 1
-        },
-        {
-          "player_id": "502866",
-          "name": "Abby Elenniss",
-          "number": "30",
-          "age": "12y 11m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/502866/",
           "team_history_count": 1
         },
         {
@@ -19919,14 +19919,6 @@
           "team_history_count": 9
         },
         {
-          "player_id": "68520",
-          "name": "Allie Work",
-          "number": "7",
-          "age": "14y 7m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/68520/",
-          "team_history_count": 9
-        },
-        {
           "player_id": "442429",
           "name": "Jazlynn Rodriguez",
           "number": "19",
@@ -19941,6 +19933,14 @@
           "age": "",
           "url": "https://www.playncs.com/fastpitch/Players/Details/233957/",
           "team_history_count": 12
+        },
+        {
+          "player_id": "68520",
+          "name": "Allie Work",
+          "number": "7",
+          "age": "14y 7m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/68520/",
+          "team_history_count": 9
         },
         {
           "player_id": "443459",
@@ -20316,7 +20316,7 @@
       "city": "Austin",
       "region": "TX",
       "url": "https://www.playncs.com/Fastpitch/Teams/Details/89281/texas-bombers-ctx",
-      "roster_count": 11,
+      "roster_count": 12,
       "players": [
         {
           "player_id": "358453",
@@ -20375,6 +20375,22 @@
           "team_history_count": 3
         },
         {
+          "player_id": "241982",
+          "name": "Madeline McDonald",
+          "number": "",
+          "age": "13y 6m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/241982/",
+          "team_history_count": 7
+        },
+        {
+          "player_id": "222188",
+          "name": "Csilla Parrish",
+          "number": "",
+          "age": "14y 11m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/222188/",
+          "team_history_count": 5
+        },
+        {
           "player_id": "325339",
           "name": "Presley Sambrano",
           "number": "22",
@@ -20397,14 +20413,6 @@
           "age": "13y 1m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/468065/",
           "team_history_count": 13
-        },
-        {
-          "player_id": "241982",
-          "name": "Madeline McDonald",
-          "number": "",
-          "age": "13y 6m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/241982/",
-          "team_history_count": 7
         }
       ]
     },
@@ -21063,6 +21071,14 @@
           "team_history_count": 1
         },
         {
+          "player_id": "512014",
+          "name": "Madison Saldana",
+          "number": "",
+          "age": "13y 1m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/512014/",
+          "team_history_count": 1
+        },
+        {
           "player_id": "359623",
           "name": "Sadie Sandall",
           "number": "6",
@@ -21119,14 +21135,6 @@
           "team_history_count": 1
         },
         {
-          "player_id": "512014",
-          "name": "Madison Saldana",
-          "number": "",
-          "age": "13y 1m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/512014/",
-          "team_history_count": 1
-        },
-        {
           "player_id": "356958",
           "name": "Jennifer Walker",
           "number": "22",
@@ -21171,14 +21179,6 @@
           "team_history_count": 5
         },
         {
-          "player_id": "217566",
-          "name": "Jordyn Beavers",
-          "number": "",
-          "age": "",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/217566/",
-          "team_history_count": 8
-        },
-        {
           "player_id": "120851",
           "name": "Emma Stenmark",
           "number": "1",
@@ -21201,6 +21201,14 @@
           "age": "13y 8m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/300858/",
           "team_history_count": 5
+        },
+        {
+          "player_id": "217566",
+          "name": "Jordyn Beavers",
+          "number": "",
+          "age": "",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/217566/",
+          "team_history_count": 8
         },
         {
           "player_id": "233790",
