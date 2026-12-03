@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-03T13:10:41.742046+00:00",
+  "updated_at": "2026-12-03T13:44:21.272478+00:00",
   "alerts": [
+    {
+      "id": "2026-12-03T13:44:00+00:00",
+      "timestamp": "2026-12-03T13:44:00+00:00",
+      "subject": "NCS roster: 0 removed, 1 added",
+      "removed": 0,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Texas Elite CTX Ortiz",
+          "city": "Round Rock",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Hannah Bowers #00"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-03 13:44 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Texas Elite CTX Ortiz - Round Rock, TX\n- added: Hannah Bowers #00",
+      "source_report": "changes-20261203-134419.md"
+    },
     {
       "id": "2026-12-03T04:52:00+00:00",
       "timestamp": "2026-12-03T04:52:00+00:00",
@@ -4170,29 +4193,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-06 19:39 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Gulf Coast Bombers 10U Futures - Seguin, TX\n- added: Jaylee Smith #3",
       "source_report": "changes-20261106-193913.md"
-    },
-    {
-      "id": "2026-11-06T19:13:00+00:00",
-      "timestamp": "2026-11-06T19:13:00+00:00",
-      "subject": "NCS roster: 0 removed, 1 added",
-      "removed": 0,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Powerhouse Palomo",
-          "city": "Liberty Hill",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Nayaliz Sanchez Bidot"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-06 19:13 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Powerhouse Palomo - Liberty Hill, TX\n- added: Nayaliz Sanchez Bidot",
-      "source_report": "changes-20261106-191329.md"
     }
   ]
 }
