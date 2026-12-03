@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-03T17:09:55.560190+00:00",
+  "saved_at": "2026-12-03T18:47:44.770497+00:00",
   "player_details": {
     "265651": {
       "age": "13y 1m",
@@ -75870,6 +75870,78 @@
           "status": "Past"
         }
       ]
+    },
+    "173359": {
+      "age": "13y 8m",
+      "location": "",
+      "team_history": [
+        {
+          "team": "Softball Mechanix 14U DePew",
+          "division": "14U C",
+          "season": "2027 Fastpitch",
+          "status": "Active"
+        },
+        {
+          "team": "Texas BombersCTX-Salado",
+          "division": "14U B",
+          "season": "2027 Fastpitch",
+          "status": "Guest"
+        },
+        {
+          "team": "Excel Elite - Salado",
+          "division": "12U C",
+          "season": "2026 Fastpitch",
+          "status": "Past"
+        },
+        {
+          "team": "Texas Premier 12u",
+          "division": "12U C",
+          "season": "2025 Fastpitch",
+          "status": "Guest"
+        },
+        {
+          "team": "Cen-Tex Savage",
+          "division": "12U C",
+          "season": "2025 Fastpitch",
+          "status": "Removed"
+        },
+        {
+          "team": "CTX  WOLFPACK*",
+          "division": "14U C",
+          "season": "2025 Fastpitch",
+          "status": "Removed"
+        },
+        {
+          "team": "CTX  WOLFPACK",
+          "division": "12U C",
+          "season": "2024 Fastpitch",
+          "status": "Past"
+        },
+        {
+          "team": "254 ALLSTARS",
+          "division": "10U C",
+          "season": "2024 Fastpitch",
+          "status": "Past"
+        },
+        {
+          "team": "Hooks Schultz",
+          "division": "10U C",
+          "season": "2023 Fastpitch",
+          "status": "Guest"
+        },
+        {
+          "team": "TNT",
+          "division": "10U C",
+          "season": "2023 Fastpitch",
+          "status": "Removed"
+        },
+        {
+          "team": "Texas Diamonds",
+          "division": "8U C",
+          "season": "2022 Fastpitch",
+          "status": "Past"
+        }
+      ]
     }
   },
   "teams": {
@@ -76627,6 +76699,27 @@
       "url": "https://www.playncs.com/Fastpitch/Teams/Details/58052/texas-premier-12u",
       "players": [
         {
+          "name": "Harper Thompson",
+          "num": "3",
+          "player_id": "368244",
+          "key": "id:368244",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/368244/"
+        },
+        {
+          "name": "Elizabeth Ovalle",
+          "num": "4",
+          "player_id": "357872",
+          "key": "id:357872",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/357872/"
+        },
+        {
+          "name": "Emma Roth",
+          "num": "5",
+          "player_id": "360024",
+          "key": "id:360024",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/360024/"
+        },
+        {
           "name": "Cable Alvarez",
           "num": "7",
           "player_id": "387013",
@@ -76655,34 +76748,6 @@
           "url": "https://www.playncs.com/fastpitch/Players/Details/310243/"
         },
         {
-          "name": "Eva Hanson",
-          "num": "",
-          "player_id": "428880",
-          "key": "id:428880",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/428880/"
-        },
-        {
-          "name": "Harper Thompson",
-          "num": "3",
-          "player_id": "368244",
-          "key": "id:368244",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/368244/"
-        },
-        {
-          "name": "Elizabeth Ovalle",
-          "num": "4",
-          "player_id": "357872",
-          "key": "id:357872",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/357872/"
-        },
-        {
-          "name": "Emma Roth",
-          "num": "5",
-          "player_id": "360024",
-          "key": "id:360024",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/360024/"
-        },
-        {
           "name": "Nayya Jimenez",
           "num": "16",
           "player_id": "387019",
@@ -76709,6 +76774,13 @@
           "player_id": "357891",
           "key": "id:357891",
           "url": "https://www.playncs.com/fastpitch/Players/Details/357891/"
+        },
+        {
+          "name": "Eva Hanson",
+          "num": "",
+          "player_id": "428880",
+          "key": "id:428880",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/428880/"
         }
       ]
     },
@@ -76841,6 +76913,13 @@
           "url": "https://www.playncs.com/fastpitch/Players/Details/295352/"
         },
         {
+          "name": "Caitlyn McMeen",
+          "num": "19",
+          "player_id": "349389",
+          "key": "id:349389",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/349389/"
+        },
+        {
           "name": "Bailey Olson",
           "num": "",
           "player_id": "197616",
@@ -76853,13 +76932,6 @@
           "player_id": "347716",
           "key": "id:347716",
           "url": "https://www.playncs.com/fastpitch/Players/Details/347716/"
-        },
-        {
-          "name": "Caitlyn McMeen",
-          "num": "19",
-          "player_id": "349389",
-          "key": "id:349389",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/349389/"
         },
         {
           "name": "Emily Raker",
@@ -81563,13 +81635,6 @@
           "url": "https://www.playncs.com/fastpitch/Players/Details/441580/"
         },
         {
-          "name": "Avrii Loftice",
-          "num": "11",
-          "player_id": "317598",
-          "key": "id:317598",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/317598/"
-        },
-        {
           "name": "McKenzie Bennett",
           "num": "12",
           "player_id": "300856",
@@ -81589,6 +81654,13 @@
           "player_id": "233463",
           "key": "id:233463",
           "url": "https://www.playncs.com/fastpitch/Players/Details/233463/"
+        },
+        {
+          "name": "Avrii Loftice",
+          "num": "11",
+          "player_id": "317598",
+          "key": "id:317598",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/317598/"
         },
         {
           "name": "Mia Loredo",
@@ -82179,13 +82251,6 @@
           "url": "https://www.playncs.com/fastpitch/Players/Details/333688/"
         },
         {
-          "name": "Abby Elenniss",
-          "num": "30",
-          "player_id": "502866",
-          "key": "id:502866",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/502866/"
-        },
-        {
           "name": "Lillian Heath",
           "num": "",
           "player_id": "463129",
@@ -82240,6 +82305,13 @@
           "player_id": "465481",
           "key": "id:465481",
           "url": "https://www.playncs.com/fastpitch/Players/Details/465481/"
+        },
+        {
+          "name": "Abby Elenniss",
+          "num": "30",
+          "player_id": "502866",
+          "key": "id:502866",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/502866/"
         },
         {
           "name": "Klaira Woolverton",
@@ -83512,13 +83584,6 @@
           "url": "https://www.playncs.com/fastpitch/Players/Details/507089/"
         },
         {
-          "name": "Jewelia Ortiz",
-          "num": "22",
-          "player_id": "463950",
-          "key": "id:463950",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/463950/"
-        },
-        {
           "name": "Ella Ruiz",
           "num": "",
           "player_id": "301879",
@@ -83531,6 +83596,13 @@
           "player_id": "507092",
           "key": "id:507092",
           "url": "https://www.playncs.com/fastpitch/Players/Details/507092/"
+        },
+        {
+          "name": "Jewelia Ortiz",
+          "num": "22",
+          "player_id": "463950",
+          "key": "id:463950",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/463950/"
         },
         {
           "name": "Avery Sanchez-Melde",
@@ -84100,6 +84172,13 @@
           "url": "https://www.playncs.com/fastpitch/Players/Details/381614/"
         },
         {
+          "name": "Kennedy Klabo",
+          "num": "",
+          "player_id": "276954",
+          "key": "id:276954",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/276954/"
+        },
+        {
           "name": "June Vega",
           "num": "16",
           "player_id": "161341",
@@ -84133,13 +84212,6 @@
           "player_id": "235225",
           "key": "id:235225",
           "url": "https://www.playncs.com/fastpitch/Players/Details/235225/"
-        },
-        {
-          "name": "Kennedy Klabo",
-          "num": "",
-          "player_id": "276954",
-          "key": "id:276954",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/276954/"
         },
         {
           "name": "Harper Wigley",
@@ -85451,6 +85523,13 @@
           "player_id": "275784",
           "key": "id:275784",
           "url": "https://www.playncs.com/fastpitch/Players/Details/275784/"
+        },
+        {
+          "name": "Daniston Sumbera",
+          "num": "",
+          "player_id": "173359",
+          "key": "id:173359",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/173359/"
         }
       ]
     },
@@ -85602,6 +85681,13 @@
           "player_id": "349223",
           "key": "id:349223",
           "url": "https://www.playncs.com/fastpitch/Players/Details/349223/"
+        },
+        {
+          "name": "Carmen Bonds",
+          "num": "10",
+          "player_id": "198247",
+          "key": "id:198247",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/198247/"
         },
         {
           "name": "Amari Allen",
@@ -88551,13 +88637,6 @@
       "url": "https://www.playncs.com/Fastpitch/Teams/Details/90313/austin-outlawz",
       "players": [
         {
-          "name": "Raelyn Lopez",
-          "num": "",
-          "player_id": "464412",
-          "key": "id:464412",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/464412/"
-        },
-        {
           "name": "Emery McGarrahan",
           "num": "1",
           "player_id": "464411",
@@ -88633,6 +88712,13 @@
           "player_id": "356960",
           "key": "id:356960",
           "url": "https://www.playncs.com/fastpitch/Players/Details/356960/"
+        },
+        {
+          "name": "Raelyn Lopez",
+          "num": "",
+          "player_id": "464412",
+          "key": "id:464412",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/464412/"
         },
         {
           "name": "Aliana Sifuentez",
@@ -90443,6 +90529,13 @@
       "url": "https://www.playncs.com/Fastpitch/Teams/Details/91533/texas-premier-14u",
       "players": [
         {
+          "name": "Devon Bosworth",
+          "num": "",
+          "player_id": "310243",
+          "key": "id:310243",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/310243/"
+        },
+        {
           "name": "Harper Thompson",
           "num": "3",
           "player_id": "368244",
@@ -90476,13 +90569,6 @@
           "player_id": "357891",
           "key": "id:357891",
           "url": "https://www.playncs.com/fastpitch/Players/Details/357891/"
-        },
-        {
-          "name": "Devon Bosworth",
-          "num": "",
-          "player_id": "310243",
-          "key": "id:310243",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/310243/"
         },
         {
           "name": "London Carroll",
@@ -93248,13 +93334,6 @@
       "url": "https://www.playncs.com/Fastpitch/Teams/Details/92544/stx-bombers-gold-martinez",
       "players": [
         {
-          "name": "Leya De la Torre",
-          "num": "",
-          "player_id": "200274",
-          "key": "id:200274",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/200274/"
-        },
-        {
           "name": "Ella Lauinger",
           "num": "2",
           "player_id": "179595",
@@ -93302,6 +93381,13 @@
           "player_id": "283820",
           "key": "id:283820",
           "url": "https://www.playncs.com/fastpitch/Players/Details/283820/"
+        },
+        {
+          "name": "Leya De la Torre",
+          "num": "",
+          "player_id": "200274",
+          "key": "id:200274",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/200274/"
         },
         {
           "name": "Adalyn Stewart",
@@ -93534,53 +93620,11 @@
       "url": "https://www.playncs.com/Fastpitch/Teams/Details/91114/buzz-elite-2032",
       "players": [
         {
-          "name": "Joslin Duncan",
-          "num": "51",
-          "player_id": "229978",
-          "key": "id:229978",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/229978/"
-        },
-        {
           "name": "Presley Emery",
           "num": "",
           "player_id": "173771",
           "key": "id:173771",
           "url": "https://www.playncs.com/fastpitch/Players/Details/173771/"
-        },
-        {
-          "name": "Kynlie Newmons",
-          "num": "11",
-          "player_id": "441577",
-          "key": "id:441577",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/441577/"
-        },
-        {
-          "name": "Mattalynn Martinez",
-          "num": "21",
-          "player_id": "169797",
-          "key": "id:169797",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/169797/"
-        },
-        {
-          "name": "Aaliyah Peel",
-          "num": "",
-          "player_id": "217994",
-          "key": "id:217994",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/217994/"
-        },
-        {
-          "name": "Khloe Stevens",
-          "num": "",
-          "player_id": "173774",
-          "key": "id:173774",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/173774/"
-        },
-        {
-          "name": "Khole Stevens",
-          "num": "",
-          "player_id": "247649",
-          "key": "id:247649",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/247649/"
         },
         {
           "name": "Ryleejo Stevens",
@@ -93595,6 +93639,20 @@
           "player_id": "206012",
           "key": "id:206012",
           "url": "https://www.playncs.com/fastpitch/Players/Details/206012/"
+        },
+        {
+          "name": "Kynlie Newmons",
+          "num": "11",
+          "player_id": "441577",
+          "key": "id:441577",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/441577/"
+        },
+        {
+          "name": "Mattalynn Martinez",
+          "num": "21",
+          "player_id": "169797",
+          "key": "id:169797",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/169797/"
         },
         {
           "name": "Lana Yamada Defang",
@@ -93616,6 +93674,34 @@
           "player_id": "286254",
           "key": "id:286254",
           "url": "https://www.playncs.com/fastpitch/Players/Details/286254/"
+        },
+        {
+          "name": "Joslin Duncan",
+          "num": "51",
+          "player_id": "229978",
+          "key": "id:229978",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/229978/"
+        },
+        {
+          "name": "Aaliyah Peel",
+          "num": "",
+          "player_id": "217994",
+          "key": "id:217994",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/217994/"
+        },
+        {
+          "name": "Khloe Stevens",
+          "num": "",
+          "player_id": "173774",
+          "key": "id:173774",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/173774/"
+        },
+        {
+          "name": "Khole Stevens",
+          "num": "",
+          "player_id": "247649",
+          "key": "id:247649",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/247649/"
         }
       ]
     },
@@ -95141,6 +95227,13 @@
           "url": "https://www.playncs.com/fastpitch/Players/Details/305670/"
         },
         {
+          "name": "Marleigh Talerico",
+          "num": "27",
+          "player_id": "436726",
+          "key": "id:436726",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/436726/"
+        },
+        {
           "name": "Olivia Gillen",
           "num": "98",
           "player_id": "199791",
@@ -95167,13 +95260,6 @@
           "player_id": "222076",
           "key": "id:222076",
           "url": "https://www.playncs.com/fastpitch/Players/Details/222076/"
-        },
-        {
-          "name": "Marleigh Talerico",
-          "num": "27",
-          "player_id": "436726",
-          "key": "id:436726",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/436726/"
         }
       ]
     },
