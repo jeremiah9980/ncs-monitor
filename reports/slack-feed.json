@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-03T21:41:00.885472+00:00",
+  "updated_at": "2026-12-03T22:09:52.200811+00:00",
   "alerts": [
+    {
+      "id": "2026-12-03T22:09:00+00:00",
+      "timestamp": "2026-12-03T22:09:00+00:00",
+      "subject": "NCS roster: 0 removed, 1 added",
+      "removed": 0,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Lightning Fastpitch 14U Waco",
+          "city": "Waco",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Danerys Rostro #48"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-03 22:09 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Lightning Fastpitch 14U Waco - Waco, TX\n- added: Danerys Rostro #48",
+      "source_report": "changes-20261203-220950.md"
+    },
     {
       "id": "2026-12-03T20:43:00+00:00",
       "timestamp": "2026-12-03T20:43:00+00:00",
@@ -4215,33 +4238,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-07 14:10 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## GCB-Weston - Seguin, TX\n- added: Diem Castillo",
       "source_report": "changes-20261107-141005.md"
-    },
-    {
-      "id": "2026-11-07T13:41:00+00:00",
-      "timestamp": "2026-11-07T13:41:00+00:00",
-      "subject": "NCS roster: 0 removed, 5 added",
-      "removed": 0,
-      "added": 5,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Diamond Crushers",
-          "city": "Round Rock",
-          "region": "TX",
-          "new_team": true,
-          "removed": [],
-          "added": [
-            "Hailynne Price #5",
-            "Zelah Smith",
-            "Kira Torres",
-            "Eliana Trimble",
-            "Peyton West"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-07 13:41 UTC\n\n**0 removed - 5 added** across 1 team(s). 1 new team(s) tracked.\n\n## Diamond Crushers - Round Rock, TX\n- New team now tracked (5 player(s) on roster).\n- added: Hailynne Price #5\n- added: Zelah Smith\n- added: Kira Torres\n- added: Eliana Trimble\n- added: Peyton West",
-      "source_report": "changes-20261107-134147.md"
     }
   ]
 }
