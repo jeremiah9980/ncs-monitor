@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-04T19:39:36.912154+00:00",
+  "updated_at": "2026-12-04T20:39:48.309609+00:00",
   "alerts": [
+    {
+      "id": "2026-12-04T20:39:00+00:00",
+      "timestamp": "2026-12-04T20:39:00+00:00",
+      "subject": "NCS roster: 1 removed, 0 added",
+      "removed": 1,
+      "added": 0,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Bombers CTX 10U-Singletary",
+          "city": "Austin",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Ruby McKay #1"
+          ],
+          "added": [],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-04 20:39 UTC\n\n**1 removed - 0 added** across 1 team(s).\n\n## Bombers CTX 10U-Singletary - Austin, TX\n- REMOVED: Ruby McKay #1",
+      "source_report": "changes-20261204-203947.md"
+    },
     {
       "id": "2026-12-04T18:40:00+00:00",
       "timestamp": "2026-12-04T18:40:00+00:00",
@@ -4248,32 +4271,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-09 04:40 UTC\n\n**0 removed - 2 added** across 1 team(s).\n\n## Artic Outlawz - Austin, TX\n- added: Gemma Laudadio #03\n- added: Emma Lynch #18",
       "source_report": "changes-20261109-044021.md"
-    },
-    {
-      "id": "2026-11-09T04:09:00+00:00",
-      "timestamp": "2026-11-09T04:09:00+00:00",
-      "subject": "NCS roster: 0 removed, 4 added",
-      "removed": 0,
-      "added": 4,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Artic Outlawz",
-          "city": "Austin",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Hailee Dienhart #00",
-            "Mila Ayers #5",
-            "Zoe Forshage #12",
-            "Sara McDaniel #14"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-09 04:09 UTC\n\n**0 removed - 4 added** across 1 team(s).\n\n## Artic Outlawz - Austin, TX\n- added: Hailee Dienhart #00\n- added: Mila Ayers #5\n- added: Zoe Forshage #12\n- added: Sara McDaniel #14",
-      "source_report": "changes-20261109-040950.md"
     }
   ]
 }
