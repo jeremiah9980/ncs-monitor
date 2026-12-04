@@ -1,6 +1,64 @@
 {
-  "updated_at": "2026-12-04T00:11:11.814996+00:00",
+  "updated_at": "2026-12-04T01:25:17.371507+00:00",
   "alerts": [
+    {
+      "id": "2026-12-04T01:25:00+00:00",
+      "timestamp": "2026-12-04T01:25:00+00:00",
+      "subject": "NCS roster: 0 removed, 6 added",
+      "removed": 0,
+      "added": 6,
+      "team_count": 4,
+      "teams": [
+        {
+          "name": "Team Rollin",
+          "city": "Austin",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Ava Handy",
+            "Georgia Rhem",
+            "Claire Surina"
+          ],
+          "roster": []
+        },
+        {
+          "name": "Team Rollin 10u*",
+          "city": "Austin",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Hollis Inderman"
+          ],
+          "roster": []
+        },
+        {
+          "name": "Powerhouse 12u Cavazos",
+          "city": "Bertram",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Kathryn Dodge"
+          ],
+          "roster": []
+        },
+        {
+          "name": "Texas Elite CTX Ortiz",
+          "city": "Round Rock",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Makayla Beniot #0"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-04 01:25 UTC\n\n**0 removed - 6 added** across 4 team(s).\n\n## Team Rollin - Austin, TX\n- added: Ava Handy\n- added: Georgia Rhem\n- added: Claire Surina\n\n## Team Rollin 10u* - Austin, TX\n- added: Hollis Inderman\n\n## Powerhouse 12u Cavazos - Bertram, TX\n- added: Kathryn Dodge\n\n## Texas Elite CTX Ortiz - Round Rock, TX\n- added: Makayla Beniot #0",
+      "source_report": "changes-20261204-012516.md"
+    },
     {
       "id": "2026-12-04T00:11:00+00:00",
       "timestamp": "2026-12-04T00:11:00+00:00",
@@ -4216,29 +4274,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-08 14:12 UTC\n\n**0 removed - 0 added** across 1 team(s). 1 new team(s) tracked.\n\n## Artic Outlawz - Austin, TX\n- New team now tracked (0 player(s) on roster).",
       "source_report": "changes-20261108-141202.md"
-    },
-    {
-      "id": "2026-11-08T01:39:00+00:00",
-      "timestamp": "2026-11-08T01:39:00+00:00",
-      "subject": "NCS roster: 1 removed, 0 added",
-      "removed": 1,
-      "added": 0,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "ROYALS ELITE",
-          "city": "Georgetown",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Millie Walker #7"
-          ],
-          "added": [],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-08 01:39 UTC\n\n**1 removed - 0 added** across 1 team(s).\n\n## ROYALS ELITE - Georgetown, TX\n- REMOVED: Millie Walker #7",
-      "source_report": "changes-20261108-013908.md"
     }
   ]
 }
