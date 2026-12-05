@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-05T16:11:57.568732+00:00",
+  "updated_at": "2026-12-05T16:40:09.219439+00:00",
   "alerts": [
+    {
+      "id": "2026-12-05T16:40:00+00:00",
+      "timestamp": "2026-12-05T16:40:00+00:00",
+      "subject": "NCS roster: 0 removed, 1 added",
+      "removed": 0,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Powerhouse 12u Cavazos",
+          "city": "Bertram",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Makenzie Kruger"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-05 16:40 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Powerhouse 12u Cavazos - Bertram, TX\n- added: Makenzie Kruger",
+      "source_report": "changes-20261205-164008.md"
+    },
     {
       "id": "2026-12-05T14:39:00+00:00",
       "timestamp": "2026-12-05T14:39:00+00:00",
@@ -4248,29 +4271,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-09 20:12 UTC\n\n**0 removed - 2 added** across 1 team(s).\n\n## Heat Fastpitch-Jackson - Waco, TX\n- added: Juliana Calderon\n- added: Angelique Negrete",
       "source_report": "changes-20261109-201212.md"
-    },
-    {
-      "id": "2026-11-09T16:39:00+00:00",
-      "timestamp": "2026-11-09T16:39:00+00:00",
-      "subject": "NCS roster: 0 removed, 1 added",
-      "removed": 0,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Austin Crush 14U",
-          "city": "Austin",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Mila Michael"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-09 16:39 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Austin Crush 14U - Austin, TX\n- added: Mila Michael",
-      "source_report": "changes-20261109-163927.md"
     }
   ]
 }
