@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-05T04:42:17.713004+00:00",
+  "updated_at": "2026-12-05T05:12:41.867177+00:00",
   "alerts": [
+    {
+      "id": "2026-12-05T05:12:00+00:00",
+      "timestamp": "2026-12-05T05:12:00+00:00",
+      "subject": "NCS roster: 0 removed, 4 added",
+      "removed": 0,
+      "added": 4,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "TX BOMBERS CTX 2K14 VALENZUELA",
+          "city": "KILLEEN",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Hagen Do\u00f1es",
+            "Isla Kelly",
+            "Lyric Lindsey",
+            "Zoe Ponce"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-05 05:12 UTC\n\n**0 removed - 4 added** across 1 team(s).\n\n## TX BOMBERS CTX 2K14 VALENZUELA - KILLEEN, TX\n- added: Hagen Do\u00f1es\n- added: Isla Kelly\n- added: Lyric Lindsey\n- added: Zoe Ponce",
+      "source_report": "changes-20261205-051240.md"
+    },
     {
       "id": "2026-12-05T00:11:00+00:00",
       "timestamp": "2026-12-05T00:11:00+00:00",
@@ -4248,29 +4274,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-09 15:11 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Primetime 10U Graves - Round Rock, TX\n- added: Sawyer Hohnstreiter",
       "source_report": "changes-20261109-151154.md"
-    },
-    {
-      "id": "2026-11-09T14:42:00+00:00",
-      "timestamp": "2026-11-09T14:42:00+00:00",
-      "subject": "NCS roster: 0 removed, 1 added",
-      "removed": 0,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Texas Independent",
-          "city": "Kyle",
-          "region": "TX",
-          "new_team": true,
-          "removed": [],
-          "added": [
-            "Viviana Besa #99"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-09 14:42 UTC\n\n**0 removed - 1 added** across 1 team(s). 1 new team(s) tracked.\n\n## Texas Independent - Kyle, TX\n- New team now tracked (1 player(s) on roster).\n- added: Viviana Besa #99",
-      "source_report": "changes-20261109-144214.md"
     }
   ]
 }
