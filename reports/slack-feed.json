@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-04T23:11:05.407398+00:00",
+  "updated_at": "2026-12-05T00:11:26.874845+00:00",
   "alerts": [
+    {
+      "id": "2026-12-05T00:11:00+00:00",
+      "timestamp": "2026-12-05T00:11:00+00:00",
+      "subject": "NCS roster: 0 removed, 1 added",
+      "removed": 0,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Woods Powerhouse 14U",
+          "city": "Liberty Hill",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Trinity Cowey"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-05 00:11 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Woods Powerhouse 14U - Liberty Hill, TX\n- added: Trinity Cowey",
+      "source_report": "changes-20261205-001125.md"
+    },
     {
       "id": "2026-12-04T21:09:00+00:00",
       "timestamp": "2026-12-04T21:09:00+00:00",
@@ -4248,30 +4271,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-09 14:42 UTC\n\n**0 removed - 1 added** across 1 team(s). 1 new team(s) tracked.\n\n## Texas Independent - Kyle, TX\n- New team now tracked (1 player(s) on roster).\n- added: Viviana Besa #99",
       "source_report": "changes-20261109-144214.md"
-    },
-    {
-      "id": "2026-11-09T14:09:00+00:00",
-      "timestamp": "2026-11-09T14:09:00+00:00",
-      "subject": "NCS roster: 0 removed, 2 added",
-      "removed": 0,
-      "added": 2,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "GTX Crush",
-          "city": "Georgetown",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Madeline Gattarello",
-            "Chacelyn Hammitt"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-09 14:09 UTC\n\n**0 removed - 2 added** across 1 team(s).\n\n## GTX Crush - Georgetown, TX\n- added: Madeline Gattarello\n- added: Chacelyn Hammitt",
-      "source_report": "changes-20261109-140915.md"
     }
   ]
 }
