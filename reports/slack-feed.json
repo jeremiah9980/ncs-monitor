@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-06T13:08:59.874294+00:00",
+  "updated_at": "2026-12-06T13:39:35.835838+00:00",
   "alerts": [
+    {
+      "id": "2026-12-06T13:39:00+00:00",
+      "timestamp": "2026-12-06T13:39:00+00:00",
+      "subject": "NCS roster: 1 removed, 0 added",
+      "removed": 1,
+      "added": 0,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Woods Powerhouse 14U",
+          "city": "Liberty Hill",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Payton Garrison"
+          ],
+          "added": [],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-06 13:39 UTC\n\n**1 removed - 0 added** across 1 team(s).\n\n## Woods Powerhouse 14U - Liberty Hill, TX\n- REMOVED: Payton Garrison",
+      "source_report": "changes-20261206-133934.md"
+    },
     {
       "id": "2026-12-06T03:10:00+00:00",
       "timestamp": "2026-12-06T03:10:00+00:00",
@@ -4252,40 +4275,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-10 12:01 UTC\n\n**41 removed - 0 added** across 25 team(s).\n\n## Texas Venom 14U - Leander, TX\n- REMOVED: BAILEY COGGIN\n\n## GTX Crush - Georgetown, TX\n- REMOVED: Karly Beene\n\n## CTX Bombers-Meza - Georgetown, TX\n- REMOVED: Aubrey Balcom\n\n## Bad & Boujee* - GEORGETOWN, TX\n- REMOVED: Ariella Lund #99\n\n## Hotshots 2k14 Vega - Georgetown, TX\n- REMOVED: Lyric Lindsay\n\n## POWERHOUSE 12U SZETELA - LIBERTY HILL, TX\n- REMOVED: Hagen Do\u00f1es #3\n\n## Blaze CTX 10U - Evans - Cedar Park, TX\n- REMOVED: Charlie Heard\n\n## TXplosion Fastpitch- Smith - Copperas Cove, TX\n- REMOVED: Aiyana McMillian\n\n## Powerhouse Palomo - Liberty Hill, TX\n- REMOVED: Nayaliz Sanchez Bidot\n- REMOVED: Ashtyn Villanueva\n- REMOVED: Presley Graves #21\n\n## Texas Reign Fastpitch - Jarrell, TX\n- REMOVED: Isabella Adame\n- REMOVED: Emery McGarrahan\n\n## Texas Rage Guerrero - Seguin, TX\n- REMOVED: Olivia Gillen\n\n## FCA Fastpitch Sheffield - Waco, TX\n- REMOVED: Swayzee Bryant #4\n- REMOVED: Payslee Parker #79\n- REMOVED: Kate Sublett\n\n## CTX Blaze-Gerdes - Leander, TX\n- REMOVED: Hailey DeBonis\n\n## Lightning Fastpitch 14U Waco - Waco, TX\n- REMOVED: Marlene Orellan #18\n- REMOVED: Rylie Ashcraft #38\n\n## Bar-None 14U Mayfield - Seguin, TX\n- REMOVED: Brileigh Verderber\n\n## Powerhouse 12u Cavazos - Bertram, TX\n- REMOVED: Marron Johnson\n\n## Woods Powerhouse 14U - Liberty Hill, TX\n- REMOVED: Darcy Diffen\n- REMOVED: Ellianna Esquivel\n- REMOVED: Olivia Smith\n\n## Texas Premier 14u - Austin, TX\n- REMOVED: Audrina Canfield #22\n\n## Tritons 14u Matias/Zapata - Hutto, TX\n- REMOVED: Kinley Clark\n- REMOVED: Kathryn Lamb\n\n## Corespeed Fastpitch - Liberty Hill, TX\n- REMOVED: Laylah Salgado #24\n- REMOVED: Alonna Borsellino #55\n\n## Ignite 10 - Troy, TX\n- REMOVED: Madeline Gattarello #14\n- REMOVED: Chacelyn Hammitt #15\n- REMOVED: Melanie Salazar\n\n## Illusions Gold Atx-14U - Pflugerville, TX\n- REMOVED: Layla Martinez\n\n## Magic Fastpitch 10U Davis - Waco, TX\n- REMOVED: Aniston Deike\n\n## Texas Twelve Capital City 14u Maroon - Liberty Hill, TX\n- REMOVED: Ayda Faglie\n- REMOVED: Annabelle Lewandowski\n- REMOVED: Kinley Patton\n\n## Buzz Bold - Waco, TX\n- REMOVED: Jordyn Beavers\n- REMOVED: Blakely Garner\n- REMOVED: Avrii Loftice",
       "source_report": "changes-20261110-120134.md"
-    },
-    {
-      "id": "2026-11-10T03:59:00+00:00",
-      "timestamp": "2026-11-10T03:59:00+00:00",
-      "subject": "NCS roster: 0 removed, 2 added",
-      "removed": 0,
-      "added": 2,
-      "team_count": 2,
-      "teams": [
-        {
-          "name": "Austin Crush 14U",
-          "city": "Austin",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Kalena Orta #2"
-          ],
-          "roster": []
-        },
-        {
-          "name": "PowerHouse Andrade",
-          "city": "Liberty Hill",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Adelynn Seelig #17"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-10 03:59 UTC\n\n**0 removed - 2 added** across 2 team(s).\n\n## Austin Crush 14U - Austin, TX\n- added: Kalena Orta #2\n\n## PowerHouse Andrade - Liberty Hill, TX\n- added: Adelynn Seelig #17",
-      "source_report": "changes-20261110-035950.md"
     }
   ]
 }
