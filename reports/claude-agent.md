@@ -1,7 +1,7 @@
 # Claude Roster Agent Report
 
-Generated: **2026-12-06T02:41:07+00:00**
-Snapshot saved: **2026-12-06T00:56:12.050052+00:00**
+Generated: **2026-12-06T03:10:16+00:00**
+Snapshot saved: **2026-12-06T03:10:02.065761+00:00**
 
 > Claude API was not used for this run, so this is a deterministic fallback report.
 > Reason: HTTP Error 404: Not Found
@@ -15,7 +15,7 @@ Snapshot saved: **2026-12-06T00:56:12.050052+00:00**
 
 ## Watchlist health
 
-- **Bombers CTX 10U-Singletary** — 10U B — Austin, TX — 11 rostered players
+- **Bombers CTX 10U-Singletary** — 10U B — Austin, TX — 10 rostered players
 - **Next Level Bandits** — 10U B — Bertram, TX — 10 rostered players
 - **LONESTAR SOFTBALL CLUB RED- 10u** — 10U B — Dripping Springs, TX — 11 rostered players
 - **Texas Trailblazers** — 10U B — Dripping Springs, TX — 8 rostered players
