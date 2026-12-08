@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-08T15:39:51.804854+00:00",
+  "updated_at": "2026-12-08T16:10:11.339254+00:00",
   "alerts": [
+    {
+      "id": "2026-12-08T16:10:00+00:00",
+      "timestamp": "2026-12-08T16:10:00+00:00",
+      "subject": "NCS roster: 0 removed, 1 added",
+      "removed": 0,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Blaze CTX 12U",
+          "city": "Gibson - Round Rock",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "View Player"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-08 16:10 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Blaze CTX 12U - Gibson - Round Rock, TX\n- added: View Player",
+      "source_report": "changes-20261208-161010.md"
+    },
     {
       "id": "2026-12-08T08:10:00+00:00",
       "timestamp": "2026-12-08T08:10:00+00:00",
@@ -3784,98 +3807,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-14 09:43 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Texas Prospects PMIC - Temple, TX\n- added: Leila Edwards #11",
       "source_report": "changes-20261114-094333.md"
-    },
-    {
-      "id": "2026-11-14T02:55:00+00:00",
-      "timestamp": "2026-11-14T02:55:00+00:00",
-      "subject": "NCS roster: 1 removed, 8 added",
-      "removed": 1,
-      "added": 8,
-      "team_count": 7,
-      "teams": [
-        {
-          "name": "Buzz Salinas 14U Elite",
-          "city": "Waco",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Khole Stevens #00"
-          ],
-          "roster": []
-        },
-        {
-          "name": "Next Generation 12U LTA",
-          "city": "San Marcos",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Carliegh Wisodm"
-          ],
-          "roster": []
-        },
-        {
-          "name": "Bar-None 14U Mayfield",
-          "city": "Seguin",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Telise Gordon"
-          ],
-          "roster": []
-        },
-        {
-          "name": "TXPlosion Fastpitch-10u",
-          "city": "Killeen",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Sanaya Hernandez"
-          ],
-          "roster": []
-        },
-        {
-          "name": "Ignite 12U",
-          "city": "Troy",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Jolene Wise #21"
-          ],
-          "roster": []
-        },
-        {
-          "name": "Disciple Softball 12U-O'Neal",
-          "city": "Waco",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Kora Cuellar",
-            "Cyann Mooney"
-          ],
-          "roster": []
-        },
-        {
-          "name": "Pure Prospects 2k16 -Rios",
-          "city": "Waco",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Juliana Hernandez"
-          ],
-          "added": [
-            "Addison Grace"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-14 02:55 UTC\n\n**1 removed - 8 added** across 7 team(s).\n\n## Buzz Salinas 14U Elite - Waco, TX\n- added: Khole Stevens #00\n\n## Next Generation 12U LTA - San Marcos, TX\n- added: Carliegh Wisodm\n\n## Bar-None 14U Mayfield - Seguin, TX\n- added: Telise Gordon\n\n## TXPlosion Fastpitch-10u - Killeen, TX\n- added: Sanaya Hernandez\n\n## Ignite 12U - Troy, TX\n- added: Jolene Wise #21\n\n## Disciple Softball 12U-O'Neal - Waco, TX\n- added: Kora Cuellar\n- added: Cyann Mooney\n\n## Pure Prospects 2k16 -Rios - Waco, TX\n- REMOVED: Juliana Hernandez\n- added: Addison Grace",
-      "source_report": "changes-20261114-025508.md"
     }
   ]
 }
