@@ -1,6 +1,227 @@
 {
-  "updated_at": "2026-12-08T07:38:56.310335+00:00",
+  "updated_at": "2026-12-08T08:10:13.249929+00:00",
   "alerts": [
+    {
+      "id": "2026-12-08T08:10:00+00:00",
+      "timestamp": "2026-12-08T08:10:00+00:00",
+      "subject": "NCS roster: 39 removed, 0 added",
+      "removed": 39,
+      "added": 0,
+      "team_count": 17,
+      "teams": [
+        {
+          "name": "Blaze CTX 12U",
+          "city": "Gibson - Round Rock",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Rowan Cozart #16",
+            "Alanna Escamilla"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "Buzz Salinas 14U Elite",
+          "city": "Waco",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Landree Hromadka",
+            "Brenlee Voss"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "Next Level Bandits 2k12 National",
+          "city": "Bertram",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Desni Ochoa"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "Team Rollin",
+          "city": "Austin",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Georgia Rhem",
+            "Claire Surina"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "Texas BombersCTX-Salado",
+          "city": "Salado",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Katalina Perez",
+            "Daniston Sumbera"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "Texas BombersCTX-Salado-Mickey",
+          "city": "Salado",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Carmen Bonds #10"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "Texas Bombers CTX*",
+          "city": "Austin",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Madeline Martin",
+            "Madeline McDonald",
+            "Csilla Parrish"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "Powerhouse Palomo",
+          "city": "Liberty Hill",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Hazel Garcia",
+            "Jazlyn Garcia",
+            "Ashtyn Villanueva"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "Austin Outlawz",
+          "city": "Austin",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Raelyn Lopez",
+            "Erika Vega #9"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "CTX Blaze-Gerdes",
+          "city": "Leander",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Amy Williams #12",
+            "Ariel Davis #90"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "TX BOMBERS CTX 2K14 VALENZUELA",
+          "city": "KILLEEN",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Hagen Do\u00f1es",
+            "Isla Kelly",
+            "Lyric Lindsey"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "Lightning Fastpitch 14U Waco",
+          "city": "Waco",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Kaylee Kent #18",
+            "Danerys Rostro #48"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "Powerhouse 12u Cavazos",
+          "city": "Bertram",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Reese Coughlin",
+            "Kathryn Dodge",
+            "Makenzie Kruger"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "Woods Powerhouse 14U",
+          "city": "Liberty Hill",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Trinity Cowey",
+            "Maisie Finkelstein",
+            "Aryanna Palomo"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "Magic Fastpitch 10U Davis",
+          "city": "Waco",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Tayven Boen",
+            "Olivia Chase",
+            "Aniston Deike"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "TX 12 RAGE",
+          "city": "SAN MARCOS",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Emma Gallegos",
+            "Presley Gray",
+            "Avery Sanchez-Melde"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "Texas Elite CTX Ortiz",
+          "city": "Round Rock",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Makayla Beniot #0",
+            "Hannah Bowers #00"
+          ],
+          "added": [],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-08 08:10 UTC\n\n**39 removed - 0 added** across 17 team(s).\n\n## Blaze CTX 12U - Gibson - Round Rock, TX\n- REMOVED: Rowan Cozart #16\n- REMOVED: Alanna Escamilla\n\n## Buzz Salinas 14U Elite - Waco, TX\n- REMOVED: Landree Hromadka\n- REMOVED: Brenlee Voss\n\n## Next Level Bandits 2k12 National - Bertram, TX\n- REMOVED: Desni Ochoa\n\n## Team Rollin - Austin, TX\n- REMOVED: Georgia Rhem\n- REMOVED: Claire Surina\n\n## Texas BombersCTX-Salado - Salado, TX\n- REMOVED: Katalina Perez\n- REMOVED: Daniston Sumbera\n\n## Texas BombersCTX-Salado-Mickey - Salado, TX\n- REMOVED: Carmen Bonds #10\n\n## Texas Bombers CTX* - Austin, TX\n- REMOVED: Madeline Martin\n- REMOVED: Madeline McDonald\n- REMOVED: Csilla Parrish\n\n## Powerhouse Palomo - Liberty Hill, TX\n- REMOVED: Hazel Garcia\n- REMOVED: Jazlyn Garcia\n- REMOVED: Ashtyn Villanueva\n\n## Austin Outlawz - Austin, TX\n- REMOVED: Raelyn Lopez\n- REMOVED: Erika Vega #9\n\n## CTX Blaze-Gerdes - Leander, TX\n- REMOVED: Amy Williams #12\n- REMOVED: Ariel Davis #90\n\n## TX BOMBERS CTX 2K14 VALENZUELA - KILLEEN, TX\n- REMOVED: Hagen Do\u00f1es\n- REMOVED: Isla Kelly\n- REMOVED: Lyric Lindsey\n\n## Lightning Fastpitch 14U Waco - Waco, TX\n- REMOVED: Kaylee Kent #18\n- REMOVED: Danerys Rostro #48\n\n## Powerhouse 12u Cavazos - Bertram, TX\n- REMOVED: Reese Coughlin\n- REMOVED: Kathryn Dodge\n- REMOVED: Makenzie Kruger\n\n## Woods Powerhouse 14U - Liberty Hill, TX\n- REMOVED: Trinity Cowey\n- REMOVED: Maisie Finkelstein\n- REMOVED: Aryanna Palomo\n\n## Magic Fastpitch 10U Davis - Waco, TX\n- REMOVED: Tayven Boen\n- REMOVED: Olivia Chase\n- REMOVED: Aniston Deike\n\n## TX 12 RAGE - SAN MARCOS, TX\n- REMOVED: Emma Gallegos\n- REMOVED: Presley Gray\n- REMOVED: Avery Sanchez-Melde\n\n## Texas Elite CTX Ortiz - Round Rock, TX\n- REMOVED: Makayla Beniot #0\n- REMOVED: Hannah Bowers #00",
+      "source_report": "changes-20261208-081012.md"
+    },
     {
       "id": "2026-12-08T05:08:00+00:00",
       "timestamp": "2026-12-08T05:08:00+00:00",
@@ -3655,52 +3876,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-14 02:55 UTC\n\n**1 removed - 8 added** across 7 team(s).\n\n## Buzz Salinas 14U Elite - Waco, TX\n- added: Khole Stevens #00\n\n## Next Generation 12U LTA - San Marcos, TX\n- added: Carliegh Wisodm\n\n## Bar-None 14U Mayfield - Seguin, TX\n- added: Telise Gordon\n\n## TXPlosion Fastpitch-10u - Killeen, TX\n- added: Sanaya Hernandez\n\n## Ignite 12U - Troy, TX\n- added: Jolene Wise #21\n\n## Disciple Softball 12U-O'Neal - Waco, TX\n- added: Kora Cuellar\n- added: Cyann Mooney\n\n## Pure Prospects 2k16 -Rios - Waco, TX\n- REMOVED: Juliana Hernandez\n- added: Addison Grace",
       "source_report": "changes-20261114-025508.md"
-    },
-    {
-      "id": "2026-11-13T23:08:00+00:00",
-      "timestamp": "2026-11-13T23:08:00+00:00",
-      "subject": "NCS roster: 1 removed, 3 added",
-      "removed": 1,
-      "added": 3,
-      "team_count": 3,
-      "teams": [
-        {
-          "name": "Buzz Elite- 2035 Gilliland*",
-          "city": "Georgetown",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Kamryn Christianson",
-            "Bree Guajardo #29"
-          ],
-          "roster": []
-        },
-        {
-          "name": "GTX Crush",
-          "city": "Georgetown",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Kamryn Christianson #11"
-          ],
-          "added": [],
-          "roster": []
-        },
-        {
-          "name": "Next Level Bandits 14u",
-          "city": "Bertram",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Kathryn Dodge"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-13 23:08 UTC\n\n**1 removed - 3 added** across 3 team(s).\n\n## Buzz Elite- 2035 Gilliland* - Georgetown, TX\n- added: Kamryn Christianson\n- added: Bree Guajardo #29\n\n## GTX Crush - Georgetown, TX\n- REMOVED: Kamryn Christianson #11\n\n## Next Level Bandits 14u - Bertram, TX\n- added: Kathryn Dodge",
-      "source_report": "changes-20261113-230808.md"
     }
   ]
 }
