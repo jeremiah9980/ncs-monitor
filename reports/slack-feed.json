@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-08T04:09:30.852872+00:00",
+  "updated_at": "2026-12-08T04:39:41.185277+00:00",
   "alerts": [
+    {
+      "id": "2026-12-08T04:39:00+00:00",
+      "timestamp": "2026-12-08T04:39:00+00:00",
+      "subject": "NCS roster: 1 removed, 0 added",
+      "removed": 1,
+      "added": 0,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Clutch-Olivarri",
+          "city": "Temple",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "Aleina Pilgrim #23"
+          ],
+          "added": [],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-08 04:39 UTC\n\n**1 removed - 0 added** across 1 team(s).\n\n## Clutch-Olivarri - Temple, TX\n- REMOVED: Aleina Pilgrim #23",
+      "source_report": "changes-20261208-043940.md"
+    },
     {
       "id": "2026-12-08T02:09:00+00:00",
       "timestamp": "2026-12-08T02:09:00+00:00",
@@ -3701,62 +3724,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-13 18:03 UTC\n\n**0 removed - 4 added** across 3 team(s).\n\n## ROYALS ELITE - Georgetown, TX\n- added: Emilia Crispin #0\n- added: Heaven King #6\n\n## Primetime Gold - Georgetown, TX\n- added: Zoey Arabella Vela\n\n## TX 12 RAGE - SAN MARCOS, TX\n- added: Camree Oertli",
       "source_report": "changes-20261113-180326.md"
-    },
-    {
-      "id": "2026-11-13T10:16:00+00:00",
-      "timestamp": "2026-11-13T10:16:00+00:00",
-      "subject": "NCS roster: 0 removed, 14 added",
-      "removed": 0,
-      "added": 14,
-      "team_count": 3,
-      "teams": [
-        {
-          "name": "WarHawks",
-          "city": "Leander",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Kylie Fonseca",
-            "Lily Hobbs"
-          ],
-          "roster": []
-        },
-        {
-          "name": "Vikings Fastpitch",
-          "city": "Lago Vista",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Olivia Alvarez"
-          ],
-          "roster": []
-        },
-        {
-          "name": "Anchondo 10U Stars Fastpitch",
-          "city": "Austin",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Hailey Artman",
-            "Naia Beres",
-            "Wren Egan",
-            "Avery Goodwin",
-            "Quinn Leahy",
-            "Azeala Merriam",
-            "Arya Ocasio",
-            "Chloe Reese",
-            "Charlotte St Peter",
-            "Priscilla Stinson",
-            "Meri Stokes"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-13 10:16 UTC\n\n**0 removed - 14 added** across 3 team(s).\n\n## WarHawks - Leander, TX\n- added: Kylie Fonseca\n- added: Lily Hobbs\n\n## Vikings Fastpitch - Lago Vista, TX\n- added: Olivia Alvarez\n\n## Anchondo 10U Stars Fastpitch - Austin, TX\n- added: Hailey Artman\n- added: Naia Beres\n- added: Wren Egan\n- added: Avery Goodwin\n- added: Quinn Leahy\n- added: Azeala Merriam\n- added: Arya Ocasio\n- added: Chloe Reese\n- added: Charlotte St Peter\n- added: Priscilla Stinson\n- added: Meri Stokes",
-      "source_report": "changes-20261113-101636.md"
     }
   ]
 }
