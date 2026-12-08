@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-08T04:39:41.185277+00:00",
+  "updated_at": "2026-12-08T05:08:58.610452+00:00",
   "alerts": [
+    {
+      "id": "2026-12-08T05:08:00+00:00",
+      "timestamp": "2026-12-08T05:08:00+00:00",
+      "subject": "NCS roster: 0 removed, 1 added",
+      "removed": 0,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Clutch-Olivarri",
+          "city": "Temple",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "Elli Ortiz #0"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-08 05:08 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Clutch-Olivarri - Temple, TX\n- added: Elli Ortiz #0",
+      "source_report": "changes-20261208-050857.md"
+    },
     {
       "id": "2026-12-08T04:39:00+00:00",
       "timestamp": "2026-12-08T04:39:00+00:00",
@@ -3678,52 +3701,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-13 23:08 UTC\n\n**1 removed - 3 added** across 3 team(s).\n\n## Buzz Elite- 2035 Gilliland* - Georgetown, TX\n- added: Kamryn Christianson\n- added: Bree Guajardo #29\n\n## GTX Crush - Georgetown, TX\n- REMOVED: Kamryn Christianson #11\n\n## Next Level Bandits 14u - Bertram, TX\n- added: Kathryn Dodge",
       "source_report": "changes-20261113-230808.md"
-    },
-    {
-      "id": "2026-11-13T18:03:00+00:00",
-      "timestamp": "2026-11-13T18:03:00+00:00",
-      "subject": "NCS roster: 0 removed, 4 added",
-      "removed": 0,
-      "added": 4,
-      "team_count": 3,
-      "teams": [
-        {
-          "name": "ROYALS ELITE",
-          "city": "Georgetown",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Emilia Crispin #0",
-            "Heaven King #6"
-          ],
-          "roster": []
-        },
-        {
-          "name": "Primetime Gold",
-          "city": "Georgetown",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Zoey Arabella Vela"
-          ],
-          "roster": []
-        },
-        {
-          "name": "TX 12 RAGE",
-          "city": "SAN MARCOS",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Camree Oertli"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-13 18:03 UTC\n\n**0 removed - 4 added** across 3 team(s).\n\n## ROYALS ELITE - Georgetown, TX\n- added: Emilia Crispin #0\n- added: Heaven King #6\n\n## Primetime Gold - Georgetown, TX\n- added: Zoey Arabella Vela\n\n## TX 12 RAGE - SAN MARCOS, TX\n- added: Camree Oertli",
-      "source_report": "changes-20261113-180326.md"
     }
   ]
 }
