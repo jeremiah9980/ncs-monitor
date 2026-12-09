@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-08T23:40:36.330529+00:00",
+  "updated_at": "2026-12-09T00:10:14.603840+00:00",
   "alerts": [
+    {
+      "id": "2026-12-09T00:10:00+00:00",
+      "timestamp": "2026-12-09T00:10:00+00:00",
+      "subject": "NCS roster: 3 removed, 0 added",
+      "removed": 3,
+      "added": 0,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "NexGen 14u",
+          "city": "LB - Kyle",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "View Player",
+            "View Player",
+            "View Player"
+          ],
+          "added": [],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-09 00:10 UTC\n\n**3 removed - 0 added** across 1 team(s).\n\n## NexGen 14u - LB - Kyle, TX\n- REMOVED: View Player\n- REMOVED: View Player\n- REMOVED: View Player",
+      "source_report": "changes-20261209-001013.md"
+    },
     {
       "id": "2026-12-08T21:40:00+00:00",
       "timestamp": "2026-12-08T21:40:00+00:00",
@@ -3764,29 +3789,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-15 20:00 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Texas United 12U - ATX* - Manor, TX\n- added: ZOE EBERHARD",
       "source_report": "changes-20261115-200025.md"
-    },
-    {
-      "id": "2026-11-15T07:01:00+00:00",
-      "timestamp": "2026-11-15T07:01:00+00:00",
-      "subject": "NCS roster: 0 removed, 1 added",
-      "removed": 0,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Artic Outlawz",
-          "city": "Austin",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Nora Spreyer #64"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-15 07:01 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Artic Outlawz - Austin, TX\n- added: Nora Spreyer #64",
-      "source_report": "changes-20261115-070157.md"
     }
   ]
 }
