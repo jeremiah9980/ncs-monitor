@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-09T07:12:35.591689+00:00",
+  "updated_at": "2026-12-09T07:47:10.604219+00:00",
   "alerts": [
+    {
+      "id": "2026-12-09T07:47:00+00:00",
+      "timestamp": "2026-12-09T07:47:00+00:00",
+      "subject": "NCS roster: 0 removed, 12 added",
+      "removed": 0,
+      "added": 12,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Hays Wildcatz White",
+          "city": "Buda",
+          "region": "TX",
+          "new_team": true,
+          "removed": [],
+          "added": [
+            "View Player",
+            "View Player",
+            "View Player",
+            "View Player",
+            "View Player",
+            "View Player",
+            "View Player",
+            "View Player",
+            "View Player",
+            "View Player",
+            "View Player",
+            "View Player"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-09 07:47 UTC\n\n**0 removed - 12 added** across 1 team(s). 1 new team(s) tracked.\n\n## Hays Wildcatz White - Buda, TX\n- New team now tracked (12 player(s) on roster).\n- added: View Player\n- added: View Player\n- added: View Player\n- added: View Player\n- added: View Player\n- added: View Player\n- added: View Player\n- added: View Player\n- added: View Player\n- added: View Player\n- added: View Player\n- added: View Player",
+      "source_report": "changes-20261209-074709.md"
+    },
     {
       "id": "2026-12-09T01:09:00+00:00",
       "timestamp": "2026-12-09T01:09:00+00:00",
@@ -3756,30 +3790,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-16 21:27 UTC\n\n**7 removed - 7 added** across 9 team(s).\n\n## Buzz Elite- 2035 Gilliland* - Georgetown, TX\n- REMOVED: Kamryn Christianson\n- REMOVED: Bree Guajardo #29\n- added: Brynlee Wells #24\n\n## Texas Prospects PMIC - Temple, TX\n- REMOVED: Tayven Boen\n- REMOVED: Leila Edwards #11\n\n## HC Reign - Burnet, TX\n- added: NATALIE EVEN\n\n## Noles Softball - Hutto, TX\n- REMOVED: Brynlee Wells #8\n\n## TXplosion Fastpitch- Smith - Copperas Cove, TX\n- REMOVED: Rayleen Ahumada-Herrera\n\n## Lightning Fastpitch 14U Waco - Waco, TX\n- added: Rylie Ashcraft #28\n\n## TXPlosion Fastpitch-12u - Killeen, TX\n- added: Aiyana McMillian #12\n\n## Drip Tiger 2k17 - Dripping Springs, TX\n- added: Mia Easterling\n- added: Reese Mlenar\n- added: Wynne Trepanier\n\n## Chaos - Leander, TX\n- REMOVED: Hazel Garza #17",
       "source_report": "changes-20261116-212739.md"
-    },
-    {
-      "id": "2026-11-16T11:56:00+00:00",
-      "timestamp": "2026-11-16T11:56:00+00:00",
-      "subject": "NCS roster: 0 removed, 2 added",
-      "removed": 0,
-      "added": 2,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Chaos",
-          "city": "Leander",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Ava Diden #11",
-            "Kirby Preece #88"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-16 11:56 UTC\n\n**0 removed - 2 added** across 1 team(s).\n\n## Chaos - Leander, TX\n- added: Ava Diden #11\n- added: Kirby Preece #88",
-      "source_report": "changes-20261116-115638.md"
     }
   ]
 }
