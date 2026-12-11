@@ -79,9 +79,9 @@ id:73551,Bombers CTX 10U-Singletary,10U,10U C,Austin,TX,10,469604,View Player,,1
 id:73551,Bombers CTX 10U-Singletary,10U,10U C,Austin,TX,10,301745,View Player,,11y 6m
 id:73551,Bombers CTX 10U-Singletary,10U,10U C,Austin,TX,10,463208,View Player,,11y 3m
 id:73551,Bombers CTX 10U-Singletary,10U,10U C,Austin,TX,10,463207,View Player,,11y 3m
+id:73551,Bombers CTX 10U-Singletary,10U,10U C,Austin,TX,10,437861,View Player,,9y 4m
 id:73551,Bombers CTX 10U-Singletary,10U,10U C,Austin,TX,10,437885,View Player,,10y 4m
 id:73551,Bombers CTX 10U-Singletary,10U,10U C,Austin,TX,10,458767,View Player,,
-id:73551,Bombers CTX 10U-Singletary,10U,10U C,Austin,TX,10,437861,View Player,,9y 4m
 id:73551,Bombers CTX 10U-Singletary,10U,10U C,Austin,TX,10,437871,View Player,,10y 2m
 id:73551,Bombers CTX 10U-Singletary,10U,10U C,Austin,TX,10,380362,View Player,,11y 2m
 id:88520,Bombers CTX 10U-Singletary,10U,10U B,Austin,TX,8,471088,View Player,,10y 6m
@@ -92,7 +92,6 @@ id:88520,Bombers CTX 10U-Singletary,10U,10U B,Austin,TX,8,437861,View Player,,9y
 id:88520,Bombers CTX 10U-Singletary,10U,10U B,Austin,TX,8,312767,View Player,,
 id:88520,Bombers CTX 10U-Singletary,10U,10U B,Austin,TX,8,380356,View Player,,10y 8m
 id:88520,Bombers CTX 10U-Singletary,10U,10U B,Austin,TX,8,446069,View Player,,10y 1m
-id:87488,Buzz Elite- 2035 Gilliland*,10U,10U B,Georgetown,TX,11,380738,View Player,,9y 7m
 id:87488,Buzz Elite- 2035 Gilliland*,10U,10U B,Georgetown,TX,11,379918,View Player,,10y 2m
 id:87488,Buzz Elite- 2035 Gilliland*,10U,10U B,Georgetown,TX,11,412663,View Player,,
 id:87488,Buzz Elite- 2035 Gilliland*,10U,10U B,Georgetown,TX,11,349759,View Player,,
@@ -102,6 +101,7 @@ id:87488,Buzz Elite- 2035 Gilliland*,10U,10U B,Georgetown,TX,11,460127,View Play
 id:87488,Buzz Elite- 2035 Gilliland*,10U,10U B,Georgetown,TX,11,380331,View Player,,10y 2m
 id:87488,Buzz Elite- 2035 Gilliland*,10U,10U B,Georgetown,TX,11,380557,View Player,,10y 4m
 id:87488,Buzz Elite- 2035 Gilliland*,10U,10U B,Georgetown,TX,11,379917,View Player,,10y 1m
+id:87488,Buzz Elite- 2035 Gilliland*,10U,10U B,Georgetown,TX,11,380738,View Player,,9y 7m
 id:87488,Buzz Elite- 2035 Gilliland*,10U,10U B,Georgetown,TX,11,404797,View Player,,10y 9m
 id:88188,Buzz Legacy,10U,10U B,Troy,TX,11,249751,View Player,,10y 3m
 id:88188,Buzz Legacy,10U,10U B,Troy,TX,11,291095,View Player,,9y 6m
@@ -417,8 +417,6 @@ id:89184,Powerhouse Palomo,10U,10U C,Liberty Hill,TX,7,254828,View Player,,9y 6m
 id:89184,Powerhouse Palomo,10U,10U C,Liberty Hill,TX,7,435054,View Player,,
 id:89184,Powerhouse Palomo,10U,10U C,Liberty Hill,TX,7,504685,View Player,,9y 10m
 id:89184,Powerhouse Palomo,10U,10U C,Liberty Hill,TX,7,436885,View Player,,
-id:71355,Primetime 10u,10U,10U C,Georgetown,TX,13,272590,View Player,,11y 2m
-id:71355,Primetime 10u,10U,10U C,Georgetown,TX,13,412707,View Player,,11y 2m
 id:71355,Primetime 10u,10U,10U C,Georgetown,TX,13,266717,View Player,,10y 11m
 id:71355,Primetime 10u,10U,10U C,Georgetown,TX,13,223904,View Player,,10y 9m
 id:71355,Primetime 10u,10U,10U C,Georgetown,TX,13,167314,View Player,,11y 1m
@@ -429,7 +427,9 @@ id:71355,Primetime 10u,10U,10U C,Georgetown,TX,13,207125,View Player,,11y 3m
 id:71355,Primetime 10u,10U,10U C,Georgetown,TX,13,305440,View Player,,11y 8m
 id:71355,Primetime 10u,10U,10U C,Georgetown,TX,13,225746,View Player,,11y 3m
 id:71355,Primetime 10u,10U,10U C,Georgetown,TX,13,468056,View Player,,11y 4m
+id:71355,Primetime 10u,10U,10U C,Georgetown,TX,13,272590,View Player,,11y 2m
 id:71355,Primetime 10u,10U,10U C,Georgetown,TX,13,340721,View Player,,11y 5m
+id:71355,Primetime 10u,10U,10U C,Georgetown,TX,13,412707,View Player,,11y 2m
 id:87980,Primetime 10U Graves,10U,10U C,Round Rock,TX,7,435068,View Player,,10y 6m
 id:87980,Primetime 10U Graves,10U,10U C,Round Rock,TX,7,435069,View Player,,10y 6m
 id:87980,Primetime 10U Graves,10U,10U C,Round Rock,TX,7,361889,View Player,,
@@ -597,20 +597,21 @@ id:90951,Texas Twelve Capital City Maroon 10u,10U,10U B,Liberty Hill,TX,11,36480
 id:90951,Texas Twelve Capital City Maroon 10u,10U,10U B,Liberty Hill,TX,11,431100,View Player,,10y 2m
 id:90951,Texas Twelve Capital City Maroon 10u,10U,10U B,Liberty Hill,TX,11,364995,View Player,,10y 4m
 id:90951,Texas Twelve Capital City Maroon 10u,10U,10U B,Liberty Hill,TX,11,279988,View Player,,9y 10m
-id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,14,525194,View Player,,10y 1m
-id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,14,486404,View Player,,8y 10m
-id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,14,525183,View Player,,10y 4m
-id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,14,527240,View Player,,
-id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,14,525180,View Player,,9y 10m
-id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,14,525177,View Player,,
-id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,14,525190,View Player,,10y 2m
-id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,14,525172,View Player,,10y 11m
-id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,14,525181,View Player,,9y 2m
-id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,14,525187,View Player,,
-id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,14,525175,View Player,,
-id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,14,525192,View Player,,9y 9m
-id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,14,525171,View Player,,9y 5m
-id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,14,525178,View Player,,9y 4m
+id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,15,525194,View Player,,10y 1m
+id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,15,486404,View Player,,8y 10m
+id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,15,525183,View Player,,10y 4m
+id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,15,527240,View Player,,
+id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,15,525180,View Player,,9y 10m
+id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,15,525177,View Player,,
+id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,15,363070,View Player,,10y 9m
+id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,15,525190,View Player,,10y 2m
+id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,15,525172,View Player,,10y 11m
+id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,15,525181,View Player,,9y 2m
+id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,15,525187,View Player,,
+id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,15,525175,View Player,,
+id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,15,525192,View Player,,9y 9m
+id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,15,525171,View Player,,9y 5m
+id:90322,TXPlosion Fastpitch-10u,10U,10U C,Killeen,TX,15,525178,View Player,,9y 4m
 id:89178,Waco Warriors - Malcik,10U,10U C,Waco,TX,10,347910,View Player,,9y 3m
 id:89178,Waco Warriors - Malcik,10U,10U C,Waco,TX,10,448609,View Player,,9y 3m
 id:89178,Waco Warriors - Malcik,10U,10U C,Waco,TX,10,448675,View Player,,9y 6m
@@ -877,6 +878,7 @@ id:94885,Centex All Stars,12U,12U C-REC,Temple,TX,6,222388,View Player,,12y 2m
 id:94885,Centex All Stars,12U,12U C-REC,Temple,TX,6,517606,View Player,,
 id:94885,Centex All Stars,12U,12U C-REC,Temple,TX,6,140270,View Player,,11y 10m
 id:94885,Centex All Stars,12U,12U C-REC,Temple,TX,6,517558,View Player,,11y 4m
+id:91350,CenTex Bandits,12U,12U B,Temple,TX,11,160916,View Player,,12y 5m
 id:91350,CenTex Bandits,12U,12U B,Temple,TX,11,348836,View Player,,12y 8m
 id:91350,CenTex Bandits,12U,12U B,Temple,TX,11,264345,View Player,,11y 2m
 id:91350,CenTex Bandits,12U,12U B,Temple,TX,11,291548,View Player,,12y 6m
@@ -884,7 +886,6 @@ id:91350,CenTex Bandits,12U,12U B,Temple,TX,11,135079,View Player,,12y 2m
 id:91350,CenTex Bandits,12U,12U B,Temple,TX,11,173356,View Player,,12y 1m
 id:91350,CenTex Bandits,12U,12U B,Temple,TX,11,176545,View Player,,12y 11m
 id:91350,CenTex Bandits,12U,12U B,Temple,TX,11,291540,View Player,,12y 1m
-id:91350,CenTex Bandits,12U,12U B,Temple,TX,11,160916,View Player,,12y 5m
 id:91350,CenTex Bandits,12U,12U B,Temple,TX,11,295531,View Player,,12y 9m
 id:91350,CenTex Bandits,12U,12U B,Temple,TX,11,227179,View Player,,12y 1m
 id:91350,CenTex Bandits,12U,12U B,Temple,TX,11,176547,View Player,,12y 4m
@@ -1156,16 +1157,15 @@ id:95801,Hotshots Villegas 2032 Flores,12U,12U B,Kyle,TX,11,103854,View Player,,
 id:95801,Hotshots Villegas 2032 Flores,12U,12U B,Kyle,TX,11,235506,View Player,,12y 4m
 id:95801,Hotshots Villegas 2032 Flores,12U,12U B,Kyle,TX,11,289144,View Player,,12y 4m
 id:95801,Hotshots Villegas 2032 Flores,12U,12U B,Kyle,TX,11,317770,View Player,,12y 2m
-id:90306,Ignite 12U,12U,12U C,Troy,TX,10,398297,View Player,,10y 8m
-id:90306,Ignite 12U,12U,12U C,Troy,TX,10,506160,View Player,,11y 6m
-id:90306,Ignite 12U,12U,12U C,Troy,TX,10,516178,View Player,,12y 9m
-id:90306,Ignite 12U,12U,12U C,Troy,TX,10,450093,View Player,,11y 3m
-id:90306,Ignite 12U,12U,12U C,Troy,TX,10,344981,View Player,,11y 3m
-id:90306,Ignite 12U,12U,12U C,Troy,TX,10,516071,View Player,,11y 11m
-id:90306,Ignite 12U,12U,12U C,Troy,TX,10,409198,View Player,,11y 7m
-id:90306,Ignite 12U,12U,12U C,Troy,TX,10,455391,View Player,,11y 4m
-id:90306,Ignite 12U,12U,12U C,Troy,TX,10,445211,View Player,,11y 7m
-id:90306,Ignite 12U,12U,12U C,Troy,TX,10,441142,View Player,,11y 4m
+id:90306,Ignite 12U,12U,12U C,Troy,TX,9,398297,View Player,,10y 8m
+id:90306,Ignite 12U,12U,12U C,Troy,TX,9,506160,View Player,,11y 6m
+id:90306,Ignite 12U,12U,12U C,Troy,TX,9,516178,View Player,,12y 9m
+id:90306,Ignite 12U,12U,12U C,Troy,TX,9,344981,View Player,,11y 3m
+id:90306,Ignite 12U,12U,12U C,Troy,TX,9,516071,View Player,,11y 11m
+id:90306,Ignite 12U,12U,12U C,Troy,TX,9,409198,View Player,,11y 7m
+id:90306,Ignite 12U,12U,12U C,Troy,TX,9,455391,View Player,,11y 4m
+id:90306,Ignite 12U,12U,12U C,Troy,TX,9,445211,View Player,,11y 7m
+id:90306,Ignite 12U,12U,12U C,Troy,TX,9,441142,View Player,,11y 4m
 id:88960,Illusions Gold CTX 12U,12U,12U C,Georgetown,TX,11,458155,View Player,,11y 10m
 id:88960,Illusions Gold CTX 12U,12U,12U C,Georgetown,TX,11,207123,View Player,,
 id:88960,Illusions Gold CTX 12U,12U,12U C,Georgetown,TX,11,282753,View Player,,11y 5m
@@ -1230,6 +1230,7 @@ id:92409,Magic Fastpitch 12U,12U,12U C,Waco,TX,14,302386,View Player,,11y 7m
 id:92409,Magic Fastpitch 12U,12U,12U C,Waco,TX,14,312134,View Player,,11y 1m
 id:92409,Magic Fastpitch 12U,12U,12U C,Waco,TX,14,312130,View Player,,11y 6m
 id:92409,Magic Fastpitch 12U,12U,12U C,Waco,TX,14,475149,View Player,,11y 3m
+id:92409,Magic Fastpitch 12U,12U,12U C,Waco,TX,14,308983,View Player,,
 id:92409,Magic Fastpitch 12U,12U,12U C,Waco,TX,14,475168,View Player,,11y 2m
 id:92409,Magic Fastpitch 12U,12U,12U C,Waco,TX,14,379984,View Player,,12y 2m
 id:92409,Magic Fastpitch 12U,12U,12U C,Waco,TX,14,186576,View Player,,
@@ -1237,16 +1238,15 @@ id:92409,Magic Fastpitch 12U,12U,12U C,Waco,TX,14,509546,View Player,,11y 10m
 id:92409,Magic Fastpitch 12U,12U,12U C,Waco,TX,14,475150,View Player,,11y 10m
 id:92409,Magic Fastpitch 12U,12U,12U C,Waco,TX,14,306460,View Player,,
 id:92409,Magic Fastpitch 12U,12U,12U C,Waco,TX,14,274122,View Player,,12y 5m
-id:92409,Magic Fastpitch 12U,12U,12U C,Waco,TX,14,308983,View Player,,
 id:88474,Next Generation 12U LTA,12U,12U C,San Marcos,TX,11,434029,View Player,,11y 8m
-id:88474,Next Generation 12U LTA,12U,12U C,San Marcos,TX,11,262390,View Player,,11y 10m
 id:88474,Next Generation 12U LTA,12U,12U C,San Marcos,TX,11,507107,View Player,,11y 1m
 id:88474,Next Generation 12U LTA,12U,12U C,San Marcos,TX,11,504443,View Player,,12y 9m
 id:88474,Next Generation 12U LTA,12U,12U C,San Marcos,TX,11,507139,View Player,,11y 11m
+id:88474,Next Generation 12U LTA,12U,12U C,San Marcos,TX,11,262390,View Player,,11y 10m
 id:88474,Next Generation 12U LTA,12U,12U C,San Marcos,TX,11,507089,View Player,,12y 4m
+id:88474,Next Generation 12U LTA,12U,12U C,San Marcos,TX,11,301879,View Player,,11y 11m
 id:88474,Next Generation 12U LTA,12U,12U C,San Marcos,TX,11,507092,View Player,,12y 10m
 id:88474,Next Generation 12U LTA,12U,12U C,San Marcos,TX,11,463950,View Player,,12y 2m
-id:88474,Next Generation 12U LTA,12U,12U C,San Marcos,TX,11,301879,View Player,,11y 11m
 id:88474,Next Generation 12U LTA,12U,12U C,San Marcos,TX,11,432034,View Player,,11y 7m
 id:88474,Next Generation 12U LTA,12U,12U C,San Marcos,TX,11,429089,View Player,,
 id:72260,Next Level Bandits 12U,12U,12U C,Bertram,TX,0,,,,
@@ -1348,11 +1348,11 @@ id:95974,Rough Riders,12U,12U C-REC,Cedar Park,TX,2,529315,View Player,,
 id:76883,Team Rollin,12U,12U C,Austin,TX,8,362583,View Player,,12y 1m
 id:76883,Team Rollin,12U,12U C,Austin,TX,8,346424,View Player,,11y 9m
 id:76883,Team Rollin,12U,12U C,Austin,TX,8,445484,View Player,,12y 8m
-id:76883,Team Rollin,12U,12U C,Austin,TX,8,301745,View Player,,11y 6m
-id:76883,Team Rollin,12U,12U C,Austin,TX,8,506418,View Player,,12y 2m
 id:76883,Team Rollin,12U,12U C,Austin,TX,8,464529,View Player,,11y 3m
 id:76883,Team Rollin,12U,12U C,Austin,TX,8,431571,View Player,,11y 3m
 id:76883,Team Rollin,12U,12U C,Austin,TX,8,373640,View Player,,11y 11m
+id:76883,Team Rollin,12U,12U C,Austin,TX,8,301745,View Player,,11y 6m
+id:76883,Team Rollin,12U,12U C,Austin,TX,8,506418,View Player,,12y 2m
 id:89040,Team Rollin,12U,12U C,Austin,TX,9,464529,View Player,,11y 3m
 id:89040,Team Rollin,12U,12U C,Austin,TX,9,362583,View Player,,12y 1m
 id:89040,Team Rollin,12U,12U C,Austin,TX,9,375048,View Player,,12y 4m
@@ -1423,17 +1423,17 @@ id:87525,Texas Chaos 12U,12U,12U C,Temple,TX,16,348735,Arianna Lora,,10y 5m
 id:87525,Texas Chaos 12U,12U,12U C,Temple,TX,16,452200,Valera Martinez,,11y 8m
 id:87525,Texas Chaos 12U,12U,12U C,Temple,TX,16,469950,Lux Turner,22,11y 2m
 id:58052,Texas Premier 12u,12U,12U C,Austin,TX,12,387013,View Player,,12y 7m
-id:58052,Texas Premier 12u,12U,12U C,Austin,TX,12,357891,View Player,,14y 1m
 id:58052,Texas Premier 12u,12U,12U C,Austin,TX,12,428928,View Player,,12y 10m
+id:58052,Texas Premier 12u,12U,12U C,Austin,TX,12,357865,View Player,,13y 1m
+id:58052,Texas Premier 12u,12U,12U C,Austin,TX,12,310243,View Player,,13y 3m
 id:58052,Texas Premier 12u,12U,12U C,Austin,TX,12,428880,View Player,,12y 9m
 id:58052,Texas Premier 12u,12U,12U C,Austin,TX,12,368244,View Player,,13y 8m
 id:58052,Texas Premier 12u,12U,12U C,Austin,TX,12,357872,View Player,,13y 11m
 id:58052,Texas Premier 12u,12U,12U C,Austin,TX,12,360024,View Player,,14y 2m
-id:58052,Texas Premier 12u,12U,12U C,Austin,TX,12,357865,View Player,,13y 1m
-id:58052,Texas Premier 12u,12U,12U C,Austin,TX,12,310243,View Player,,13y 3m
 id:58052,Texas Premier 12u,12U,12U C,Austin,TX,12,387019,View Player,,14y 8m
 id:58052,Texas Premier 12u,12U,12U C,Austin,TX,12,359923,View Player,,11y 11m
 id:58052,Texas Premier 12u,12U,12U C,Austin,TX,12,376659,View Player,,12y 10m
+id:58052,Texas Premier 12u,12U,12U C,Austin,TX,12,357891,View Player,,14y 1m
 id:74241,Texas Premier 12u,12U,12U C,Austin,TX,12,428880,View Player,,12y 9m
 id:74241,Texas Premier 12u,12U,12U C,Austin,TX,12,433667,View Player,,11y 11m
 id:74241,Texas Premier 12u,12U,12U C,Austin,TX,12,368244,View Player,,13y 8m
@@ -1458,17 +1458,17 @@ id:91531,Texas Premier 12U,12U,12U C,Austin,TX,11,400605,View Player,,12y 5m
 id:91531,Texas Premier 12U,12U,12U C,Austin,TX,11,433659,View Player,,12y 4m
 id:91531,Texas Premier 12U,12U,12U C,Austin,TX,11,510258,View Player,,12y 6m
 id:72408,Texas Rage Guerrero,12U,12U B,Seguin,TX,13,202563,View Player,,12y 10m
-id:72408,Texas Rage Guerrero,12U,12U B,Seguin,TX,13,282691,View Player,,
-id:72408,Texas Rage Guerrero,12U,12U B,Seguin,TX,13,202564,View Player,,12y 11m
-id:72408,Texas Rage Guerrero,12U,12U B,Seguin,TX,13,315600,View Player,,12y 2m
-id:72408,Texas Rage Guerrero,12U,12U B,Seguin,TX,13,245097,View Player,,13y 2m
 id:72408,Texas Rage Guerrero,12U,12U B,Seguin,TX,13,300874,View Player,,12y 2m
 id:72408,Texas Rage Guerrero,12U,12U B,Seguin,TX,13,223788,View Player,,
 id:72408,Texas Rage Guerrero,12U,12U B,Seguin,TX,13,162407,View Player,,13y 1m
 id:72408,Texas Rage Guerrero,12U,12U B,Seguin,TX,13,240558,View Player,,12y 10m
 id:72408,Texas Rage Guerrero,12U,12U B,Seguin,TX,13,133392,View Player,,12y 10m
 id:72408,Texas Rage Guerrero,12U,12U B,Seguin,TX,13,199789,View Player,,13y 9m
+id:72408,Texas Rage Guerrero,12U,12U B,Seguin,TX,13,282691,View Player,,
 id:72408,Texas Rage Guerrero,12U,12U B,Seguin,TX,13,387469,View Player,,12y 10m
+id:72408,Texas Rage Guerrero,12U,12U B,Seguin,TX,13,202564,View Player,,12y 11m
+id:72408,Texas Rage Guerrero,12U,12U B,Seguin,TX,13,315600,View Player,,12y 2m
+id:72408,Texas Rage Guerrero,12U,12U B,Seguin,TX,13,245097,View Player,,13y 2m
 id:72408,Texas Rage Guerrero,12U,12U B,Seguin,TX,13,246805,View Player,,12y 11m
 id:89844,Texas Twelve Capital City 11u Maroon,12U,12U C,Liberty Hill,TX,11,254963,View Player,,11y 7m
 id:89844,Texas Twelve Capital City 11u Maroon,12U,12U C,Liberty Hill,TX,11,397852,View Player,,11y 3m
@@ -1551,10 +1551,10 @@ id:92128,TX 12 RAGE,12U,12U C,SAN MARCOS,TX,11,291575,View Player,,11y 9m
 id:90565,TX BOMBERS CTX 2K14 VALENZUELA,12U,12U C,KILLEEN,TX,11,500061,View Player,,12y 6m
 id:90565,TX BOMBERS CTX 2K14 VALENZUELA,12U,12U C,KILLEEN,TX,11,367197,View Player,,12y 3m
 id:90565,TX BOMBERS CTX 2K14 VALENZUELA,12U,12U C,KILLEEN,TX,11,246631,View Player,,12y 2m
+id:90565,TX BOMBERS CTX 2K14 VALENZUELA,12U,12U C,KILLEEN,TX,11,367200,View Player,,12y 7m
 id:90565,TX BOMBERS CTX 2K14 VALENZUELA,12U,12U C,KILLEEN,TX,11,360930,View Player,,12y 5m
 id:90565,TX BOMBERS CTX 2K14 VALENZUELA,12U,12U C,KILLEEN,TX,11,276309,View Player,,12y 6m
 id:90565,TX BOMBERS CTX 2K14 VALENZUELA,12U,12U C,KILLEEN,TX,11,529266,View Player,,12y 7m
-id:90565,TX BOMBERS CTX 2K14 VALENZUELA,12U,12U C,KILLEEN,TX,11,367200,View Player,,12y 7m
 id:90565,TX BOMBERS CTX 2K14 VALENZUELA,12U,12U C,KILLEEN,TX,11,249767,View Player,,12y 6m
 id:90565,TX BOMBERS CTX 2K14 VALENZUELA,12U,12U C,KILLEEN,TX,11,246092,View Player,,12y 6m
 id:90565,TX BOMBERS CTX 2K14 VALENZUELA,12U,12U C,KILLEEN,TX,11,360987,View Player,,11y 11m
@@ -1581,27 +1581,26 @@ id:59503,TXplosion Fastpitch- Smith,12U,12U C,Copperas Cove,TX,12,316786,View Pl
 id:59503,TXplosion Fastpitch- Smith,12U,12U C,Copperas Cove,TX,12,231547,View Player,,
 id:59503,TXplosion Fastpitch- Smith,12U,12U C,Copperas Cove,TX,12,316935,View Player,,13y 8m
 id:59503,TXplosion Fastpitch- Smith,12U,12U C,Copperas Cove,TX,12,197616,View Player,,14y 4m
-id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,13,316715,View Player,,11y 8m
-id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,13,347375,View Player,,
-id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,13,348728,View Player,,11y 4m
-id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,13,363070,View Player,,10y 9m
-id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,13,363069,View Player,,11y 10m
-id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,13,434990,View Player,,11y 3m
-id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,13,367196,View Player,,11y 8m
-id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,13,443111,View Player,,11y 2m
-id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,13,506081,View Player,,11y 10m
-id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,13,203196,View Player,,11y 11m
-id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,13,434987,View Player,,
-id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,13,483578,View Player,,11y 7m
-id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,13,452219,View Player,,11y 11m
+id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,12,316715,View Player,,11y 8m
+id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,12,347375,View Player,,
+id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,12,348728,View Player,,11y 4m
+id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,12,363070,View Player,,10y 9m
+id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,12,363069,View Player,,11y 10m
+id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,12,434990,View Player,,11y 3m
+id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,12,443111,View Player,,11y 2m
+id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,12,506081,View Player,,11y 10m
+id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,12,203196,View Player,,11y 11m
+id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,12,434987,View Player,,
+id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,12,483578,View Player,,11y 7m
+id:90316,TXPlosion Fastpitch-12u,12U,12U C,Killeen,TX,12,452219,View Player,,11y 11m
 id:71760,Unity Fastpitch CTX 12U,12U,12U B,Salado,TX,0,,,,
 id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,228565,View Player,,14y 4m
 id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,228566,View Player,,13y 2m
+id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,358039,View Player,,14y 5m
+id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,226854,View Player,,12y 10m
 id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,165818,View Player,,13y 9m
 id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,226317,View Player,,14y 2m
 id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,128727,View Player,,14y 1m
-id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,358039,View Player,,14y 5m
-id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,226854,View Player,,12y 10m
 id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,165820,View Player,,13y 11m
 id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,226319,View Player,,12y 7m
 id:56720,Velocity Fastpitch,12U,12U C,Belton,TX,11,110104,View Player,,14y 5m
@@ -1934,14 +1933,14 @@ id:80403,Illusions CTX 14u,14U,14U C,Liberty Hill,TX,10,455343,Ava Willard,26,14
 id:80403,Illusions CTX 14u,14U,14U C,Liberty Hill,TX,10,352951,Brynlee Quint,32,12y 6m
 id:80403,Illusions CTX 14u,14U,14U C,Liberty Hill,TX,10,228742,Grace Cornelius,44,
 id:92116,Illusions Gold Atx-14U,14U,14U B,Pflugerville,TX,10,265654,View Player,,14y 4m
+id:92116,Illusions Gold Atx-14U,14U,14U B,Pflugerville,TX,10,350484,View Player,,14y 4m
+id:92116,Illusions Gold Atx-14U,14U,14U B,Pflugerville,TX,10,285228,View Player,,13y 8m
+id:92116,Illusions Gold Atx-14U,14U,14U B,Pflugerville,TX,10,468596,View Player,,12y 11m
+id:92116,Illusions Gold Atx-14U,14U,14U B,Pflugerville,TX,10,265665,View Player,,13y 10m
 id:92116,Illusions Gold Atx-14U,14U,14U B,Pflugerville,TX,10,274203,View Player,,14y 1m
 id:92116,Illusions Gold Atx-14U,14U,14U B,Pflugerville,TX,10,276104,View Player,,13y 11m
-id:92116,Illusions Gold Atx-14U,14U,14U B,Pflugerville,TX,10,350484,View Player,,14y 4m
-id:92116,Illusions Gold Atx-14U,14U,14U B,Pflugerville,TX,10,265665,View Player,,13y 10m
 id:92116,Illusions Gold Atx-14U,14U,14U B,Pflugerville,TX,10,165967,View Player,,14y 5m
-id:92116,Illusions Gold Atx-14U,14U,14U B,Pflugerville,TX,10,285228,View Player,,13y 8m
 id:92116,Illusions Gold Atx-14U,14U,14U B,Pflugerville,TX,10,230556,View Player,,14y 1m
-id:92116,Illusions Gold Atx-14U,14U,14U B,Pflugerville,TX,10,468596,View Player,,12y 11m
 id:92116,Illusions Gold Atx-14U,14U,14U B,Pflugerville,TX,10,440483,View Player,,13y 9m
 id:89104,Lightning Fastpitch 14U Waco,14U,14U C,Waco,TX,12,120865,View Player,,
 id:89104,Lightning Fastpitch 14U Waco,14U,14U C,Waco,TX,12,205107,View Player,,14y 4m
@@ -2025,22 +2024,13 @@ id:96753,New Era 14U,14U,14U B,Seguin,TX,15,448290,View Player,,13y 10m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,15,308012,View Player,,13y 6m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,15,529349,View Player,,14y 2m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,15,305670,View Player,,14y 1m
+id:96753,New Era 14U,14U,14U B,Seguin,TX,15,436726,View Player,,14y 4m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,15,199791,View Player,,14y 2m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,15,279439,View Player,,14y 2m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,15,435180,View Player,,13y 7m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,15,293073,View Player,,14y 2m
 id:96753,New Era 14U,14U,14U B,Seguin,TX,15,222076,View Player,,13y 8m
-id:96753,New Era 14U,14U,14U B,Seguin,TX,15,436726,View Player,,14y 4m
-id:89693,NexGen 14u - LB,14U,14U C,Kyle,TX,10,268649,View Player,,14y 2m
-id:89693,NexGen 14u - LB,14U,14U C,Kyle,TX,10,301744,View Player,,13y 4m
-id:89693,NexGen 14u - LB,14U,14U C,Kyle,TX,10,463951,View Player,,12y 8m
-id:89693,NexGen 14u - LB,14U,14U C,Kyle,TX,10,128467,View Player,,
-id:89693,NexGen 14u - LB,14U,14U C,Kyle,TX,10,401341,View Player,,13y 11m
-id:89693,NexGen 14u - LB,14U,14U C,Kyle,TX,10,497000,View Player,,12y 10m
-id:89693,NexGen 14u - LB,14U,14U C,Kyle,TX,10,505252,View Player,,13y 7m
-id:89693,NexGen 14u - LB,14U,14U C,Kyle,TX,10,464398,View Player,,12y 10m
-id:89693,NexGen 14u - LB,14U,14U C,Kyle,TX,10,505250,View Player,,13y 7m
-id:89693,NexGen 14u - LB,14U,14U C,Kyle,TX,10,505251,View Player,,13y 3m
+id:89693,NexGen 14u - LB,14U,14U C,Kyle,TX,0,,,,
 id:75870,Nexgen 14u Gold,14U,14U C,Austin,TX,11,465759,Gabriella Torres,00,13y 11m
 id:75870,Nexgen 14u Gold,14U,14U C,Austin,TX,11,465731,Lylah Barron,5,14y 1m
 id:75870,Nexgen 14u Gold,14U,14U C,Austin,TX,11,298217,Iliana Marmolejo,6,14y 5m
@@ -2100,9 +2090,9 @@ id:73904,PowerHouse Palomo,14U,14U B,Liberty Hill,TX,12,205065,View Player,,14y 
 id:73904,PowerHouse Palomo,14U,14U B,Liberty Hill,TX,12,143188,View Player,,14y 7m
 id:88028,ROYALS ELITE,14U,14U C,Georgetown,TX,13,234919,View Player,,11y 10m
 id:88028,ROYALS ELITE,14U,14U C,Georgetown,TX,13,333688,View Player,,12y 6m
-id:88028,ROYALS ELITE,14U,14U C,Georgetown,TX,13,501085,View Player,,
 id:88028,ROYALS ELITE,14U,14U C,Georgetown,TX,13,502866,View Player,,12y 11m
 id:88028,ROYALS ELITE,14U,14U C,Georgetown,TX,13,463129,View Player,,13y 6m
+id:88028,ROYALS ELITE,14U,14U C,Georgetown,TX,13,501085,View Player,,
 id:88028,ROYALS ELITE,14U,14U C,Georgetown,TX,13,502867,View Player,,13y 11m
 id:88028,ROYALS ELITE,14U,14U C,Georgetown,TX,13,328212,View Player,,11y 7m
 id:88028,ROYALS ELITE,14U,14U C,Georgetown,TX,13,505749,View Player,,13y 8m
@@ -2123,7 +2113,6 @@ id:70141,STX BOMBERS 14U - MARTINEZ,14U,14U B,SEGUIN,TX,12,228397,Kenzi Miske,,1
 id:70141,STX BOMBERS 14U - MARTINEZ,14U,14U B,SEGUIN,TX,12,133404,Aubrey Rutherford,,13y 1m
 id:70141,STX BOMBERS 14U - MARTINEZ,14U,14U B,SEGUIN,TX,12,253262,Adalyn Stewart,15,14y 2m
 id:70141,STX BOMBERS 14U - MARTINEZ,14U,14U B,SEGUIN,TX,12,270347,Sophia Ybarra,49,13y 8m
-id:92544,STX Bombers Gold Martinez,14U,14U A,SEGUIN,TX,15,200274,View Player,,14y 8m
 id:92544,STX Bombers Gold Martinez,14U,14U A,SEGUIN,TX,15,179595,View Player,,14y 1m
 id:92544,STX Bombers Gold Martinez,14U,14U A,SEGUIN,TX,15,200312,View Player,,13y 3m
 id:92544,STX Bombers Gold Martinez,14U,14U A,SEGUIN,TX,15,387165,View Player,,14y 1m
@@ -2131,6 +2120,7 @@ id:92544,STX Bombers Gold Martinez,14U,14U A,SEGUIN,TX,15,304267,View Player,,13
 id:92544,STX Bombers Gold Martinez,14U,14U A,SEGUIN,TX,15,133705,View Player,,14y 5m
 id:92544,STX Bombers Gold Martinez,14U,14U A,SEGUIN,TX,15,181794,View Player,,14y 1m
 id:92544,STX Bombers Gold Martinez,14U,14U A,SEGUIN,TX,15,283820,View Player,,13y 1m
+id:92544,STX Bombers Gold Martinez,14U,14U A,SEGUIN,TX,15,200274,View Player,,14y 8m
 id:92544,STX Bombers Gold Martinez,14U,14U A,SEGUIN,TX,15,253262,View Player,,14y 2m
 id:92544,STX Bombers Gold Martinez,14U,14U A,SEGUIN,TX,15,229846,View Player,,14y 8m
 id:92544,STX Bombers Gold Martinez,14U,14U A,SEGUIN,TX,15,67938,View Player,,13y 8m
@@ -2144,10 +2134,10 @@ id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,484300,View Player,,14y 1m
 id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,362808,View Player,,13y 7m
 id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,272739,View Player,,12y 10m
 id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,506449,View Player,,13y 4m
-id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,316784,View Player,,13y 8m
-id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,235352,View Player,,13y 9m
 id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,216314,View Player,,13y 6m
 id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,445484,View Player,,12y 8m
+id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,316784,View Player,,13y 8m
+id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,235352,View Player,,13y 9m
 id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,207628,View Player,,14y 6m
 id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,272742,View Player,,13y 4m
 id:89041,Team Rollin 14u,14U,14U B,Austin,TX,13,362733,View Player,,14y 3m
@@ -2264,21 +2254,21 @@ id:93649,Texas Elite CTX Ortiz,14U,14U C,Round Rock,TX,11,444677,View Player,,13
 id:93649,Texas Elite CTX Ortiz,14U,14U C,Round Rock,TX,11,440016,View Player,,14y 1m
 id:93649,Texas Elite CTX Ortiz,14U,14U C,Round Rock,TX,11,295067,View Player,,14y 5m
 id:96557,Texas Independent,14U,14U C,Kyle,TX,10,294711,View Player,,13y 5m
-id:96557,Texas Independent,14U,14U C,Kyle,TX,10,216919,View Player,,11y 11m
 id:96557,Texas Independent,14U,14U C,Kyle,TX,10,197455,View Player,,13y 6m
 id:96557,Texas Independent,14U,14U C,Kyle,TX,10,289148,View Player,,12y 10m
+id:96557,Texas Independent,14U,14U C,Kyle,TX,10,288418,View Player,,12y 9m
 id:96557,Texas Independent,14U,14U C,Kyle,TX,10,526595,View Player,,
+id:96557,Texas Independent,14U,14U C,Kyle,TX,10,216919,View Player,,11y 11m
 id:96557,Texas Independent,14U,14U C,Kyle,TX,10,371339,View Player,,12y 4m
 id:96557,Texas Independent,14U,14U C,Kyle,TX,10,526600,View Player,,13y 2m
 id:96557,Texas Independent,14U,14U C,Kyle,TX,10,526601,View Player,,11y 7m
 id:96557,Texas Independent,14U,14U C,Kyle,TX,10,128458,View Player,,13y 2m
-id:96557,Texas Independent,14U,14U C,Kyle,TX,10,288418,View Player,,12y 9m
+id:91533,Texas Premier 14u,14U,14U C,Austin,TX,9,310243,View Player,,13y 3m
 id:91533,Texas Premier 14u,14U,14U C,Austin,TX,9,368244,View Player,,13y 8m
 id:91533,Texas Premier 14u,14U,14U C,Austin,TX,9,357872,View Player,,13y 11m
 id:91533,Texas Premier 14u,14U,14U C,Austin,TX,9,387013,View Player,,12y 7m
 id:91533,Texas Premier 14u,14U,14U C,Austin,TX,9,436534,View Player,,12y 10m
 id:91533,Texas Premier 14u,14U,14U C,Austin,TX,9,357891,View Player,,14y 1m
-id:91533,Texas Premier 14u,14U,14U C,Austin,TX,9,310243,View Player,,13y 3m
 id:91533,Texas Premier 14u,14U,14U C,Austin,TX,9,197454,View Player,,13y 1m
 id:91533,Texas Premier 14u,14U,14U C,Austin,TX,9,128454,View Player,,13y 5m
 id:91533,Texas Premier 14u,14U,14U C,Austin,TX,9,444921,View Player,,14y 4m
@@ -2383,11 +2373,11 @@ id:87549,Texas Venom 14U,14U,14U C,Leander,TX,12,296946,View Player,,13y 7m
 id:87549,Texas Venom 14U,14U,14U C,Leander,TX,12,382417,View Player,,13y 2m
 id:87549,Texas Venom 14U,14U,14U C,Leander,TX,12,368650,View Player,,13y 3m
 id:87549,Texas Venom 14U,14U,14U C,Leander,TX,12,325326,View Player,,
-id:87549,Texas Venom 14U,14U,14U C,Leander,TX,12,235997,View Player,,10y 11m
 id:87549,Texas Venom 14U,14U,14U C,Leander,TX,12,380209,View Player,,
 id:87549,Texas Venom 14U,14U,14U C,Leander,TX,12,376659,View Player,,12y 10m
 id:87549,Texas Venom 14U,14U,14U C,Leander,TX,12,161337,View Player,,13y 3m
 id:87549,Texas Venom 14U,14U,14U C,Leander,TX,12,328870,View Player,,12y 11m
+id:87549,Texas Venom 14U,14U,14U C,Leander,TX,12,235997,View Player,,10y 11m
 id:90379,Tritons 14u Matias/Zapata,14U,14U C,Hutto,TX,7,176546,View Player,,13y 3m
 id:90379,Tritons 14u Matias/Zapata,14U,14U C,Hutto,TX,7,277680,View Player,,11y 8m
 id:90379,Tritons 14u Matias/Zapata,14U,14U C,Hutto,TX,7,444674,View Player,,14y 2m
@@ -2395,21 +2385,19 @@ id:90379,Tritons 14u Matias/Zapata,14U,14U C,Hutto,TX,7,443978,View Player,,13y 
 id:90379,Tritons 14u Matias/Zapata,14U,14U C,Hutto,TX,7,444682,View Player,,
 id:90379,Tritons 14u Matias/Zapata,14U,14U C,Hutto,TX,7,299645,View Player,,12y 4m
 id:90379,Tritons 14u Matias/Zapata,14U,14U C,Hutto,TX,7,279181,View Player,,14y 1m
-id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,15,316869,View Player,,12y 3m
-id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,15,231547,View Player,,
-id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,15,463897,View Player,,14y 10m
-id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,15,434991,View Player,,14y 8m
-id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,15,288067,View Player,,14y 2m
-id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,15,202810,View Player,,14y 3m
-id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,15,316788,View Player,,13y 6m
-id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,15,315231,View Player,,14y 1m
-id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,15,209343,View Player,,14y 6m
-id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,15,82043,View Player,,14y 1m
-id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,15,316939,View Player,,13y 8m
-id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,15,203196,View Player,,11y 11m
-id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,15,383775,View Player,,13y 1m
-id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,15,197616,View Player,,14y 4m
-id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,15,316935,View Player,,13y 8m
+id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,13,316869,View Player,,12y 3m
+id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,13,231547,View Player,,
+id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,13,463897,View Player,,14y 10m
+id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,13,434991,View Player,,14y 8m
+id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,13,288067,View Player,,14y 2m
+id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,13,202810,View Player,,14y 3m
+id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,13,316788,View Player,,13y 6m
+id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,13,209343,View Player,,14y 6m
+id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,13,82043,View Player,,14y 1m
+id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,13,316939,View Player,,13y 8m
+id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,13,383775,View Player,,13y 1m
+id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,13,197616,View Player,,14y 4m
+id:89078,TXplosion Fastpitch- Smith,14U,14U C,Copperas Cove,TX,13,316935,View Player,,13y 8m
 id:89357,Vikings Fastpitch,14U,14U C,Lago Vista,TX,9,505767,View Player,,13y 2m
 id:89357,Vikings Fastpitch,14U,14U C,Lago Vista,TX,9,505446,View Player,,12y 10m
 id:89357,Vikings Fastpitch,14U,14U C,Lago Vista,TX,9,505757,View Player,,14y 6m
