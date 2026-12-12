@@ -1,6 +1,75 @@
 {
-  "updated_at": "2026-12-11T07:32:33.524236+00:00",
+  "updated_at": "2026-12-12T00:50:48.424381+00:00",
   "alerts": [
+    {
+      "id": "2026-12-12T00:50:00+00:00",
+      "timestamp": "2026-12-12T00:50:00+00:00",
+      "subject": "NCS roster: 4 removed, 3 added",
+      "removed": 4,
+      "added": 3,
+      "team_count": 5,
+      "teams": [
+        {
+          "name": "Texas Prospects PMIC",
+          "city": "Temple",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "View Player",
+            "View Player",
+            "View Player"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "Bar-None 14U Caad",
+          "city": "Seguin",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "View Player"
+          ],
+          "roster": []
+        },
+        {
+          "name": "BarrelFactory 12U",
+          "city": "Waco",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "View Player"
+          ],
+          "added": [],
+          "roster": []
+        },
+        {
+          "name": "TXPlosion Fastpitch-12u",
+          "city": "Killeen",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "View Player"
+          ],
+          "roster": []
+        },
+        {
+          "name": "New Era 14U",
+          "city": "Seguin",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "View Player"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-12 00:50 UTC\n\n**4 removed - 3 added** across 5 team(s).\n\n## Texas Prospects PMIC - Temple, TX\n- REMOVED: View Player\n- REMOVED: View Player\n- REMOVED: View Player\n\n## Bar-None 14U Caad - Seguin, TX\n- added: View Player\n\n## BarrelFactory 12U - Waco, TX\n- REMOVED: View Player\n\n## TXPlosion Fastpitch-12u - Killeen, TX\n- added: View Player\n\n## New Era 14U - Seguin, TX\n- added: View Player",
+      "source_report": "changes-20261212-005047.md"
+    },
     {
       "id": "2026-12-11T07:32:00+00:00",
       "timestamp": "2026-12-11T07:32:00+00:00",
@@ -3276,105 +3345,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-18 11:06 UTC\n\n**0 removed - 2 added** across 2 team(s).\n\n## Tritons 14u Matias/Zapata - Hutto, TX\n- added: Kinley Clark\n\n## Chaos - Leander, TX\n- added: Hazel Garza #17",
       "source_report": "changes-20261118-110632.md"
-    },
-    {
-      "id": "2026-11-17T21:36:00+00:00",
-      "timestamp": "2026-11-17T21:36:00+00:00",
-      "subject": "NCS roster: 11 removed, 15 added",
-      "removed": 11,
-      "added": 15,
-      "team_count": 6,
-      "teams": [
-        {
-          "name": "Texas Comets*",
-          "city": "Liberty Hill",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Amelia Jokanovic #99"
-          ],
-          "added": [],
-          "roster": []
-        },
-        {
-          "name": "Blaze CTX 10U",
-          "city": "McCown* - Cedar Park",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Abigail Donovan #2"
-          ],
-          "added": [],
-          "roster": []
-        },
-        {
-          "name": "Texas Bombers CTX*",
-          "city": "Austin",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Melany Leon #7"
-          ],
-          "added": [],
-          "roster": []
-        },
-        {
-          "name": "Bar-None 14U Mayfield",
-          "city": "Seguin",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Berkley Bolten #00",
-            "Emmalee Petrerson #3",
-            "Madison Dorado #7",
-            "Gabrielle Medrano #8",
-            "Emma Gallegos #11",
-            "Arabella Garza #17",
-            "Mila Gonzales #21",
-            "Marleigh Talerico #27"
-          ],
-          "added": [
-            "Gia Cleveland",
-            "Isela Guevara",
-            "Caidance Michelson",
-            "Kennedy Steindorf"
-          ],
-          "roster": []
-        },
-        {
-          "name": "Texas United 12U",
-          "city": "ATX* - Manor",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Emani Jones"
-          ],
-          "roster": []
-        },
-        {
-          "name": "New Era 14U",
-          "city": "Seguin",
-          "region": "TX",
-          "new_team": true,
-          "removed": [],
-          "added": [
-            "Berkley Bolten #00",
-            "Emmalee Peterson #3",
-            "Gabrielle Medrano #8",
-            "Telise Gordon #10",
-            "Emma Gallegos #11",
-            "Arabella Garza #17",
-            "Mila Gonzales #21",
-            "Mireya Jimenez",
-            "Marleigh Talerico #27",
-            "Olivia Gillen #98"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-17 21:36 UTC\n\n**11 removed - 15 added** across 6 team(s). 1 new team(s) tracked.\n\n## Texas Comets* - Liberty Hill, TX\n- REMOVED: Amelia Jokanovic #99\n\n## Blaze CTX 10U - McCown* - Cedar Park, TX\n- REMOVED: Abigail Donovan #2\n\n## Texas Bombers CTX* - Austin, TX\n- REMOVED: Melany Leon #7\n\n## Bar-None 14U Mayfield - Seguin, TX\n- REMOVED: Berkley Bolten #00\n- REMOVED: Emmalee Petrerson #3\n- REMOVED: Madison Dorado #7\n- REMOVED: Gabrielle Medrano #8\n- REMOVED: Emma Gallegos #11\n- REMOVED: Arabella Garza #17\n- REMOVED: Mila Gonzales #21\n- REMOVED: Marleigh Talerico #27\n- added: Gia Cleveland\n- added: Isela Guevara\n- added: Caidance Michelson\n- added: Kennedy Steindorf\n\n## Texas United 12U - ATX* - Manor, TX\n- added: Emani Jones\n\n## New Era 14U - Seguin, TX\n- New team now tracked (10 player(s) on roster).\n- added: Berkley Bolten #00\n- added: Emmalee Peterson #3\n- added: Gabrielle Medrano #8\n- added: Telise Gordon #10\n- added: Emma Gallegos #11\n- added: Arabella Garza #17\n- added: Mila Gonzales #21\n- added: Mireya Jimenez\n- added: Marleigh Talerico #27\n- added: Olivia Gillen #98",
-      "source_report": "changes-20261117-213643.md"
     }
   ]
 }
