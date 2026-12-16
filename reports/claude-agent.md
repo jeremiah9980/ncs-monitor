@@ -1,7 +1,7 @@
 # Claude Roster Agent Report
 
-Generated: **2026-12-15T07:00:30+00:00**
-Snapshot saved: **2026-12-13T21:06:05.739472+00:00**
+Generated: **2026-12-16T02:53:48+00:00**
+Snapshot saved: **2026-12-16T02:53:35.450113+00:00**
 
 > Claude API was not used for this run, so this is a deterministic fallback report.
 > Reason: HTTP Error 404: Not Found
@@ -9,7 +9,7 @@ Snapshot saved: **2026-12-13T21:06:05.739472+00:00**
 ## Team-level summary
 
 - Teams currently tracked: **232**
-- Recent changes in changelog sample: **80** total — **57** removed, **23** added
+- Recent changes in changelog sample: **80** total — **56** removed, **24** added
 - Active age filters: **10U, 12U, 14U**
 - City coverage count: **38**
 
@@ -26,8 +26,10 @@ Snapshot saved: **2026-12-13T21:06:05.739472+00:00**
 - **Hotshots Villegas 2034 Pedroza** — 10U B — Kyle, TX — 11 rostered players
 - **Texas Twelve Capital City Maroon 10u** — 10U B — Liberty Hill, TX — 11 rostered players
 - **Pfreeze** — 10U B — Pflugerville, TX — 12 rostered players
+- **Texas Diamond Divas** — 10U B — Pflugerville, TX — 11 rostered players
 - **Buzz Legacy** — 10U B — Troy, TX — 11 rostered players
 - **Hustle Premier 2034 Aviles*** — 10U B — Troy, TX — 10 rostered players
+- **Waco Wood Ducks** — 10U B — Woodway, TX — 9 rostered players
 - **Anchondo 10U Stars Fastpitch** — 10U C — Austin, TX — 13 rostered players
 - **Bombers CTX 10U-Singletary** — 10U C — Austin, TX — 10 rostered players
 - **Riptide Fastpitch** — 10U C — Austin, TX — 10 rostered players
@@ -43,8 +45,6 @@ Snapshot saved: **2026-12-13T21:06:05.739472+00:00**
 - **Firecrackers CTX- Campbell** — 10U C — Elgin, TX — 10 rostered players
 - **Bad & Boujee*** — 10U C — GEORGETOWN, TX — 10 rostered players
 - **CTX Bombers Meza** — 10U C — Georgetown, TX — 11 rostered players
-- **GTX Crush** — 10U C — Georgetown, TX — 12 rostered players
-- **Primetime 10u** — 10U C — Georgetown, TX — 13 rostered players
 - ...and 202 more tracked teams.
 
 ## Next best checks
