@@ -1,14 +1,14 @@
 # Claude Roster Agent Report
 
-Generated: **2026-12-17T02:40:16+00:00**
-Snapshot saved: **2026-12-16T22:06:19.240308+00:00**
+Generated: **2026-12-17T03:13:27+00:00**
+Snapshot saved: **2026-12-17T03:13:13.849819+00:00**
 
 > Claude API was not used for this run, so this is a deterministic fallback report.
 > Reason: HTTP Error 404: Not Found
 
 ## Team-level summary
 
-- Teams currently tracked: **232**
+- Teams currently tracked: **233**
 - Recent changes in changelog sample: **80** total — **54** removed, **26** added
 - Active age filters: **10U, 12U, 14U**
 - City coverage count: **38**
@@ -45,7 +45,7 @@ Snapshot saved: **2026-12-16T22:06:19.240308+00:00**
 - **Firecrackers CTX- Campbell** — 10U C — Elgin, TX — 10 rostered players
 - **Bad & Boujee*** — 10U C — GEORGETOWN, TX — 10 rostered players
 - **CTX Bombers Meza** — 10U C — Georgetown, TX — 11 rostered players
-- ...and 202 more tracked teams.
+- ...and 203 more tracked teams.
 
 ## Next best checks
 
