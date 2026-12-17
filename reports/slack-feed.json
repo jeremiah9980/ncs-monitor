@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-17T17:09:42.597638+00:00",
+  "updated_at": "2026-12-17T17:39:45.856706+00:00",
   "alerts": [
+    {
+      "id": "2026-12-17T17:39:00+00:00",
+      "timestamp": "2026-12-17T17:39:00+00:00",
+      "subject": "NCS roster: 0 removed, 4 added",
+      "removed": 0,
+      "added": 4,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Blaze CTX 10U",
+          "city": "McCown* - Cedar Park",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "View Player",
+            "View Player",
+            "View Player",
+            "View Player"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-17 17:39 UTC\n\n**0 removed - 4 added** across 1 team(s).\n\n## Blaze CTX 10U - McCown* - Cedar Park, TX\n- added: View Player\n- added: View Player\n- added: View Player\n- added: View Player",
+      "source_report": "changes-20261217-173945.md"
+    },
     {
       "id": "2026-12-17T17:09:00+00:00",
       "timestamp": "2026-12-17T17:09:00+00:00",
@@ -3290,73 +3316,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-21 02:44 UTC\n\n**6 removed - 3 added** across 3 team(s).\n\n## Texas Bombers CTX Wilson - Waco, TX\n- REMOVED: Harbor Howard\n- REMOVED: Haisley Sipe #00\n- REMOVED: Mackee Blackburn #12\n- REMOVED: Charlie Heard #20\n- REMOVED: Harleigh McAdams #22\n- REMOVED: Tarran Meyer #60\n\n## Texas Bombers CTX* - Austin, TX\n- added: Penelope Payne\n- added: GEMMA PRIEST #12\n\n## Next Level Bandits 14u - Bertram, TX\n- added: Abigail Holland",
       "source_report": "changes-20261121-024404.md"
-    },
-    {
-      "id": "2026-11-20T21:30:00+00:00",
-      "timestamp": "2026-11-20T21:30:00+00:00",
-      "subject": "NCS roster: 1 removed, 4 added",
-      "removed": 1,
-      "added": 4,
-      "team_count": 5,
-      "teams": [
-        {
-          "name": "LONESTAR SOFTBALL CLUB RED- 10u",
-          "city": "Dripping Springs",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Ariella Lund"
-          ],
-          "roster": []
-        },
-        {
-          "name": "Texas BombersCTX-Salado",
-          "city": "Salado",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Emily Munoz"
-          ],
-          "roster": []
-        },
-        {
-          "name": "Texas Bombers CTX*",
-          "city": "Austin",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Maya Sifuentes"
-          ],
-          "roster": []
-        },
-        {
-          "name": "Arctic  Outlawz",
-          "city": "Austin",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Anabelle Ochoa #07"
-          ],
-          "roster": []
-        },
-        {
-          "name": "Chaos",
-          "city": "Leander",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Ellie Wafford #4"
-          ],
-          "added": [],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-20 21:30 UTC\n\n**1 removed - 4 added** across 5 team(s).\n\n## LONESTAR SOFTBALL CLUB RED- 10u - Dripping Springs, TX\n- added: Ariella Lund\n\n## Texas BombersCTX-Salado - Salado, TX\n- added: Emily Munoz\n\n## Texas Bombers CTX* - Austin, TX\n- added: Maya Sifuentes\n\n## Arctic  Outlawz - Austin, TX\n- added: Anabelle Ochoa #07\n\n## Chaos - Leander, TX\n- REMOVED: Ellie Wafford #4",
-      "source_report": "changes-20261120-213008.md"
     }
   ]
 }
