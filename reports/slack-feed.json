@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-17T02:40:03.125468+00:00",
+  "updated_at": "2026-12-17T03:13:14.044735+00:00",
   "alerts": [
+    {
+      "id": "2026-12-17T03:13:00+00:00",
+      "timestamp": "2026-12-17T03:13:00+00:00",
+      "subject": "NCS roster: 0 removed, 0 added",
+      "removed": 0,
+      "added": 0,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Texas Diamond Divas Pink",
+          "city": "Pflugerville",
+          "region": "TX",
+          "new_team": true,
+          "removed": [],
+          "added": [],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-17 03:13 UTC\n\n**0 removed - 0 added** across 1 team(s). 1 new team(s) tracked.\n\n## Texas Diamond Divas Pink - Pflugerville, TX\n- New team now tracked (0 player(s) on roster).",
+      "source_report": "changes-20261217-031313.md"
+    },
     {
       "id": "2026-12-16T22:06:00+00:00",
       "timestamp": "2026-12-16T22:06:00+00:00",
@@ -3334,52 +3355,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-20 13:31 UTC\n\n**1 removed - 1 added** across 2 team(s).\n\n## Texas Twelve Capital City Maroon 13u - Liberty Hill, TX\n- added: Dylan Matte\n\n## Crawford Lady Raiders - Crawford, TX\n- REMOVED: Anna Vannatta #3",
       "source_report": "changes-20261120-133143.md"
-    },
-    {
-      "id": "2026-11-20T04:44:00+00:00",
-      "timestamp": "2026-11-20T04:44:00+00:00",
-      "subject": "NCS roster: 0 removed, 4 added",
-      "removed": 0,
-      "added": 4,
-      "team_count": 3,
-      "teams": [
-        {
-          "name": "Hustle Premier 2034 Aviles*",
-          "city": "Troy",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Elliot Gregory"
-          ],
-          "roster": []
-        },
-        {
-          "name": "Powerhouse 12u Cavazos",
-          "city": "Bertram",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Reagan Doyle"
-          ],
-          "roster": []
-        },
-        {
-          "name": "TXPlosion Fastpitch-12u",
-          "city": "Killeen",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Kinsley Hock",
-            "Alyssa Reyes"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-20 04:44 UTC\n\n**0 removed - 4 added** across 3 team(s).\n\n## Hustle Premier 2034 Aviles* - Troy, TX\n- added: Elliot Gregory\n\n## Powerhouse 12u Cavazos - Bertram, TX\n- added: Reagan Doyle\n\n## TXPlosion Fastpitch-12u - Killeen, TX\n- added: Kinsley Hock\n- added: Alyssa Reyes",
-      "source_report": "changes-20261120-044400.md"
     }
   ]
 }
