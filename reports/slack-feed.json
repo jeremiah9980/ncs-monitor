@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-20T21:13:30.784052+00:00",
+  "updated_at": "2026-12-20T21:39:48.633393+00:00",
   "alerts": [
+    {
+      "id": "2026-12-20T21:39:00+00:00",
+      "timestamp": "2026-12-20T21:39:00+00:00",
+      "subject": "NCS roster: 5 removed, 0 added",
+      "removed": 5,
+      "added": 0,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "CoreSpeed Fastpitch",
+          "city": "Liberty Hill",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "View Player",
+            "View Player",
+            "View Player",
+            "View Player",
+            "View Player"
+          ],
+          "added": [],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-20 21:39 UTC\n\n**5 removed - 0 added** across 1 team(s).\n\n## CoreSpeed Fastpitch - Liberty Hill, TX\n- REMOVED: View Player\n- REMOVED: View Player\n- REMOVED: View Player\n- REMOVED: View Player\n- REMOVED: View Player",
+      "source_report": "changes-20261220-213947.md"
+    },
     {
       "id": "2026-12-19T18:40:00+00:00",
       "timestamp": "2026-12-19T18:40:00+00:00",
@@ -3267,29 +3294,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-24 01:14 UTC\n\n**6 removed - 14 added** across 5 team(s).\n\n## American Freedom CTX 14u - Resendez - Austin, TX\n- REMOVED: Avery Nolan\n- REMOVED: Sophie Rodriguez\n\n## Austin Outlawz - Austin, TX\n- added: Arya Marquez #13\n- added: Nevaeh Perez #16\n\n## ASR CRUSADERS - Kyle, TX\n- REMOVED: Amelie Vences #10\n\n## Drip Tiger 2k17 - Dripping Springs, TX\n- REMOVED: Casey Elkins\n- REMOVED: Reese Mlenar\n- REMOVED: Wynne Trepanier\n- added: Charley Kaup\n- added: Ava Steele\n\n## Gamers - Austin, TX\n- added: Ellis Fraser #1\n- added: May Allison #3\n- added: Avery Nolan #4\n- added: Yessenia Rivas #5\n- added: Zoe Handy #8\n- added: Ellen Surina #9\n- added: Hattie Stoker #11\n- added: Evelyn Love #12\n- added: Sophie Rodriguez #15\n- added: Melany Leon #18",
       "source_report": "changes-20261124-011409.md"
-    },
-    {
-      "id": "2026-11-23T03:25:00+00:00",
-      "timestamp": "2026-11-23T03:25:00+00:00",
-      "subject": "NCS roster: 1 removed, 0 added",
-      "removed": 1,
-      "added": 0,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "ASR CRUSADERS",
-          "city": "Kyle",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Isabella Morales"
-          ],
-          "added": [],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-23 03:25 UTC\n\n**1 removed - 0 added** across 1 team(s).\n\n## ASR CRUSADERS - Kyle, TX\n- REMOVED: Isabella Morales",
-      "source_report": "changes-20261123-032559.md"
     }
   ]
 }
