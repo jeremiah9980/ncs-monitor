@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-21T07:39:52.746547+00:00",
+  "updated_at": "2026-12-21T08:10:25.804593+00:00",
   "alerts": [
+    {
+      "id": "2026-12-21T08:10:00+00:00",
+      "timestamp": "2026-12-21T08:10:00+00:00",
+      "subject": "NCS roster: 3 removed, 0 added",
+      "removed": 3,
+      "added": 0,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Austin Crush 14U",
+          "city": "Austin",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "View Player",
+            "View Player",
+            "View Player"
+          ],
+          "added": [],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-21 08:10 UTC\n\n**3 removed - 0 added** across 1 team(s).\n\n## Austin Crush 14U - Austin, TX\n- REMOVED: View Player\n- REMOVED: View Player\n- REMOVED: View Player",
+      "source_report": "changes-20261221-081024.md"
+    },
     {
       "id": "2026-12-20T21:39:00+00:00",
       "timestamp": "2026-12-20T21:39:00+00:00",
@@ -3211,89 +3236,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-24 08:09 UTC\n\n**34 removed - 0 added** across 22 team(s).\n\n## LONESTAR SOFTBALL CLUB RED- 10u - Dripping Springs, TX\n- REMOVED: Ariella Lund\n\n## CTX Bombers-Meza - Georgetown, TX\n- REMOVED: Sawyer Van Winkle\n\n## Waco Wood Ducks - Woodway, TX\n- REMOVED: Maggie Feist #5\n- REMOVED: Callie Peavy #6\n\n## HC Reign - Burnet, TX\n- REMOVED: NATALIE EVEN\n\n## POWERHOUSE 12U SZETELA - LIBERTY HILL, TX\n- REMOVED: Hagen Do\u00f1es #3\n\n## Noles Softball - Hutto, TX\n- REMOVED: Carleigh Powell #2\n\n## Team Rollin - Austin, TX\n- REMOVED: Olive O\u2019flaherty\n- REMOVED: Georgia Rhem\n- REMOVED: Claire Surina\n\n## Texas BombersCTX-Salado - Salado, TX\n- REMOVED: Emily Munoz\n\n## Texas Bombers CTX* - Austin, TX\n- REMOVED: Penelope Payne\n- REMOVED: GEMMA PRIEST #12\n- REMOVED: Maya Sifuentes\n\n## Waco Warriors 2k15 - Waco, TX\n- REMOVED: Emory Dokter\n\n## Hustle Premier 2034 Aviles* - Troy, TX\n- REMOVED: Elliot Gregory\n- REMOVED: Mya Noriega #77\n\n## Next Level Bandits 14u - Bertram, TX\n- REMOVED: Abigail Holland\n\n## Lightning Fastpitch 14U Waco - Waco, TX\n- REMOVED: Rylie Ashcraft #28\n\n## Texas Twelve Capital City Maroon 13u - Liberty Hill, TX\n- REMOVED: Dylan Matte\n\n## Powerhouse 12u Cavazos - Bertram, TX\n- REMOVED: Reagan Doyle\n\n## TXPlosion Fastpitch-12u - Killeen, TX\n- REMOVED: Kinsley Hock\n- REMOVED: Alyssa Reyes\n\n## Tritons 14u Matias/Zapata - Hutto, TX\n- REMOVED: Kinley Clark\n- REMOVED: Kathryn Lamb\n\n## Drip Tiger 2k17 - Dripping Springs, TX\n- REMOVED: Mia Easterling\n\n## Texas Twelve Capital City 14u Maroon - Liberty Hill, TX\n- REMOVED: Aidynn Dungan\n- REMOVED: Finley Morris #15\n- REMOVED: Scarlett Smithson #12\n\n## Texas United 12U - ATX* - Manor, TX\n- REMOVED: ZOE EBERHARD\n- REMOVED: Emani Jones\n\n## Anchondo 10U Stars Fastpitch - Austin, TX\n- REMOVED: Lily Surina\n\n## Chaos - Leander, TX\n- REMOVED: Kirby Preece #88\n- REMOVED: Maisy Pena #99",
       "source_report": "changes-20261124-080931.md"
-    },
-    {
-      "id": "2026-11-24T01:14:00+00:00",
-      "timestamp": "2026-11-24T01:14:00+00:00",
-      "subject": "NCS roster: 6 removed, 14 added",
-      "removed": 6,
-      "added": 14,
-      "team_count": 5,
-      "teams": [
-        {
-          "name": "American Freedom CTX 14u",
-          "city": "Resendez - Austin",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Avery Nolan",
-            "Sophie Rodriguez"
-          ],
-          "added": [],
-          "roster": []
-        },
-        {
-          "name": "Austin Outlawz",
-          "city": "Austin",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Arya Marquez #13",
-            "Nevaeh Perez #16"
-          ],
-          "roster": []
-        },
-        {
-          "name": "ASR CRUSADERS",
-          "city": "Kyle",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Amelie Vences #10"
-          ],
-          "added": [],
-          "roster": []
-        },
-        {
-          "name": "Drip Tiger 2k17",
-          "city": "Dripping Springs",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Casey Elkins",
-            "Reese Mlenar",
-            "Wynne Trepanier"
-          ],
-          "added": [
-            "Charley Kaup",
-            "Ava Steele"
-          ],
-          "roster": []
-        },
-        {
-          "name": "Gamers",
-          "city": "Austin",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Ellis Fraser #1",
-            "May Allison #3",
-            "Avery Nolan #4",
-            "Yessenia Rivas #5",
-            "Zoe Handy #8",
-            "Ellen Surina #9",
-            "Hattie Stoker #11",
-            "Evelyn Love #12",
-            "Sophie Rodriguez #15",
-            "Melany Leon #18"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-24 01:14 UTC\n\n**6 removed - 14 added** across 5 team(s).\n\n## American Freedom CTX 14u - Resendez - Austin, TX\n- REMOVED: Avery Nolan\n- REMOVED: Sophie Rodriguez\n\n## Austin Outlawz - Austin, TX\n- added: Arya Marquez #13\n- added: Nevaeh Perez #16\n\n## ASR CRUSADERS - Kyle, TX\n- REMOVED: Amelie Vences #10\n\n## Drip Tiger 2k17 - Dripping Springs, TX\n- REMOVED: Casey Elkins\n- REMOVED: Reese Mlenar\n- REMOVED: Wynne Trepanier\n- added: Charley Kaup\n- added: Ava Steele\n\n## Gamers - Austin, TX\n- added: Ellis Fraser #1\n- added: May Allison #3\n- added: Avery Nolan #4\n- added: Yessenia Rivas #5\n- added: Zoe Handy #8\n- added: Ellen Surina #9\n- added: Hattie Stoker #11\n- added: Evelyn Love #12\n- added: Sophie Rodriguez #15\n- added: Melany Leon #18",
-      "source_report": "changes-20261124-011409.md"
     }
   ]
 }
