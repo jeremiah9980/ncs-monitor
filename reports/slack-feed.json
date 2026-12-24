@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-24T16:40:15.464351+00:00",
+  "updated_at": "2026-12-24T17:10:01.865502+00:00",
   "alerts": [
+    {
+      "id": "2026-12-24T17:10:00+00:00",
+      "timestamp": "2026-12-24T17:10:00+00:00",
+      "subject": "NCS roster: 0 removed, 1 added",
+      "removed": 0,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Texas Blaze Alcozer",
+          "city": "Temple",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "View Player"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-24 17:10 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Texas Blaze Alcozer - Temple, TX\n- added: View Player",
+      "source_report": "changes-20261224-171001.md"
+    },
     {
       "id": "2026-12-24T16:11:00+00:00",
       "timestamp": "2026-12-24T16:11:00+00:00",
@@ -2976,29 +2999,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-25 14:09 UTC\n\n**1 removed - 1 added** across 2 team(s).\n\n## ROYALS ELITE - Georgetown, TX\n- added: Kate Kovach #12\n\n## Vikings Fastpitch - Lago Vista, TX\n- REMOVED: Kate Kovach #11",
       "source_report": "changes-20261125-140940.md"
-    },
-    {
-      "id": "2026-11-25T02:10:00+00:00",
-      "timestamp": "2026-11-25T02:10:00+00:00",
-      "subject": "NCS roster: 0 removed, 1 added",
-      "removed": 0,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Austin Crush 14U",
-          "city": "Austin",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "London Carroll #40"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-25 02:10 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Austin Crush 14U - Austin, TX\n- added: London Carroll #40",
-      "source_report": "changes-20261125-021008.md"
     }
   ]
 }
