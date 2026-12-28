@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-28T02:10:35.546658+00:00",
+  "updated_at": "2026-12-28T02:41:08.691666+00:00",
   "alerts": [
+    {
+      "id": "2026-12-28T02:41:00+00:00",
+      "timestamp": "2026-12-28T02:41:00+00:00",
+      "subject": "NCS roster: 1 removed, 1 added",
+      "removed": 1,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Texas Prospects PMIC",
+          "city": "Temple",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "View Player"
+          ],
+          "added": [
+            "View Player"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-28 02:41 UTC\n\n**1 removed - 1 added** across 1 team(s).\n\n## Texas Prospects PMIC - Temple, TX\n- REMOVED: View Player\n- added: View Player",
+      "source_report": "changes-20261228-024107.md"
+    },
     {
       "id": "2026-12-28T01:40:00+00:00",
       "timestamp": "2026-12-28T01:40:00+00:00",
@@ -2968,29 +2993,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-28 19:39 UTC\n\n**12 removed - 0 added** across 1 team(s).\n\n## Misfits - Buda, TX\n- REMOVED: Hattie Mckay #0\n- REMOVED: Nelson Scott #1\n- REMOVED: Hayden Bolding #2\n- REMOVED: Sofia Rocha #4\n- REMOVED: Charlotte Dowd #6\n- REMOVED: Mary Greer #7\n- REMOVED: Bennett Dorsey #11\n- REMOVED: Caroline Ridings #18\n- REMOVED: Tyah Wheatley #23\n- REMOVED: Fiona Sandoval #26\n- REMOVED: Delilah Lopez #27\n- REMOVED: Tilden Mittelstadt #99",
       "source_report": "changes-20261128-193932.md"
-    },
-    {
-      "id": "2026-11-28T17:09:00+00:00",
-      "timestamp": "2026-11-28T17:09:00+00:00",
-      "subject": "NCS roster: 1 removed, 0 added",
-      "removed": 1,
-      "added": 0,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Illusions Gold CTX 12U",
-          "city": "Georgetown",
-          "region": "TX",
-          "new_team": false,
-          "removed": [
-            "Mariana Acosta #23"
-          ],
-          "added": [],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-28 17:09 UTC\n\n**1 removed - 0 added** across 1 team(s).\n\n## Illusions Gold CTX 12U - Georgetown, TX\n- REMOVED: Mariana Acosta #23",
-      "source_report": "changes-20261128-170936.md"
     }
   ]
 }
