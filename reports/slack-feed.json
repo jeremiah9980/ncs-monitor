@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-28T01:10:03.070084+00:00",
+  "updated_at": "2026-12-28T01:40:26.034382+00:00",
   "alerts": [
+    {
+      "id": "2026-12-28T01:40:00+00:00",
+      "timestamp": "2026-12-28T01:40:00+00:00",
+      "subject": "NCS roster: 0 removed, 1 added",
+      "removed": 0,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Bombers CTX 10U-Singletary",
+          "city": "Austin",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "View Player"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-28 01:40 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Bombers CTX 10U-Singletary - Austin, TX\n- added: View Player",
+      "source_report": "changes-20261228-014025.md"
+    },
     {
       "id": "2026-12-27T22:40:00+00:00",
       "timestamp": "2026-12-27T22:40:00+00:00",
@@ -2968,29 +2991,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-28 17:09 UTC\n\n**1 removed - 0 added** across 1 team(s).\n\n## Illusions Gold CTX 12U - Georgetown, TX\n- REMOVED: Mariana Acosta #23",
       "source_report": "changes-20261128-170936.md"
-    },
-    {
-      "id": "2026-11-27T17:10:00+00:00",
-      "timestamp": "2026-11-27T17:10:00+00:00",
-      "subject": "NCS roster: 0 removed, 1 added",
-      "removed": 0,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "CTX Bombers-Meza",
-          "city": "Georgetown",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Sawyer Van Winkle"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-27 17:10 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## CTX Bombers-Meza - Georgetown, TX\n- added: Sawyer Van Winkle",
-      "source_report": "changes-20261127-171015.md"
     }
   ]
 }
