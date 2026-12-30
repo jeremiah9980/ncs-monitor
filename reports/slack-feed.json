@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-30T03:40:50.291045+00:00",
+  "updated_at": "2026-12-30T04:10:27.556139+00:00",
   "alerts": [
+    {
+      "id": "2026-12-30T04:10:00+00:00",
+      "timestamp": "2026-12-30T04:10:00+00:00",
+      "subject": "NCS roster: 0 removed, 1 added",
+      "removed": 0,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Texas Prospects PMIC",
+          "city": "Temple",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "View Player"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-30 04:10 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Texas Prospects PMIC - Temple, TX\n- added: View Player",
+      "source_report": "changes-20261230-041026.md"
+    },
     {
       "id": "2026-12-30T02:10:00+00:00",
       "timestamp": "2026-12-30T02:10:00+00:00",
@@ -2959,29 +2982,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-29 16:39 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## New Era 14U - Seguin, TX\n- added: Layla Conover",
       "source_report": "changes-20261129-163927.md"
-    },
-    {
-      "id": "2026-11-29T16:09:00+00:00",
-      "timestamp": "2026-11-29T16:09:00+00:00",
-      "subject": "NCS roster: 0 removed, 1 added",
-      "removed": 0,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "New Era 14U",
-          "city": "Seguin",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Kodi Pilaczynski"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-29 16:09 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## New Era 14U - Seguin, TX\n- added: Kodi Pilaczynski",
-      "source_report": "changes-20261129-160933.md"
     }
   ]
 }
