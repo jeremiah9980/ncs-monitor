@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T02:41:14.775408+00:00",
+  "generated_at": "2026-12-31T03:09:36.809737+00:00",
   "team_count": 233,
-  "player_count": 2425,
+  "player_count": 2422,
   "teams": [
     {
       "team_id": "id:75786",
@@ -838,22 +838,6 @@
           "team_history_count": 4
         },
         {
-          "player_id": "437885",
-          "name": "View Player",
-          "number": "",
-          "age": "10y 4m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/437885/",
-          "team_history_count": 2
-        },
-        {
-          "player_id": "437861",
-          "name": "View Player",
-          "number": "",
-          "age": "9y 4m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/437861/",
-          "team_history_count": 1
-        },
-        {
           "player_id": "312767",
           "name": "View Player",
           "number": "",
@@ -886,12 +870,28 @@
           "team_history_count": 2
         },
         {
+          "player_id": "437885",
+          "name": "View Player",
+          "number": "",
+          "age": "10y 4m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/437885/",
+          "team_history_count": 2
+        },
+        {
           "player_id": "433036",
           "name": "View Player",
           "number": "",
           "age": "11y 1m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/433036/",
           "team_history_count": 3
+        },
+        {
+          "player_id": "437861",
+          "name": "View Player",
+          "number": "",
+          "age": "9y 4m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/437861/",
+          "team_history_count": 1
         }
       ]
     },
@@ -3326,6 +3326,14 @@
           "team_history_count": 1
         },
         {
+          "player_id": "436990",
+          "name": "View Player",
+          "number": "",
+          "age": "10y 2m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/436990/",
+          "team_history_count": 2
+        },
+        {
           "player_id": "466022",
           "name": "View Player",
           "number": "",
@@ -3355,14 +3363,6 @@
           "number": "",
           "age": "10y 11m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/475153/",
-          "team_history_count": 2
-        },
-        {
-          "player_id": "436990",
-          "name": "View Player",
-          "number": "",
-          "age": "10y 2m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/436990/",
           "team_history_count": 2
         },
         {
@@ -3865,12 +3865,28 @@
       "roster_count": 13,
       "players": [
         {
+          "player_id": "412707",
+          "name": "View Player",
+          "number": "",
+          "age": "11y 2m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/412707/",
+          "team_history_count": 3
+        },
+        {
           "player_id": "266717",
           "name": "View Player",
           "number": "",
           "age": "10y 11m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/266717/",
           "team_history_count": 7
+        },
+        {
+          "player_id": "272590",
+          "name": "View Player",
+          "number": "",
+          "age": "11y 2m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/272590/",
+          "team_history_count": 6
         },
         {
           "player_id": "223904",
@@ -3945,27 +3961,11 @@
           "team_history_count": 1
         },
         {
-          "player_id": "272590",
-          "name": "View Player",
-          "number": "",
-          "age": "11y 2m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/272590/",
-          "team_history_count": 6
-        },
-        {
           "player_id": "340721",
           "name": "View Player",
           "number": "",
           "age": "11y 5m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/340721/",
-          "team_history_count": 3
-        },
-        {
-          "player_id": "412707",
-          "name": "View Player",
-          "number": "",
-          "age": "11y 2m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/412707/",
           "team_history_count": 3
         }
       ]
@@ -4297,14 +4297,6 @@
           "team_history_count": 3
         },
         {
-          "player_id": "469077",
-          "name": "View Player",
-          "number": "",
-          "age": "9y 9m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/469077/",
-          "team_history_count": 3
-        },
-        {
           "player_id": "466832",
           "name": "View Player",
           "number": "",
@@ -4335,6 +4327,14 @@
           "age": "",
           "url": "https://www.playncs.com/fastpitch/Players/Details/279514/",
           "team_history_count": 11
+        },
+        {
+          "player_id": "469077",
+          "name": "View Player",
+          "number": "",
+          "age": "9y 9m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/469077/",
+          "team_history_count": 3
         },
         {
           "player_id": "506633",
@@ -4504,7 +4504,7 @@
     },
     {
       "team_id": "id:89039",
-      "name": "Team Rollin 10u*",
+      "name": "Team Rollin 10u* Purple",
       "age_group": "10U",
       "division": "10U C",
       "city": "Austin",
@@ -4529,20 +4529,28 @@
           "team_history_count": 2
         },
         {
-          "player_id": "506452",
-          "name": "View Player",
-          "number": "",
-          "age": "8y 11m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/506452/",
-          "team_history_count": 1
-        },
-        {
           "player_id": "360199",
           "name": "View Player",
           "number": "",
           "age": "9y 7m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/360199/",
           "team_history_count": 3
+        },
+        {
+          "player_id": "353094",
+          "name": "View Player",
+          "number": "",
+          "age": "8y 5m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/353094/",
+          "team_history_count": 3
+        },
+        {
+          "player_id": "506452",
+          "name": "View Player",
+          "number": "",
+          "age": "8y 11m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/506452/",
+          "team_history_count": 1
         },
         {
           "player_id": "441149",
@@ -4591,14 +4599,6 @@
           "age": "9y 3m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/467045/",
           "team_history_count": 2
-        },
-        {
-          "player_id": "353094",
-          "name": "View Player",
-          "number": "",
-          "age": "8y 5m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/353094/",
-          "team_history_count": 3
         },
         {
           "player_id": "506451",
@@ -5548,14 +5548,6 @@
           "team_history_count": 1
         },
         {
-          "player_id": "527240",
-          "name": "View Player",
-          "number": "",
-          "age": "",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/527240/",
-          "team_history_count": 1
-        },
-        {
           "player_id": "525180",
           "name": "View Player",
           "number": "",
@@ -5569,6 +5561,14 @@
           "number": "",
           "age": "",
           "url": "https://www.playncs.com/fastpitch/Players/Details/525177/",
+          "team_history_count": 1
+        },
+        {
+          "player_id": "527240",
+          "name": "View Player",
+          "number": "",
+          "age": "",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/527240/",
           "team_history_count": 1
         },
         {
@@ -6564,6 +6564,14 @@
           "team_history_count": 1
         },
         {
+          "player_id": "246808",
+          "name": "View Player",
+          "number": "",
+          "age": "",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/246808/",
+          "team_history_count": 9
+        },
+        {
           "player_id": "352363",
           "name": "View Player",
           "number": "",
@@ -6602,14 +6610,6 @@
           "age": "12y 10m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/402283/",
           "team_history_count": 5
-        },
-        {
-          "player_id": "246808",
-          "name": "View Player",
-          "number": "",
-          "age": "",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/246808/",
-          "team_history_count": 9
         }
       ]
     },
@@ -8072,38 +8072,6 @@
       "roster_count": 11,
       "players": [
         {
-          "player_id": "291548",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 6m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/291548/",
-          "team_history_count": 10
-        },
-        {
-          "player_id": "135079",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 2m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/135079/",
-          "team_history_count": 7
-        },
-        {
-          "player_id": "176545",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 11m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/176545/",
-          "team_history_count": 6
-        },
-        {
-          "player_id": "291540",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 1m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/291540/",
-          "team_history_count": 4
-        },
-        {
           "player_id": "160916",
           "name": "View Player",
           "number": "",
@@ -8128,11 +8096,43 @@
           "team_history_count": 8
         },
         {
+          "player_id": "135079",
+          "name": "View Player",
+          "number": "",
+          "age": "12y 2m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/135079/",
+          "team_history_count": 7
+        },
+        {
+          "player_id": "227179",
+          "name": "View Player",
+          "number": "",
+          "age": "12y 1m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/227179/",
+          "team_history_count": 5
+        },
+        {
           "player_id": "173356",
           "name": "View Player",
           "number": "",
           "age": "12y 1m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/173356/",
+          "team_history_count": 6
+        },
+        {
+          "player_id": "291548",
+          "name": "View Player",
+          "number": "",
+          "age": "12y 6m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/291548/",
+          "team_history_count": 10
+        },
+        {
+          "player_id": "176545",
+          "name": "View Player",
+          "number": "",
+          "age": "12y 11m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/176545/",
           "team_history_count": 6
         },
         {
@@ -8144,20 +8144,20 @@
           "team_history_count": 3
         },
         {
-          "player_id": "227179",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 1m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/227179/",
-          "team_history_count": 5
-        },
-        {
           "player_id": "176547",
           "name": "View Player",
           "number": "",
           "age": "12y 4m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/176547/",
           "team_history_count": 6
+        },
+        {
+          "player_id": "291540",
+          "name": "View Player",
+          "number": "",
+          "age": "12y 1m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/291540/",
+          "team_history_count": 4
         }
       ]
     },
@@ -8312,14 +8312,6 @@
           "team_history_count": 1
         },
         {
-          "player_id": "526306",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 2m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/526306/",
-          "team_history_count": 1
-        },
-        {
           "player_id": "427868",
           "name": "View Player",
           "number": "",
@@ -8358,6 +8350,14 @@
           "age": "12y 4m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/346562/",
           "team_history_count": 4
+        },
+        {
+          "player_id": "526306",
+          "name": "View Player",
+          "number": "",
+          "age": "12y 2m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/526306/",
+          "team_history_count": 1
         }
       ]
     },
@@ -9432,6 +9432,14 @@
           "team_history_count": 5
         },
         {
+          "player_id": "235291",
+          "name": "View Player",
+          "number": "",
+          "age": "",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/235291/",
+          "team_history_count": 9
+        },
+        {
           "player_id": "235295",
           "name": "View Player",
           "number": "",
@@ -9502,14 +9510,6 @@
           "age": "11y 6m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/300771/",
           "team_history_count": 4
-        },
-        {
-          "player_id": "235291",
-          "name": "View Player",
-          "number": "",
-          "age": "",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/235291/",
-          "team_history_count": 9
         }
       ]
     },
@@ -9616,22 +9616,6 @@
       "roster_count": 13,
       "players": [
         {
-          "player_id": "352875",
-          "name": "View Player",
-          "number": "",
-          "age": "10y 8m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/352875/",
-          "team_history_count": 4
-        },
-        {
-          "player_id": "431009",
-          "name": "View Player",
-          "number": "",
-          "age": "9y 8m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/431009/",
-          "team_history_count": 2
-        },
-        {
           "player_id": "361700",
           "name": "View Player",
           "number": "",
@@ -9654,6 +9638,22 @@
           "age": "10y 2m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/525538/",
           "team_history_count": 1
+        },
+        {
+          "player_id": "352875",
+          "name": "View Player",
+          "number": "",
+          "age": "10y 8m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/352875/",
+          "team_history_count": 4
+        },
+        {
+          "player_id": "431009",
+          "name": "View Player",
+          "number": "",
+          "age": "9y 8m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/431009/",
+          "team_history_count": 2
         },
         {
           "player_id": "431014",
@@ -10137,7 +10137,7 @@
       "city": "Georgetown",
       "region": "TX",
       "url": "https://www.playncs.com/Fastpitch/Teams/Details/88705/hotshots-2k14-vega",
-      "roster_count": 11,
+      "roster_count": 8,
       "players": [
         {
           "player_id": "240589",
@@ -10146,22 +10146,6 @@
           "age": "",
           "url": "https://www.playncs.com/fastpitch/Players/Details/240589/",
           "team_history_count": 8
-        },
-        {
-          "player_id": "324964",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 1m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/324964/",
-          "team_history_count": 4
-        },
-        {
-          "player_id": "383674",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 7m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/383674/",
-          "team_history_count": 3
         },
         {
           "player_id": "381614",
@@ -10178,14 +10162,6 @@
           "age": "11y 7m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/161341/",
           "team_history_count": 13
-        },
-        {
-          "player_id": "279501",
-          "name": "View Player",
-          "number": "",
-          "age": "11y 11m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/279501/",
-          "team_history_count": 12
         },
         {
           "player_id": "225490",
@@ -11199,6 +11175,14 @@
           "team_history_count": 3
         },
         {
+          "player_id": "262390",
+          "name": "View Player",
+          "number": "",
+          "age": "11y 10m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/262390/",
+          "team_history_count": 2
+        },
+        {
           "player_id": "507107",
           "name": "View Player",
           "number": "",
@@ -11223,28 +11207,12 @@
           "team_history_count": 1
         },
         {
-          "player_id": "262390",
-          "name": "View Player",
-          "number": "",
-          "age": "11y 10m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/262390/",
-          "team_history_count": 2
-        },
-        {
           "player_id": "507089",
           "name": "View Player",
           "number": "",
           "age": "12y 4m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/507089/",
           "team_history_count": 1
-        },
-        {
-          "player_id": "463950",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 2m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/463950/",
-          "team_history_count": 2
         },
         {
           "player_id": "301879",
@@ -11261,6 +11229,14 @@
           "age": "12y 10m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/507092/",
           "team_history_count": 1
+        },
+        {
+          "player_id": "463950",
+          "name": "View Player",
+          "number": "",
+          "age": "12y 2m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/463950/",
+          "team_history_count": 2
         },
         {
           "player_id": "432034",
@@ -12177,6 +12153,22 @@
           "team_history_count": 2
         },
         {
+          "player_id": "301745",
+          "name": "View Player",
+          "number": "",
+          "age": "11y 6m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/301745/",
+          "team_history_count": 6
+        },
+        {
+          "player_id": "506418",
+          "name": "View Player",
+          "number": "",
+          "age": "12y 2m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/506418/",
+          "team_history_count": 1
+        },
+        {
           "player_id": "464529",
           "name": "View Player",
           "number": "",
@@ -12198,106 +12190,6 @@
           "number": "",
           "age": "11y 11m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/373640/",
-          "team_history_count": 3
-        },
-        {
-          "player_id": "301745",
-          "name": "View Player",
-          "number": "",
-          "age": "11y 6m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/301745/",
-          "team_history_count": 6
-        },
-        {
-          "player_id": "506418",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 2m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/506418/",
-          "team_history_count": 1
-        }
-      ]
-    },
-    {
-      "team_id": "id:89040",
-      "name": "Team Rollin",
-      "age_group": "12U",
-      "division": "12U C",
-      "city": "Austin",
-      "region": "TX",
-      "url": "https://www.playncs.com/Fastpitch/Teams/Details/89040/team-rollin",
-      "roster_count": 9,
-      "players": [
-        {
-          "player_id": "464529",
-          "name": "View Player",
-          "number": "",
-          "age": "11y 3m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/464529/",
-          "team_history_count": 2
-        },
-        {
-          "player_id": "362583",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 1m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/362583/",
-          "team_history_count": 3
-        },
-        {
-          "player_id": "375048",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 4m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/375048/",
-          "team_history_count": 2
-        },
-        {
-          "player_id": "346424",
-          "name": "View Player",
-          "number": "",
-          "age": "11y 9m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/346424/",
-          "team_history_count": 3
-        },
-        {
-          "player_id": "373640",
-          "name": "View Player",
-          "number": "",
-          "age": "11y 11m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/373640/",
-          "team_history_count": 3
-        },
-        {
-          "player_id": "301745",
-          "name": "View Player",
-          "number": "",
-          "age": "11y 6m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/301745/",
-          "team_history_count": 6
-        },
-        {
-          "player_id": "225860",
-          "name": "View Player",
-          "number": "",
-          "age": "10y 11m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/225860/",
-          "team_history_count": 2
-        },
-        {
-          "player_id": "506418",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 2m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/506418/",
-          "team_history_count": 1
-        },
-        {
-          "player_id": "441148",
-          "name": "View Player",
-          "number": "",
-          "age": "10y 5m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/441148/",
           "team_history_count": 3
         }
       ]
@@ -12327,14 +12219,6 @@
           "age": "10y 7m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/232654/",
           "team_history_count": 6
-        },
-        {
-          "player_id": "420411",
-          "name": "View Player",
-          "number": "",
-          "age": "10y 11m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/420411/",
-          "team_history_count": 2
         },
         {
           "player_id": "227180",
@@ -12391,6 +12275,14 @@
           "age": "11y 3m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/227183/",
           "team_history_count": 7
+        },
+        {
+          "player_id": "420411",
+          "name": "View Player",
+          "number": "",
+          "age": "10y 11m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/420411/",
+          "team_history_count": 2
         }
       ]
     },
@@ -12881,36 +12773,12 @@
       "roster_count": 12,
       "players": [
         {
-          "player_id": "387013",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 7m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/387013/",
-          "team_history_count": 5
-        },
-        {
           "player_id": "428928",
           "name": "View Player",
           "number": "",
           "age": "12y 10m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/428928/",
           "team_history_count": 4
-        },
-        {
-          "player_id": "357865",
-          "name": "View Player",
-          "number": "",
-          "age": "13y 1m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/357865/",
-          "team_history_count": 2
-        },
-        {
-          "player_id": "310243",
-          "name": "View Player",
-          "number": "",
-          "age": "13y 3m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/310243/",
-          "team_history_count": 5
         },
         {
           "player_id": "428880",
@@ -12943,6 +12811,30 @@
           "age": "14y 2m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/360024/",
           "team_history_count": 2
+        },
+        {
+          "player_id": "387013",
+          "name": "View Player",
+          "number": "",
+          "age": "12y 7m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/387013/",
+          "team_history_count": 5
+        },
+        {
+          "player_id": "357865",
+          "name": "View Player",
+          "number": "",
+          "age": "13y 1m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/357865/",
+          "team_history_count": 2
+        },
+        {
+          "player_id": "310243",
+          "name": "View Player",
+          "number": "",
+          "age": "13y 3m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/310243/",
+          "team_history_count": 5
         },
         {
           "player_id": "387019",
@@ -13205,14 +13097,6 @@
           "team_history_count": 10
         },
         {
-          "player_id": "300874",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 2m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/300874/",
-          "team_history_count": 2
-        },
-        {
           "player_id": "223788",
           "name": "View Player",
           "number": "",
@@ -13291,6 +13175,14 @@
           "age": "13y 2m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/245097/",
           "team_history_count": 7
+        },
+        {
+          "player_id": "300874",
+          "name": "View Player",
+          "number": "",
+          "age": "12y 2m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/300874/",
+          "team_history_count": 2
         },
         {
           "player_id": "246805",
@@ -13821,6 +13713,14 @@
           "team_history_count": 5
         },
         {
+          "player_id": "293642",
+          "name": "View Player",
+          "number": "",
+          "age": "11y 8m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/293642/",
+          "team_history_count": 4
+        },
+        {
           "player_id": "293356",
           "name": "View Player",
           "number": "",
@@ -13835,14 +13735,6 @@
           "age": "12y 4m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/347687/",
           "team_history_count": 7
-        },
-        {
-          "player_id": "293642",
-          "name": "View Player",
-          "number": "",
-          "age": "11y 8m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/293642/",
-          "team_history_count": 4
         },
         {
           "player_id": "293348",
@@ -14045,14 +13937,6 @@
           "team_history_count": 14
         },
         {
-          "player_id": "367200",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 7m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/367200/",
-          "team_history_count": 8
-        },
-        {
           "player_id": "360930",
           "name": "View Player",
           "number": "",
@@ -14099,6 +13983,14 @@
           "age": "11y 11m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/360987/",
           "team_history_count": 4
+        },
+        {
+          "player_id": "367200",
+          "name": "View Player",
+          "number": "",
+          "age": "12y 7m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/367200/",
+          "team_history_count": 8
         },
         {
           "player_id": "395831",
@@ -14253,14 +14145,6 @@
           "team_history_count": 8
         },
         {
-          "player_id": "197616",
-          "name": "View Player",
-          "number": "",
-          "age": "14y 4m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/197616/",
-          "team_history_count": 8
-        },
-        {
           "player_id": "347716",
           "name": "View Player",
           "number": "",
@@ -14274,6 +14158,14 @@
           "number": "",
           "age": "12y 10m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/349389/",
+          "team_history_count": 8
+        },
+        {
+          "player_id": "197616",
+          "name": "View Player",
+          "number": "",
+          "age": "14y 4m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/197616/",
           "team_history_count": 8
         },
         {
@@ -14464,22 +14356,6 @@
           "team_history_count": 9
         },
         {
-          "player_id": "358039",
-          "name": "View Player",
-          "number": "",
-          "age": "14y 5m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/358039/",
-          "team_history_count": 4
-        },
-        {
-          "player_id": "226854",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 10m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/226854/",
-          "team_history_count": 5
-        },
-        {
           "player_id": "165818",
           "name": "View Player",
           "number": "",
@@ -14501,6 +14377,22 @@
           "number": "",
           "age": "14y 1m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/128727/",
+          "team_history_count": 5
+        },
+        {
+          "player_id": "358039",
+          "name": "View Player",
+          "number": "",
+          "age": "14y 5m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/358039/",
+          "team_history_count": 4
+        },
+        {
+          "player_id": "226854",
+          "name": "View Player",
+          "number": "",
+          "age": "12y 10m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/226854/",
           "team_history_count": 5
         },
         {
@@ -16320,14 +16212,6 @@
       "roster_count": 12,
       "players": [
         {
-          "player_id": "368982",
-          "name": "View Player",
-          "number": "",
-          "age": "14y 6m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/368982/",
-          "team_history_count": 3
-        },
-        {
           "player_id": "380145",
           "name": "View Player",
           "number": "",
@@ -16382,6 +16266,14 @@
           "age": "14y 6m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/289383/",
           "team_history_count": 4
+        },
+        {
+          "player_id": "368982",
+          "name": "View Player",
+          "number": "",
+          "age": "14y 6m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/368982/",
+          "team_history_count": 3
         },
         {
           "player_id": "225491",
@@ -17471,30 +17363,6 @@
           "team_history_count": 8
         },
         {
-          "player_id": "350484",
-          "name": "View Player",
-          "number": "",
-          "age": "14y 4m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/350484/",
-          "team_history_count": 5
-        },
-        {
-          "player_id": "285228",
-          "name": "View Player",
-          "number": "",
-          "age": "13y 8m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/285228/",
-          "team_history_count": 7
-        },
-        {
-          "player_id": "468596",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 11m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/468596/",
-          "team_history_count": 2
-        },
-        {
           "player_id": "265665",
           "name": "View Player",
           "number": "",
@@ -17519,6 +17387,14 @@
           "team_history_count": 6
         },
         {
+          "player_id": "350484",
+          "name": "View Player",
+          "number": "",
+          "age": "14y 4m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/350484/",
+          "team_history_count": 5
+        },
+        {
           "player_id": "165967",
           "name": "View Player",
           "number": "",
@@ -17527,12 +17403,28 @@
           "team_history_count": 9
         },
         {
+          "player_id": "285228",
+          "name": "View Player",
+          "number": "",
+          "age": "13y 8m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/285228/",
+          "team_history_count": 7
+        },
+        {
           "player_id": "230556",
           "name": "View Player",
           "number": "",
           "age": "14y 1m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/230556/",
           "team_history_count": 9
+        },
+        {
+          "player_id": "468596",
+          "name": "View Player",
+          "number": "",
+          "age": "12y 11m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/468596/",
+          "team_history_count": 2
         },
         {
           "player_id": "440483",
@@ -19069,6 +18961,14 @@
       "roster_count": 15,
       "players": [
         {
+          "player_id": "200274",
+          "name": "View Player",
+          "number": "",
+          "age": "14y 8m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/200274/",
+          "team_history_count": 10
+        },
+        {
           "player_id": "179595",
           "name": "View Player",
           "number": "",
@@ -19123,14 +19023,6 @@
           "age": "13y 1m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/283820/",
           "team_history_count": 5
-        },
-        {
-          "player_id": "200274",
-          "name": "View Player",
-          "number": "",
-          "age": "14y 8m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/200274/",
-          "team_history_count": 10
         },
         {
           "player_id": "253262",
@@ -19302,6 +19194,90 @@
           "number": "",
           "age": "14y 3m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/362733/",
+          "team_history_count": 3
+        }
+      ]
+    },
+    {
+      "team_id": "id:89040",
+      "name": "Team Rollin 14u Red",
+      "age_group": "14U",
+      "division": "14U C",
+      "city": "Austin",
+      "region": "TX",
+      "url": "https://www.playncs.com/Fastpitch/Teams/Details/89040/team-rollin",
+      "roster_count": 9,
+      "players": [
+        {
+          "player_id": "464529",
+          "name": "View Player",
+          "number": "",
+          "age": "11y 3m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/464529/",
+          "team_history_count": 2
+        },
+        {
+          "player_id": "362583",
+          "name": "View Player",
+          "number": "",
+          "age": "12y 1m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/362583/",
+          "team_history_count": 3
+        },
+        {
+          "player_id": "375048",
+          "name": "View Player",
+          "number": "",
+          "age": "12y 4m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/375048/",
+          "team_history_count": 2
+        },
+        {
+          "player_id": "346424",
+          "name": "View Player",
+          "number": "",
+          "age": "11y 9m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/346424/",
+          "team_history_count": 3
+        },
+        {
+          "player_id": "373640",
+          "name": "View Player",
+          "number": "",
+          "age": "11y 11m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/373640/",
+          "team_history_count": 3
+        },
+        {
+          "player_id": "301745",
+          "name": "View Player",
+          "number": "",
+          "age": "11y 6m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/301745/",
+          "team_history_count": 6
+        },
+        {
+          "player_id": "225860",
+          "name": "View Player",
+          "number": "",
+          "age": "10y 11m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/225860/",
+          "team_history_count": 2
+        },
+        {
+          "player_id": "506418",
+          "name": "View Player",
+          "number": "",
+          "age": "12y 2m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/506418/",
+          "team_history_count": 1
+        },
+        {
+          "player_id": "441148",
+          "name": "View Player",
+          "number": "",
+          "age": "10y 5m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/441148/",
           "team_history_count": 3
         }
       ]
@@ -19621,6 +19597,14 @@
           "team_history_count": 9
         },
         {
+          "player_id": "68520",
+          "name": "View Player",
+          "number": "",
+          "age": "14y 7m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/68520/",
+          "team_history_count": 9
+        },
+        {
           "player_id": "442429",
           "name": "View Player",
           "number": "",
@@ -19635,14 +19619,6 @@
           "age": "",
           "url": "https://www.playncs.com/fastpitch/Players/Details/233957/",
           "team_history_count": 12
-        },
-        {
-          "player_id": "68520",
-          "name": "View Player",
-          "number": "",
-          "age": "14y 7m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/68520/",
-          "team_history_count": 9
         },
         {
           "player_id": "443459",
@@ -19687,6 +19663,14 @@
           "age": "12y 11m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/347372/",
           "team_history_count": 2
+        },
+        {
+          "player_id": "228566",
+          "name": "View Player",
+          "number": "",
+          "age": "13y 2m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/228566/",
+          "team_history_count": 9
         },
         {
           "player_id": "236640",
@@ -19743,14 +19727,6 @@
           "age": "13y 9m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/471549/",
           "team_history_count": 1
-        },
-        {
-          "player_id": "228566",
-          "name": "View Player",
-          "number": "",
-          "age": "13y 2m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/228566/",
-          "team_history_count": 9
         },
         {
           "player_id": "205036",
@@ -20405,6 +20381,14 @@
       "roster_count": 9,
       "players": [
         {
+          "player_id": "310243",
+          "name": "View Player",
+          "number": "",
+          "age": "13y 3m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/310243/",
+          "team_history_count": 5
+        },
+        {
           "player_id": "368244",
           "name": "View Player",
           "number": "",
@@ -20443,14 +20427,6 @@
           "age": "14y 1m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/357891/",
           "team_history_count": 2
-        },
-        {
-          "player_id": "310243",
-          "name": "View Player",
-          "number": "",
-          "age": "13y 3m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/310243/",
-          "team_history_count": 5
         },
         {
           "player_id": "197454",
@@ -20641,6 +20617,14 @@
           "team_history_count": 5
         },
         {
+          "player_id": "279440",
+          "name": "View Player",
+          "number": "",
+          "age": "13y 6m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/279440/",
+          "team_history_count": 11
+        },
+        {
           "player_id": "162407",
           "name": "View Player",
           "number": "",
@@ -20681,6 +20665,14 @@
           "team_history_count": 8
         },
         {
+          "player_id": "387469",
+          "name": "View Player",
+          "number": "",
+          "age": "12y 10m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/387469/",
+          "team_history_count": 2
+        },
+        {
           "player_id": "202564",
           "name": "View Player",
           "number": "",
@@ -20695,22 +20687,6 @@
           "age": "13y 2m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/245097/",
           "team_history_count": 7
-        },
-        {
-          "player_id": "279440",
-          "name": "View Player",
-          "number": "",
-          "age": "13y 6m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/279440/",
-          "team_history_count": 11
-        },
-        {
-          "player_id": "387469",
-          "name": "View Player",
-          "number": "",
-          "age": "12y 10m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/387469/",
-          "team_history_count": 2
         },
         {
           "player_id": "246805",
@@ -20849,22 +20825,6 @@
           "team_history_count": 5
         },
         {
-          "player_id": "120851",
-          "name": "View Player",
-          "number": "",
-          "age": "13y 5m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/120851/",
-          "team_history_count": 2
-        },
-        {
-          "player_id": "383364",
-          "name": "View Player",
-          "number": "",
-          "age": "13y 3m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/383364/",
-          "team_history_count": 3
-        },
-        {
           "player_id": "300858",
           "name": "View Player",
           "number": "",
@@ -20879,6 +20839,22 @@
           "age": "",
           "url": "https://www.playncs.com/fastpitch/Players/Details/217566/",
           "team_history_count": 8
+        },
+        {
+          "player_id": "120851",
+          "name": "View Player",
+          "number": "",
+          "age": "13y 5m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/120851/",
+          "team_history_count": 2
+        },
+        {
+          "player_id": "383364",
+          "name": "View Player",
+          "number": "",
+          "age": "13y 3m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/383364/",
+          "team_history_count": 3
         },
         {
           "player_id": "233790",
@@ -21405,14 +21381,6 @@
           "team_history_count": 3
         },
         {
-          "player_id": "235997",
-          "name": "View Player",
-          "number": "",
-          "age": "10y 11m",
-          "url": "https://www.playncs.com/fastpitch/Players/Details/235997/",
-          "team_history_count": 7
-        },
-        {
           "player_id": "380209",
           "name": "View Player",
           "number": "",
@@ -21443,6 +21411,14 @@
           "age": "12y 11m",
           "url": "https://www.playncs.com/fastpitch/Players/Details/328870/",
           "team_history_count": 6
+        },
+        {
+          "player_id": "235997",
+          "name": "View Player",
+          "number": "",
+          "age": "10y 11m",
+          "url": "https://www.playncs.com/fastpitch/Players/Details/235997/",
+          "team_history_count": 7
         }
       ]
     },

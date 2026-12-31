@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-31T02:41:14.703957+00:00",
+  "updated_at": "2026-12-31T03:09:36.751764+00:00",
   "alerts": [
+    {
+      "id": "2026-12-31T03:09:00+00:00",
+      "timestamp": "2026-12-31T03:09:00+00:00",
+      "subject": "NCS roster: 3 removed, 0 added",
+      "removed": 3,
+      "added": 0,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Hotshots 2k14 Vega",
+          "city": "Georgetown",
+          "region": "TX",
+          "new_team": false,
+          "removed": [
+            "View Player",
+            "View Player",
+            "View Player"
+          ],
+          "added": [],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2026-12-31 03:09 UTC\n\n**3 removed - 0 added** across 1 team(s).\n\n## Hotshots 2k14 Vega - Georgetown, TX\n- REMOVED: View Player\n- REMOVED: View Player\n- REMOVED: View Player",
+      "source_report": "changes-20261231-030935.md"
+    },
     {
       "id": "2026-12-30T14:39:00+00:00",
       "timestamp": "2026-12-30T14:39:00+00:00",
@@ -2960,29 +2985,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-30 03:10 UTC\n\n**1 removed - 0 added** across 1 team(s).\n\n## HC Reign - Burnet, TX\n- REMOVED: Natalie Roberson #7",
       "source_report": "changes-20261130-031047.md"
-    },
-    {
-      "id": "2026-11-29T19:09:00+00:00",
-      "timestamp": "2026-11-29T19:09:00+00:00",
-      "subject": "NCS roster: 0 removed, 1 added",
-      "removed": 0,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Woods Powerhouse 14U",
-          "city": "Liberty Hill",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Maisie Finkelstein"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-29 19:09 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Woods Powerhouse 14U - Liberty Hill, TX\n- added: Maisie Finkelstein",
-      "source_report": "changes-20261129-190912.md"
     }
   ]
 }
