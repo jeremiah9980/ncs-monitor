@@ -1,7 +1,7 @@
 # Claude Roster Agent Report
 
-Generated: **2026-12-31T02:41:34+00:00**
-Snapshot saved: **2026-12-30T14:39:50.493339+00:00**
+Generated: **2026-12-31T03:09:52+00:00**
+Snapshot saved: **2026-12-31T03:09:36.587072+00:00**
 
 > Claude API was not used for this run, so this is a deterministic fallback report.
 > Reason: HTTP Error 404: Not Found
@@ -33,7 +33,7 @@ Snapshot saved: **2026-12-30T14:39:50.493339+00:00**
 - **Anchondo 10U Stars Fastpitch** — 10U C — Austin, TX — 13 rostered players
 - **Bombers CTX 10U-Singletary** — 10U C — Austin, TX — 10 rostered players
 - **Riptide Fastpitch** — 10U C — Austin, TX — 10 rostered players
-- **Team Rollin 10u*** — 10U C — Austin, TX — 12 rostered players
+- **Team Rollin 10u* Purple** — 10U C — Austin, TX — 12 rostered players
 - **Lady Wreckers Fastpitch - 10U** — 10U C — Buda, TX — 13 rostered players
 - **Misfits** — 10U C — Buda, TX — 0 rostered players
 - **Blaze CTX 10U - McCown*** — 10U C — Cedar Park, TX — 13 rostered players
