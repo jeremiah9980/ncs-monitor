@@ -1,6 +1,29 @@
 {
-  "updated_at": "2027-01-01T20:09:30.034218+00:00",
+  "updated_at": "2027-01-01T20:40:16.052155+00:00",
   "alerts": [
+    {
+      "id": "2027-01-01T20:40:00+00:00",
+      "timestamp": "2027-01-01T20:40:00+00:00",
+      "subject": "NCS roster: 0 removed, 1 added",
+      "removed": 0,
+      "added": 1,
+      "team_count": 1,
+      "teams": [
+        {
+          "name": "Texas Venom 14U",
+          "city": "Leander",
+          "region": "TX",
+          "new_team": false,
+          "removed": [],
+          "added": [
+            "View Player"
+          ],
+          "roster": []
+        }
+      ],
+      "markdown": "# NCS Roster Changes - 2027-01-01 20:40 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Texas Venom 14U - Leander, TX\n- added: View Player",
+      "source_report": "changes-20270101-204015.md"
+    },
     {
       "id": "2027-01-01T20:09:00+00:00",
       "timestamp": "2027-01-01T20:09:00+00:00",
@@ -2984,29 +3007,6 @@
       ],
       "markdown": "# NCS Roster Changes - 2026-11-30 20:39 UTC\n\n**1 removed - 1 added** across 1 team(s).\n\n## Austin Outlawz - Austin, TX\n- REMOVED: Arya Marquez #13\n- added: Erika Vega #9",
       "source_report": "changes-20261130-203935.md"
-    },
-    {
-      "id": "2026-11-30T17:10:00+00:00",
-      "timestamp": "2026-11-30T17:10:00+00:00",
-      "subject": "NCS roster: 0 removed, 1 added",
-      "removed": 0,
-      "added": 1,
-      "team_count": 1,
-      "teams": [
-        {
-          "name": "Magic Fastpitch 10U Davis",
-          "city": "Waco",
-          "region": "TX",
-          "new_team": false,
-          "removed": [],
-          "added": [
-            "Olivia Chase"
-          ],
-          "roster": []
-        }
-      ],
-      "markdown": "# NCS Roster Changes - 2026-11-30 17:10 UTC\n\n**0 removed - 1 added** across 1 team(s).\n\n## Magic Fastpitch 10U Davis - Waco, TX\n- added: Olivia Chase",
-      "source_report": "changes-20261130-171013.md"
     }
   ]
 }
