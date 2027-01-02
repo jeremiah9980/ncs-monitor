@@ -1,7 +1,7 @@
 # Claude Roster Agent Report
 
-Generated: **2027-01-02T01:10:23+00:00**
-Snapshot saved: **2027-01-01T20:40:15.858262+00:00**
+Generated: **2027-01-02T01:40:45+00:00**
+Snapshot saved: **2027-01-02T01:40:31.983214+00:00**
 
 > Claude API was not used for this run, so this is a deterministic fallback report.
 > Reason: HTTP Error 404: Not Found
@@ -9,7 +9,7 @@ Snapshot saved: **2027-01-01T20:40:15.858262+00:00**
 ## Team-level summary
 
 - Teams currently tracked: **233**
-- Recent changes in changelog sample: **80** total — **55** removed, **25** added
+- Recent changes in changelog sample: **80** total — **54** removed, **26** added
 - Active age filters: **10U, 12U, 14U**
 - City coverage count: **38**
 
